@@ -6,6 +6,8 @@ import { today } from '../lib/date';
 import { accuracy, label, options, pickNext, type Stats } from '../lib/kana';
 import { speak, useJaVoice } from '../lib/tts';
 import Confetti from '../components/Confetti';
+import { loadSrsItems } from '../lib/content';
+import { kanaWords, wordQuestion, type WordQuestion } from '../lib/kanaword';
 
 const KANA = kanaData as Item[];
 const GROUPS = [
@@ -17,7 +19,7 @@ const SESSION = 20;
 // 기본 46자를 오십음도 5열 배치로 (-1 = 빈칸)
 const BASIC_LAYOUT = [...Array(35).keys(), 35, -1, 36, -1, 37, 38, 39, 40, 41, 42, 43, -1, -1, -1, 44, 45];
 
-type Mode = 'table' | 'read' | 'pick'; // 표 / 글자→발음 / 발음→글자
+type Mode = 'table' | 'read' | 'pick' | 'word'; // 표 / 글자→발음 / 발음→글자 / 단어 읽기
 
 export default function Kana() {
   const [script, setScript] = useState<'hiragana' | 'katakana'>('hiragana');
@@ -44,6 +46,7 @@ export default function Kana() {
         <button className={script === 'hiragana' ? 'on' : ''} onClick={() => setScript('hiragana')}>히라가나</button>
         <button className={script === 'katakana' ? 'on' : ''} onClick={() => setScript('katakana')}>가타카나</button>
       </div>
+      {mode !== 'word' && (
       <div className="seg">
         {GROUPS.map((g) => (
           <button key={g.id} className={groups.includes(g.id) ? 'on' : ''} onClick={() => toggle(g.id)} aria-pressed={groups.includes(g.id)}>
@@ -51,13 +54,17 @@ export default function Kana() {
           </button>
         ))}
       </div>
+      )}
       <div className="seg">
         <button className={mode === 'table' ? 'on' : ''} onClick={() => setMode('table')}>표</button>
-        <button className={mode === 'read' ? 'on' : ''} onClick={() => setMode('read')}>글자→발음</button>
-        <button className={mode === 'pick' ? 'on' : ''} onClick={() => setMode('pick')}>발음→글자</button>
+        <button className={mode === 'read' ? 'on' : ''} onClick={() => setMode('read')}>글자→음</button>
+        <button className={mode === 'pick' ? 'on' : ''} onClick={() => setMode('pick')}>음→글자</button>
+        <button className={mode === 'word' ? 'on' : ''} onClick={() => setMode('word')}>단어</button>
       </div>
       {mode === 'table' ? (
         <Table pool={pool} stats={stats} />
+      ) : mode === 'word' ? (
+        <WordDrill key={script} script={script} />
       ) : (
         <Drill key={mode + script + groups.join()} pool={pool} stats={stats} reverse={mode === 'pick'} onAnswer={record} />
       )}
@@ -194,4 +201,90 @@ function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats;
 function newQ(pool: Item[], stats: Stats, prevId?: string) {
   const target = pickNext(pool, stats, prevId);
   return { target, opts: options(target, pool) };
+}
+
+/** 단어 읽기: N5 단어를 가나로 보고 읽는 법(로마자) 고르기. 오답은 촉음·장음·요음·탁음을 살짝 바꾼 것 */
+function WordDrill({ script }: { script: 'hiragana' | 'katakana' }) {
+  const voice = useJaVoice();
+  const [words, setWords] = useState<{ kana: string; item: Item }[]>();
+  const [qs, setQs] = useState<WordQuestion[]>([]);
+  const [n, setN] = useState(0);
+  const [score, setScore] = useState(0);
+  const [picked, setPicked] = useState<string>();
+  const [combo, setCombo] = useState(0);
+
+  const newSession = (ws: { kana: string; item: Item }[]) => {
+    const pool = [...ws].sort(() => Math.random() - 0.5).slice(0, SESSION);
+    setQs(pool.map((w) => wordQuestion(w, ws)!).filter(Boolean));
+    setN(0);
+    setScore(0);
+    setCombo(0);
+    setPicked(undefined);
+  };
+  useEffect(() => {
+    loadSrsItems().then((items) => {
+      const ws = kanaWords(items.filter((i) => i.level === 'N5'), script);
+      setWords(ws);
+      newSession(ws);
+    });
+  }, [script]);
+
+  if (!words) return null;
+  const q = qs[n];
+  if (!q)
+    return (
+      <section className="card center pop-in">
+        {score >= qs.length * 0.8 && <Confetti />}
+        <p className="big">{score} / {qs.length}</p>
+        <p>{score === qs.length ? '완벽해요! 🏆' : '틀린 단어는 다시 나왔어요. 촉음(っ)·장음(ー)을 눈여겨보세요 💪'}</p>
+        <button className="primary wide" onClick={() => newSession(words)}>새 단어로 한 번 더</button>
+      </section>
+    );
+
+  const next = () => {
+    setPicked(undefined);
+    setN((x) => x + 1);
+  };
+  const answer = (o: string) => {
+    if (picked) return;
+    const ok = o === q.answer;
+    setPicked(o);
+    setCombo((c) => (ok ? c + 1 : 0));
+    logActivity(today());
+    speak(q.kana);
+    if (ok) {
+      setScore((s) => s + 1);
+      setTimeout(next, 1100);
+    } else setQs((list) => [...list, wordQuestion({ kana: q.kana, item: q.item }, words)!]); // 틀린 단어는 끝에 한 번 더
+  };
+  const ok = picked === q.answer;
+
+  return (
+    <section className="card">
+      <p className="muted small">
+        {n + 1} / {qs.length} · 정답 {score}
+        {combo >= 3 && <span key={combo} className="combo pop-in"> · 🔥{combo}연속</span>}
+      </p>
+      <div className="qbar"><div style={{ width: `${(100 * n) / qs.length}%` }} /></div>
+      <div key={n} className={`prompt slide-in ${picked ? (ok ? 'pop' : 'shake') : ''}`}>
+        <span className="kana-char word">{q.kana}</span>
+        {voice && picked && <button className="icon" onClick={() => speak(q.kana)} aria-label="발음 듣기">🔊</button>}
+      </div>
+      {picked && (
+        <p className="center fade-in-block">
+          {q.item.emoji && <span aria-hidden="true">{q.item.emoji} </span>}
+          <b>{q.item.meaningKo}</b>
+          {q.item.front !== q.kana && <span className="ja muted"> · {q.item.front}</span>}
+        </p>
+      )}
+      <div className="opts">
+        {q.options.map((o) => (
+          <button key={o} className={`opt ${picked ? (o === q.answer ? 'good pop' : o === picked ? 'bad' : '') : ''}`} onClick={() => answer(o)}>
+            {o}
+          </button>
+        ))}
+      </div>
+      {picked && !ok && <button className="primary wide" onClick={next}>다음</button>}
+    </section>
+  );
 }

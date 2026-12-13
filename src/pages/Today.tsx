@@ -53,11 +53,12 @@ export default function Today() {
       ? [
           { id: 'kana-read', label: '가나 드릴: 글자 → 발음', href: '#/kana' },
           { id: 'kana-pick', label: '가나 드릴: 발음 → 글자', href: '#/kana' },
-          { id: 'kana-rules', label: '촉음·장음 예시 듣기 (가나 → 표)', href: '#/kana' },
+          { id: 'kana-word', label: '가나 단어 읽기 (촉음·장음 포함)', href: '#/kana' },
         ]
       : [
           { id: 'srs', label: plan.recovery ? `SRS 복습 ${reviewCount}장 (밀린 ${plan.due}장 중)` : `SRS 복습 ${reviewCount}장`, href: '#/review', auto: reviewCount === 0 },
           { id: 'new', label: `신규 카드 ${newTotal}장`, href: '#/review', auto: newTotal === 0 },
+          ...(stage.n === 2 ? [{ id: 'conj', label: '활용 드릴 10문항 (ます·て·ない형)', href: '#/conj' }] : []),
           advice?.status === 'due' || mockToday
             ? { id: 'quiz', label: `실전 모의고사 ${(advice?.mock ?? mockToday)!.n}회`, href: '#/mock', auto: !!mockToday }
             : sunday

@@ -229,3 +229,6 @@ button.link { border: none; background: none; color: var(--muted); text-decorati
 .wrong-item p { margin: 4px 0; }
 details.card summary { cursor: pointer; font-weight: 700; min-height: 32px; }
 a.mock-advice { display: block; color: var(--fg); text-decoration: none; }
+.kana-char.word { font-size: 2.6rem; word-break: keep-all; text-align: center; }
+.prompt.conj { flex-direction: column; gap: 6px; min-height: 150px; }
+.conj-word { font-size: 2.4rem; }

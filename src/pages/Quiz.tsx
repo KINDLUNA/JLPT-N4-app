@@ -50,6 +50,7 @@ export default function Quiz({ weekly = false }: { weekly?: boolean }) {
         {!weekly && (
           <a className="btn wide" href="#/weekly">주간 테스트(20문항) 보기</a>
         )}
+        <a className="btn wide" href="#/conj">🔁 활용 드릴 (ます·て·ない형 등)</a>
         <a className="btn wide" href="#/mock">🎓 실전 모의고사</a>
       </div>
     );
