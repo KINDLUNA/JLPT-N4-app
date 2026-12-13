@@ -23,3 +23,7 @@ export function loadSrsItems(): Promise<Item[]> {
 }
 
 export const loadReading = () => import('../data/reading.json').then((m) => m.default as Passage[]);
+
+let strokes: Promise<Map<string, string[]>> | undefined;
+/** 한자 획순 (KanjiVG SVG path, 획 순서대로) */
+export const loadStrokes = () => (strokes ??= import('../data/strokes.json').then((m) => new Map(m.default as [string, string[]][])));

@@ -1,6 +1,7 @@
 // scripts/src/* (직접 작성한 원본) + JMdict/KANJIDIC2 검증 → src/data/*.json
 // 사용: node scripts/build-data.mjs <사전 폴더>   (JMdict_e.gz, kanjidic2.xml.gz: https://www.edrdg.org/)
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { loadJMdict, loadKanjidic } from './dict.mjs';
 
 const dir = process.argv[2];
@@ -48,6 +49,17 @@ function vocab(file, level, stage) {
 }
 const n5 = vocab('vocab-n5.txt', 'N5', 2);
 const n4 = vocab('vocab-n4.txt', 'N4', 3);
+
+// ---- 이모지 (단어 카드 뒷면) ----
+const emojiFor = new Map();
+for (const pair of lines('emoji.txt').flatMap((l) => l.split(/\s+/))) {
+  const [front, emoji] = pair.split('|');
+  if (!emoji) errors.push(`emoji: 형식 오류 ${pair}`);
+  if (emojiFor.has(front)) errors.push(`emoji: 중복 ${front}`);
+  emojiFor.set(front, emoji);
+}
+for (const v of [...n5, ...n4]) if (emojiFor.has(v.front)) v.emoji = emojiFor.get(v.front);
+for (const f of emojiFor.keys()) if (![...n5, ...n4].some((v) => v.front === f)) errors.push(`emoji: 어휘 목록에 없음 ${f}`);
 out('n5-vocab.json', n5);
 out('n4-vocab.json', n4);
 
@@ -86,6 +98,24 @@ for (const l of lines('kanji.txt')) {
   });
 }
 out('kanji.json', kanji);
+
+// ---- 획순 (KanjiVG, CC BY-SA 3.0): <사전 폴더>/kanjivg/<코드포인트 5자리>.svg ----
+const strokes = kanji.map(({ front: k }) => {
+  const file = join(dir, 'kanjivg', `${k.codePointAt(0).toString(16).padStart(5, '0')}.svg`);
+  if (!existsSync(file)) {
+    errors.push(`strokes: ${k} KanjiVG 파일 없음 ${file}`);
+    return [k, []];
+  }
+  // 획 id(-s1, -s2 …) 순서대로 path만 추출
+  const paths = [...readFileSync(file, 'utf8').matchAll(/<path id="kvg:[0-9a-f]+-s(\d+)"[^>]*\sd="([^"]+)"/g)]
+    .sort((a, b) => a[1] - b[1])
+    .map((m) => m[2]);
+  const expectedStrokes = kd.get(k).strokes;
+  if (paths.length !== expectedStrokes) warnings.push(`strokes: ${k} KanjiVG ${paths.length}획 ≠ KANJIDIC ${expectedStrokes}획`);
+  if (!paths.length) errors.push(`strokes: ${k} 획 없음`);
+  return [k, paths];
+});
+out('strokes.json', strokes);
 // ---- 문법 ----
 const grammar = [];
 let cur;
@@ -135,6 +165,6 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(`어휘 N5 ${n5.length} / N4 ${n4.length} / 합계 ${n5.length + n4.length}`);
-console.log(`한자 ${kanji.length}`);
+console.log(`한자 ${kanji.length} (획순 ${strokes.filter((x) => x[1].length).length}) / 이모지 ${[...n5, ...n4].filter((v) => v.emoji).length}`);
 console.log(`독해 ${reading.length}`);
 console.log(`문법 N5 ${grammar.filter((g) => g.level === 'N5').length} / N4 ${grammar.filter((g) => g.level === 'N4').length}`);

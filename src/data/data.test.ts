@@ -6,6 +6,7 @@ import n4 from './n4-vocab.json';
 import kanji from './kanji.json';
 import grammar from './grammar.json';
 import reading from './reading.json';
+import strokes from './strokes.json';
 
 const all = [...n5, ...n4, ...kanji, ...grammar] as Item[];
 
@@ -37,6 +38,10 @@ describe('무결성', () => {
         expect(e.ja, g.id).toContain(e.target!);
         expect(e.chunks!.join(''), g.id).toBe(e.ja);
       }
+  });
+  it('한자마다 획순 데이터, 획수 = 태그의 획수', () => {
+    const m = new Map(strokes as [string, string[]][]);
+    for (const k of kanji as Item[]) expect(m.get(k.front)?.length, k.front).toBe(Number(k.tags![0].split('-')[1]));
   });
   it('독해: 질문마다 보기 4개', () => {
     for (const r of reading) for (const q of r.questions) expect(q.wrong.length).toBe(3);

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import Confetti from '../components/Confetti';
+import StrokeOrder from '../components/StrokeOrder';
 import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
 import { getReviews, saveGrade } from '../lib/db';
@@ -56,6 +57,8 @@ export default function Review() {
         <div className="flash-front ja">{item.front}</div>
         {shown && (
           <div className="flash-back flip-in">
+            {item.emoji && <p className="card-emoji pop-in" aria-hidden="true">{item.emoji}</p>}
+            {item.kind === 'kanji' && <StrokeOrder kanji={item.front} />}
             {item.reading && <p className="ja reading">{item.reading}</p>}
             <p className="meaning">{item.meaningKo}</p>
             {item.examples?.map((e) => (

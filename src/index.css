@@ -192,3 +192,13 @@ a.btn:not(.primary) { background: var(--card); border: 1px solid var(--line); co
 .stats div { display: flex; flex-direction: column; align-items: center; background: var(--bg); border-radius: 12px; padding: 8px 4px; }
 .stats b { font-size: 1.2rem; }
 .stats span { font-size: 0.75rem; color: var(--muted); }
+.strokes { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 8px auto; padding: 8px; border: none; background: none; }
+.strokes svg { width: 140px; height: 140px; background: var(--bg); border-radius: 12px;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 50% 50%; background-position: -1px -1px; }
+.strokes path { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.strokes .guide { stroke: var(--line); }
+/* 기본 상태는 완성된 글자(동작 줄이기 설정에서도 보임), 애니메이션은 0→끝까지 그리기 */
+.strokes .stroke { stroke: var(--fg); stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 0.45s ease-out backwards; }
+@keyframes draw { from { stroke-dashoffset: 1; stroke: var(--bad); } to { stroke-dashoffset: 0; stroke: var(--bad); } }
+.card-emoji { font-size: 3.5rem; line-height: 1.2; margin: 4px 0; }

@@ -19,6 +19,7 @@ export interface Item {
   reading?: string;
   meaningKo: string;
   examples?: Example[];
+  emoji?: string; // 어휘 카드 뒷면 그림
   tags?: string[];
 }
 

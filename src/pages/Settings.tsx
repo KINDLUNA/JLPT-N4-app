@@ -78,6 +78,9 @@ export default function Settings() {
           어휘 읽기·품사는 <b>JMdict</b>, 한자 음훈은 <b>KANJIDIC2</b>로 검증·보완했습니다. 두 사전은 Electronic Dictionary Research and Development Group(EDRDG)의 자료이며{' '}
           <b>CC BY-SA 4.0</b> 라이선스를 따릅니다. 이를 바탕으로 만든 어휘·한자 데이터도 같은 라이선스(CC BY-SA 4.0)로 배포됩니다.
         </p>
+        <p className="small">
+          한자 획순은 Ulrich Apel의 <b>KanjiVG</b>(<b>CC BY-SA 3.0</b>)를 사용했습니다. 단어 그림은 기기에 내장된 이모지입니다.
+        </p>
         <p className="small">한국어 뜻, 한자 훈음, 문법 설명·예문, 독해 지문, 퀴즈 문항은 이 앱을 위해 새로 작성했습니다. 교재·기출문제의 문장은 사용하지 않았습니다.</p>
         <p className="small">JLPT 레벨 구분은 공식 목록이 없어 일반적인 학습 범위를 참고한 추정입니다.</p>
         <p className="muted small">계정·서버·분석 도구가 없으며, 어떤 데이터도 외부로 전송하지 않습니다.</p>
