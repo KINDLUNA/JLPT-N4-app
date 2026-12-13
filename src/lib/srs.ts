@@ -65,3 +65,14 @@ export function buildQueue(
   });
   return [...due, ...picked];
 }
+
+/** 약점 점수: 틀린 횟수, 최근 평가(다시·어려움), 낮아진 EF. 0이면 약점 아님 */
+export const weakness = (r: Review) => r.lapses * 2 + (r.lastGrade === 0 ? 2 : r.lastGrade === 1 ? 1 : 0) + Math.max(0, (INITIAL_EASE - r.ease) * 2);
+
+/** 약점 집중 복습: 학습한 카드 중 약점 점수가 높은 순으로 n장 */
+export function weakCards(items: Item[], reviews: Map<string, Review>, n: number): Item[] {
+  return items
+    .filter((i) => reviews.has(i.id) && weakness(reviews.get(i.id)!) > 0)
+    .sort((a, b) => weakness(reviews.get(b.id)!) - weakness(reviews.get(a.id)!) || a.order - b.order)
+    .slice(0, n);
+}

@@ -217,3 +217,4 @@ a.btn.quick { min-height: 44px; font-size: 0.95rem; margin-top: -4px; }
 .badge-icon { font-size: 1.8rem; line-height: 1.2; font-weight: 700; }
 .badge-name { font-size: 0.7rem; font-weight: 700; word-break: keep-all; }
 .badge-sub { font-size: 0.62rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.grades.two { grid-template-columns: 1fr 1fr; }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildQueue, grade, MIN_EASE } from './srs';
+import { buildQueue, grade, MIN_EASE, weakCards } from './srs';
 import { addDays, diffDays } from './date';
 import type { Item, Review } from './types';
 
@@ -65,5 +65,21 @@ describe('buildQueue', () => {
     const lapsed = new Map(reviews).set('d1', { ...rv('d1', T), lapses: 3 });
     expect(buildQueue(items, lapsed, T, {}).map((i) => i.id)).toEqual(['d1', 'd2']);
     expect(buildQueue(items, lapsed, T, { vocab: 1 }, 1).map((i) => i.id)).toEqual(['d1', 'n1']);
+  });
+});
+
+describe('weakCards', () => {
+  const item = (id: string, order: number): Item => ({ id, kind: 'vocab', level: 'N5', stage: 2, order, front: id, meaningKo: id });
+  const rv = (itemId: string, p: Partial<Review>): Review => ({ itemId, ease: 2.5, intervalDays: 3, due: '2027-01-20', reps: 3, lapses: 0, lastGrade: 2, added: T, ...p });
+  const items = [item('ok', 0), item('hard', 1), item('lapsed', 2), item('again', 3), item('new', 4)];
+  const reviews = new Map([
+    ['ok', rv('ok', {})],
+    ['hard', rv('hard', { lastGrade: 1, ease: 2.35 })],
+    ['lapsed', rv('lapsed', { lapses: 3, ease: 1.9 })],
+    ['again', rv('again', { lastGrade: 0, lapses: 1 })],
+  ]);
+  it('약점 점수 높은 순, 잘 아는 카드·안 배운 카드 제외, 상한', () => {
+    expect(weakCards(items, reviews, 10).map((i) => i.id)).toEqual(['lapsed', 'again', 'hard']);
+    expect(weakCards(items, reviews, 1).map((i) => i.id)).toEqual(['lapsed']);
   });
 });

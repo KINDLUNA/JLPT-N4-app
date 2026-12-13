@@ -61,6 +61,7 @@ export default function Progress() {
         ) : (
           <p className="muted small">퀴즈를 풀면 자주 틀리는 유형·품사가 여기에 모입니다.</p>
         )}
+        <a className="btn primary wide" href="#/weak">🎯 자주 틀린 카드 집중 복습</a>
       </section>
 
       {/* 지난 주는 기록 있는 주만, 최근 8주 */}

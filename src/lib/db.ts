@@ -104,3 +104,13 @@ export async function saveQuizAnswer(date: string, ok: boolean, tags: string[], 
     }
   await Promise.all([...writes, tx.done]);
 }
+
+/** 약점 복습에서 모른 카드: 복습 일정은 그대로 두고 오늘 정규 복습에 다시 나오게 당김 + 학습 시간 기록 */
+export async function pullDue(itemId: string, date: string): Promise<void> {
+  const tx = (await db()).transaction(['reviews', 'days'], 'readwrite');
+  const [r, d] = await Promise.all([tx.objectStore('reviews').get(itemId), getDayIn(tx.objectStore('days'), date)]);
+  d.minutes += elapsedMinutes();
+  const writes: Promise<unknown>[] = [tx.objectStore('days').put(d)];
+  if (r && r.due > date) writes.push(tx.objectStore('reviews').put({ ...r, due: date }));
+  await Promise.all([...writes, tx.done]);
+}
