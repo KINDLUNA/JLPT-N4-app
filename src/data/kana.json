@@ -1,0 +1,2914 @@
+[
+ {
+  "id": "kana:あ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 0,
+  "front": "あ",
+  "reading": "a",
+  "meaningKo": "아",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:い",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 1,
+  "front": "い",
+  "reading": "i",
+  "meaningKo": "이",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:う",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 2,
+  "front": "う",
+  "reading": "u",
+  "meaningKo": "우",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:え",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 3,
+  "front": "え",
+  "reading": "e",
+  "meaningKo": "에",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:お",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 4,
+  "front": "お",
+  "reading": "o",
+  "meaningKo": "오",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:か",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 5,
+  "front": "か",
+  "reading": "ka",
+  "meaningKo": "카",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:き",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 6,
+  "front": "き",
+  "reading": "ki",
+  "meaningKo": "키",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:く",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 7,
+  "front": "く",
+  "reading": "ku",
+  "meaningKo": "쿠",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:け",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 8,
+  "front": "け",
+  "reading": "ke",
+  "meaningKo": "케",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:こ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 9,
+  "front": "こ",
+  "reading": "ko",
+  "meaningKo": "코",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:さ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 10,
+  "front": "さ",
+  "reading": "sa",
+  "meaningKo": "사",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:し",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 11,
+  "front": "し",
+  "reading": "shi",
+  "meaningKo": "시",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:す",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 12,
+  "front": "す",
+  "reading": "su",
+  "meaningKo": "스",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:せ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 13,
+  "front": "せ",
+  "reading": "se",
+  "meaningKo": "세",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:そ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 14,
+  "front": "そ",
+  "reading": "so",
+  "meaningKo": "소",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:た",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 15,
+  "front": "た",
+  "reading": "ta",
+  "meaningKo": "타",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ち",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 16,
+  "front": "ち",
+  "reading": "chi",
+  "meaningKo": "치",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:つ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 17,
+  "front": "つ",
+  "reading": "tsu",
+  "meaningKo": "츠",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:て",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 18,
+  "front": "て",
+  "reading": "te",
+  "meaningKo": "테",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:と",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 19,
+  "front": "と",
+  "reading": "to",
+  "meaningKo": "토",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:な",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 20,
+  "front": "な",
+  "reading": "na",
+  "meaningKo": "나",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:に",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 21,
+  "front": "に",
+  "reading": "ni",
+  "meaningKo": "니",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ぬ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 22,
+  "front": "ぬ",
+  "reading": "nu",
+  "meaningKo": "누",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ね",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 23,
+  "front": "ね",
+  "reading": "ne",
+  "meaningKo": "네",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:の",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 24,
+  "front": "の",
+  "reading": "no",
+  "meaningKo": "노",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:は",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 25,
+  "front": "は",
+  "reading": "ha",
+  "meaningKo": "하",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ひ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 26,
+  "front": "ひ",
+  "reading": "hi",
+  "meaningKo": "히",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ふ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 27,
+  "front": "ふ",
+  "reading": "fu",
+  "meaningKo": "후",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:へ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 28,
+  "front": "へ",
+  "reading": "he",
+  "meaningKo": "헤",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ほ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 29,
+  "front": "ほ",
+  "reading": "ho",
+  "meaningKo": "호",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ま",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 30,
+  "front": "ま",
+  "reading": "ma",
+  "meaningKo": "마",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:み",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 31,
+  "front": "み",
+  "reading": "mi",
+  "meaningKo": "미",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:む",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 32,
+  "front": "む",
+  "reading": "mu",
+  "meaningKo": "무",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:め",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 33,
+  "front": "め",
+  "reading": "me",
+  "meaningKo": "메",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:も",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 34,
+  "front": "も",
+  "reading": "mo",
+  "meaningKo": "모",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:や",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 35,
+  "front": "や",
+  "reading": "ya",
+  "meaningKo": "야",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ゆ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 36,
+  "front": "ゆ",
+  "reading": "yu",
+  "meaningKo": "유",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:よ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 37,
+  "front": "よ",
+  "reading": "yo",
+  "meaningKo": "요",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ら",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 38,
+  "front": "ら",
+  "reading": "ra",
+  "meaningKo": "라",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:り",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 39,
+  "front": "り",
+  "reading": "ri",
+  "meaningKo": "리",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:る",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 40,
+  "front": "る",
+  "reading": "ru",
+  "meaningKo": "루",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:れ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 41,
+  "front": "れ",
+  "reading": "re",
+  "meaningKo": "레",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ろ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 42,
+  "front": "ろ",
+  "reading": "ro",
+  "meaningKo": "로",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:わ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 43,
+  "front": "わ",
+  "reading": "wa",
+  "meaningKo": "와",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:を",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 44,
+  "front": "を",
+  "reading": "wo",
+  "meaningKo": "오",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ん",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 45,
+  "front": "ん",
+  "reading": "n",
+  "meaningKo": "응",
+  "tags": [
+   "hiragana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:が",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 46,
+  "front": "が",
+  "reading": "ga",
+  "meaningKo": "가",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぎ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 47,
+  "front": "ぎ",
+  "reading": "gi",
+  "meaningKo": "기",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぐ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 48,
+  "front": "ぐ",
+  "reading": "gu",
+  "meaningKo": "구",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:げ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 49,
+  "front": "げ",
+  "reading": "ge",
+  "meaningKo": "게",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ご",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 50,
+  "front": "ご",
+  "reading": "go",
+  "meaningKo": "고",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ざ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 51,
+  "front": "ざ",
+  "reading": "za",
+  "meaningKo": "자",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:じ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 52,
+  "front": "じ",
+  "reading": "ji",
+  "meaningKo": "지",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ず",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 53,
+  "front": "ず",
+  "reading": "zu",
+  "meaningKo": "즈",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぜ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 54,
+  "front": "ぜ",
+  "reading": "ze",
+  "meaningKo": "제",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぞ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 55,
+  "front": "ぞ",
+  "reading": "zo",
+  "meaningKo": "조",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:だ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 56,
+  "front": "だ",
+  "reading": "da",
+  "meaningKo": "다",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぢ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 57,
+  "front": "ぢ",
+  "reading": "ji",
+  "meaningKo": "지",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:づ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 58,
+  "front": "づ",
+  "reading": "zu",
+  "meaningKo": "즈",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:で",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 59,
+  "front": "で",
+  "reading": "de",
+  "meaningKo": "데",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ど",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 60,
+  "front": "ど",
+  "reading": "do",
+  "meaningKo": "도",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ば",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 61,
+  "front": "ば",
+  "reading": "ba",
+  "meaningKo": "바",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:び",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 62,
+  "front": "び",
+  "reading": "bi",
+  "meaningKo": "비",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぶ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 63,
+  "front": "ぶ",
+  "reading": "bu",
+  "meaningKo": "부",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:べ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 64,
+  "front": "べ",
+  "reading": "be",
+  "meaningKo": "베",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぼ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 65,
+  "front": "ぼ",
+  "reading": "bo",
+  "meaningKo": "보",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぱ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 66,
+  "front": "ぱ",
+  "reading": "pa",
+  "meaningKo": "파",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぴ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 67,
+  "front": "ぴ",
+  "reading": "pi",
+  "meaningKo": "피",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぷ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 68,
+  "front": "ぷ",
+  "reading": "pu",
+  "meaningKo": "푸",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぺ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 69,
+  "front": "ぺ",
+  "reading": "pe",
+  "meaningKo": "페",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ぽ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 70,
+  "front": "ぽ",
+  "reading": "po",
+  "meaningKo": "포",
+  "tags": [
+   "hiragana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:きゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 71,
+  "front": "きゃ",
+  "reading": "kya",
+  "meaningKo": "캬",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:きゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 72,
+  "front": "きゅ",
+  "reading": "kyu",
+  "meaningKo": "큐",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:きょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 73,
+  "front": "きょ",
+  "reading": "kyo",
+  "meaningKo": "쿄",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:しゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 74,
+  "front": "しゃ",
+  "reading": "sha",
+  "meaningKo": "샤",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:しゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 75,
+  "front": "しゅ",
+  "reading": "shu",
+  "meaningKo": "슈",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:しょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 76,
+  "front": "しょ",
+  "reading": "sho",
+  "meaningKo": "쇼",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ちゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 77,
+  "front": "ちゃ",
+  "reading": "cha",
+  "meaningKo": "챠",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ちゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 78,
+  "front": "ちゅ",
+  "reading": "chu",
+  "meaningKo": "츄",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ちょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 79,
+  "front": "ちょ",
+  "reading": "cho",
+  "meaningKo": "쵸",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:にゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 80,
+  "front": "にゃ",
+  "reading": "nya",
+  "meaningKo": "냐",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:にゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 81,
+  "front": "にゅ",
+  "reading": "nyu",
+  "meaningKo": "뉴",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:にょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 82,
+  "front": "にょ",
+  "reading": "nyo",
+  "meaningKo": "뇨",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ひゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 83,
+  "front": "ひゃ",
+  "reading": "hya",
+  "meaningKo": "햐",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ひゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 84,
+  "front": "ひゅ",
+  "reading": "hyu",
+  "meaningKo": "휴",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ひょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 85,
+  "front": "ひょ",
+  "reading": "hyo",
+  "meaningKo": "효",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:みゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 86,
+  "front": "みゃ",
+  "reading": "mya",
+  "meaningKo": "먀",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:みゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 87,
+  "front": "みゅ",
+  "reading": "myu",
+  "meaningKo": "뮤",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:みょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 88,
+  "front": "みょ",
+  "reading": "myo",
+  "meaningKo": "묘",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:りゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 89,
+  "front": "りゃ",
+  "reading": "rya",
+  "meaningKo": "랴",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:りゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 90,
+  "front": "りゅ",
+  "reading": "ryu",
+  "meaningKo": "류",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:りょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 91,
+  "front": "りょ",
+  "reading": "ryo",
+  "meaningKo": "료",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ぎゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 92,
+  "front": "ぎゃ",
+  "reading": "gya",
+  "meaningKo": "갸",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ぎゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 93,
+  "front": "ぎゅ",
+  "reading": "gyu",
+  "meaningKo": "규",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ぎょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 94,
+  "front": "ぎょ",
+  "reading": "gyo",
+  "meaningKo": "교",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:じゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 95,
+  "front": "じゃ",
+  "reading": "ja",
+  "meaningKo": "쟈",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:じゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 96,
+  "front": "じゅ",
+  "reading": "ju",
+  "meaningKo": "쥬",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:じょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 97,
+  "front": "じょ",
+  "reading": "jo",
+  "meaningKo": "죠",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:びゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 98,
+  "front": "びゃ",
+  "reading": "bya",
+  "meaningKo": "뱌",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:びゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 99,
+  "front": "びゅ",
+  "reading": "byu",
+  "meaningKo": "뷰",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:びょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 100,
+  "front": "びょ",
+  "reading": "byo",
+  "meaningKo": "뵤",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ぴゃ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 101,
+  "front": "ぴゃ",
+  "reading": "pya",
+  "meaningKo": "퍄",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ぴゅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 102,
+  "front": "ぴゅ",
+  "reading": "pyu",
+  "meaningKo": "퓨",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ぴょ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 103,
+  "front": "ぴょ",
+  "reading": "pyo",
+  "meaningKo": "표",
+  "tags": [
+   "hiragana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ア",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 104,
+  "front": "ア",
+  "reading": "a",
+  "meaningKo": "아",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:イ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 105,
+  "front": "イ",
+  "reading": "i",
+  "meaningKo": "이",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ウ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 106,
+  "front": "ウ",
+  "reading": "u",
+  "meaningKo": "우",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:エ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 107,
+  "front": "エ",
+  "reading": "e",
+  "meaningKo": "에",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:オ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 108,
+  "front": "オ",
+  "reading": "o",
+  "meaningKo": "오",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:カ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 109,
+  "front": "カ",
+  "reading": "ka",
+  "meaningKo": "카",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:キ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 110,
+  "front": "キ",
+  "reading": "ki",
+  "meaningKo": "키",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ク",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 111,
+  "front": "ク",
+  "reading": "ku",
+  "meaningKo": "쿠",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ケ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 112,
+  "front": "ケ",
+  "reading": "ke",
+  "meaningKo": "케",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:コ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 113,
+  "front": "コ",
+  "reading": "ko",
+  "meaningKo": "코",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:サ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 114,
+  "front": "サ",
+  "reading": "sa",
+  "meaningKo": "사",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:シ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 115,
+  "front": "シ",
+  "reading": "shi",
+  "meaningKo": "시",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ス",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 116,
+  "front": "ス",
+  "reading": "su",
+  "meaningKo": "스",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:セ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 117,
+  "front": "セ",
+  "reading": "se",
+  "meaningKo": "세",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ソ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 118,
+  "front": "ソ",
+  "reading": "so",
+  "meaningKo": "소",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:タ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 119,
+  "front": "タ",
+  "reading": "ta",
+  "meaningKo": "타",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:チ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 120,
+  "front": "チ",
+  "reading": "chi",
+  "meaningKo": "치",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ツ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 121,
+  "front": "ツ",
+  "reading": "tsu",
+  "meaningKo": "츠",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:テ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 122,
+  "front": "テ",
+  "reading": "te",
+  "meaningKo": "테",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ト",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 123,
+  "front": "ト",
+  "reading": "to",
+  "meaningKo": "토",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ナ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 124,
+  "front": "ナ",
+  "reading": "na",
+  "meaningKo": "나",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ニ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 125,
+  "front": "ニ",
+  "reading": "ni",
+  "meaningKo": "니",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ヌ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 126,
+  "front": "ヌ",
+  "reading": "nu",
+  "meaningKo": "누",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ネ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 127,
+  "front": "ネ",
+  "reading": "ne",
+  "meaningKo": "네",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ノ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 128,
+  "front": "ノ",
+  "reading": "no",
+  "meaningKo": "노",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ハ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 129,
+  "front": "ハ",
+  "reading": "ha",
+  "meaningKo": "하",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ヒ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 130,
+  "front": "ヒ",
+  "reading": "hi",
+  "meaningKo": "히",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:フ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 131,
+  "front": "フ",
+  "reading": "fu",
+  "meaningKo": "후",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ヘ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 132,
+  "front": "ヘ",
+  "reading": "he",
+  "meaningKo": "헤",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ホ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 133,
+  "front": "ホ",
+  "reading": "ho",
+  "meaningKo": "호",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:マ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 134,
+  "front": "マ",
+  "reading": "ma",
+  "meaningKo": "마",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ミ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 135,
+  "front": "ミ",
+  "reading": "mi",
+  "meaningKo": "미",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ム",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 136,
+  "front": "ム",
+  "reading": "mu",
+  "meaningKo": "무",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:メ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 137,
+  "front": "メ",
+  "reading": "me",
+  "meaningKo": "메",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:モ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 138,
+  "front": "モ",
+  "reading": "mo",
+  "meaningKo": "모",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ヤ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 139,
+  "front": "ヤ",
+  "reading": "ya",
+  "meaningKo": "야",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ユ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 140,
+  "front": "ユ",
+  "reading": "yu",
+  "meaningKo": "유",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ヨ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 141,
+  "front": "ヨ",
+  "reading": "yo",
+  "meaningKo": "요",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ラ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 142,
+  "front": "ラ",
+  "reading": "ra",
+  "meaningKo": "라",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:リ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 143,
+  "front": "リ",
+  "reading": "ri",
+  "meaningKo": "리",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ル",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 144,
+  "front": "ル",
+  "reading": "ru",
+  "meaningKo": "루",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:レ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 145,
+  "front": "レ",
+  "reading": "re",
+  "meaningKo": "레",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ロ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 146,
+  "front": "ロ",
+  "reading": "ro",
+  "meaningKo": "로",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ワ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 147,
+  "front": "ワ",
+  "reading": "wa",
+  "meaningKo": "와",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ヲ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 148,
+  "front": "ヲ",
+  "reading": "wo",
+  "meaningKo": "오",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ン",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 149,
+  "front": "ン",
+  "reading": "n",
+  "meaningKo": "응",
+  "tags": [
+   "katakana",
+   "basic"
+  ]
+ },
+ {
+  "id": "kana:ガ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 150,
+  "front": "ガ",
+  "reading": "ga",
+  "meaningKo": "가",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ギ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 151,
+  "front": "ギ",
+  "reading": "gi",
+  "meaningKo": "기",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:グ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 152,
+  "front": "グ",
+  "reading": "gu",
+  "meaningKo": "구",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ゲ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 153,
+  "front": "ゲ",
+  "reading": "ge",
+  "meaningKo": "게",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ゴ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 154,
+  "front": "ゴ",
+  "reading": "go",
+  "meaningKo": "고",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ザ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 155,
+  "front": "ザ",
+  "reading": "za",
+  "meaningKo": "자",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ジ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 156,
+  "front": "ジ",
+  "reading": "ji",
+  "meaningKo": "지",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ズ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 157,
+  "front": "ズ",
+  "reading": "zu",
+  "meaningKo": "즈",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ゼ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 158,
+  "front": "ゼ",
+  "reading": "ze",
+  "meaningKo": "제",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ゾ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 159,
+  "front": "ゾ",
+  "reading": "zo",
+  "meaningKo": "조",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ダ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 160,
+  "front": "ダ",
+  "reading": "da",
+  "meaningKo": "다",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ヂ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 161,
+  "front": "ヂ",
+  "reading": "ji",
+  "meaningKo": "지",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ヅ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 162,
+  "front": "ヅ",
+  "reading": "zu",
+  "meaningKo": "즈",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:デ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 163,
+  "front": "デ",
+  "reading": "de",
+  "meaningKo": "데",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ド",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 164,
+  "front": "ド",
+  "reading": "do",
+  "meaningKo": "도",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:バ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 165,
+  "front": "バ",
+  "reading": "ba",
+  "meaningKo": "바",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ビ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 166,
+  "front": "ビ",
+  "reading": "bi",
+  "meaningKo": "비",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ブ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 167,
+  "front": "ブ",
+  "reading": "bu",
+  "meaningKo": "부",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ベ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 168,
+  "front": "ベ",
+  "reading": "be",
+  "meaningKo": "베",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ボ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 169,
+  "front": "ボ",
+  "reading": "bo",
+  "meaningKo": "보",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:パ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 170,
+  "front": "パ",
+  "reading": "pa",
+  "meaningKo": "파",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ピ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 171,
+  "front": "ピ",
+  "reading": "pi",
+  "meaningKo": "피",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:プ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 172,
+  "front": "プ",
+  "reading": "pu",
+  "meaningKo": "푸",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ペ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 173,
+  "front": "ペ",
+  "reading": "pe",
+  "meaningKo": "페",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:ポ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 174,
+  "front": "ポ",
+  "reading": "po",
+  "meaningKo": "포",
+  "tags": [
+   "katakana",
+   "dakuon"
+  ]
+ },
+ {
+  "id": "kana:キャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 175,
+  "front": "キャ",
+  "reading": "kya",
+  "meaningKo": "캬",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:キュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 176,
+  "front": "キュ",
+  "reading": "kyu",
+  "meaningKo": "큐",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:キョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 177,
+  "front": "キョ",
+  "reading": "kyo",
+  "meaningKo": "쿄",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:シャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 178,
+  "front": "シャ",
+  "reading": "sha",
+  "meaningKo": "샤",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:シュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 179,
+  "front": "シュ",
+  "reading": "shu",
+  "meaningKo": "슈",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ショ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 180,
+  "front": "ショ",
+  "reading": "sho",
+  "meaningKo": "쇼",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:チャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 181,
+  "front": "チャ",
+  "reading": "cha",
+  "meaningKo": "챠",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:チュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 182,
+  "front": "チュ",
+  "reading": "chu",
+  "meaningKo": "츄",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:チョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 183,
+  "front": "チョ",
+  "reading": "cho",
+  "meaningKo": "쵸",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ニャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 184,
+  "front": "ニャ",
+  "reading": "nya",
+  "meaningKo": "냐",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ニュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 185,
+  "front": "ニュ",
+  "reading": "nyu",
+  "meaningKo": "뉴",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ニョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 186,
+  "front": "ニョ",
+  "reading": "nyo",
+  "meaningKo": "뇨",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ヒャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 187,
+  "front": "ヒャ",
+  "reading": "hya",
+  "meaningKo": "햐",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ヒュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 188,
+  "front": "ヒュ",
+  "reading": "hyu",
+  "meaningKo": "휴",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ヒョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 189,
+  "front": "ヒョ",
+  "reading": "hyo",
+  "meaningKo": "효",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ミャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 190,
+  "front": "ミャ",
+  "reading": "mya",
+  "meaningKo": "먀",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ミュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 191,
+  "front": "ミュ",
+  "reading": "myu",
+  "meaningKo": "뮤",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ミョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 192,
+  "front": "ミョ",
+  "reading": "myo",
+  "meaningKo": "묘",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:リャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 193,
+  "front": "リャ",
+  "reading": "rya",
+  "meaningKo": "랴",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:リュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 194,
+  "front": "リュ",
+  "reading": "ryu",
+  "meaningKo": "류",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:リョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 195,
+  "front": "リョ",
+  "reading": "ryo",
+  "meaningKo": "료",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ギャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 196,
+  "front": "ギャ",
+  "reading": "gya",
+  "meaningKo": "갸",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ギュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 197,
+  "front": "ギュ",
+  "reading": "gyu",
+  "meaningKo": "규",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ギョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 198,
+  "front": "ギョ",
+  "reading": "gyo",
+  "meaningKo": "교",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ジャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 199,
+  "front": "ジャ",
+  "reading": "ja",
+  "meaningKo": "쟈",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ジュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 200,
+  "front": "ジュ",
+  "reading": "ju",
+  "meaningKo": "쥬",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ジョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 201,
+  "front": "ジョ",
+  "reading": "jo",
+  "meaningKo": "죠",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ビャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 202,
+  "front": "ビャ",
+  "reading": "bya",
+  "meaningKo": "뱌",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ビュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 203,
+  "front": "ビュ",
+  "reading": "byu",
+  "meaningKo": "뷰",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ビョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 204,
+  "front": "ビョ",
+  "reading": "byo",
+  "meaningKo": "뵤",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ピャ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 205,
+  "front": "ピャ",
+  "reading": "pya",
+  "meaningKo": "퍄",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ピュ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 206,
+  "front": "ピュ",
+  "reading": "pyu",
+  "meaningKo": "퓨",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ },
+ {
+  "id": "kana:ピョ",
+  "kind": "kana",
+  "level": "N5",
+  "stage": 1,
+  "order": 207,
+  "front": "ピョ",
+  "reading": "pyo",
+  "meaningKo": "표",
+  "tags": [
+   "katakana",
+   "yoon"
+  ]
+ }
+]

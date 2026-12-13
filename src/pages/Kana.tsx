@@ -1,3 +1,186 @@
+import { useEffect, useState } from 'react';
+import kanaData from '../data/kana.json';
+import type { Item } from '../lib/types';
+import { getKV, setKV } from '../lib/db';
+import { accuracy, label, options, pickNext, type Stats } from '../lib/kana';
+import { speak, useJaVoice } from '../lib/tts';
+
+const KANA = kanaData as Item[];
+const GROUPS = [
+  { id: 'basic', name: '기본' },
+  { id: 'dakuon', name: '탁음' },
+  { id: 'yoon', name: '요음' },
+];
+const SESSION = 20;
+// 기본 46자를 오십음도 5열 배치로 (-1 = 빈칸)
+const BASIC_LAYOUT = [...Array(35).keys(), 35, -1, 36, -1, 37, 38, 39, 40, 41, 42, 43, -1, -1, -1, 44, 45];
+
+type Mode = 'table' | 'read' | 'pick'; // 표 / 글자→발음 / 발음→글자
+
 export default function Kana() {
-  return <p className="muted">준비 중입니다.</p>;
+  const [script, setScript] = useState<'hiragana' | 'katakana'>('hiragana');
+  const [groups, setGroups] = useState(['basic']);
+  const [mode, setMode] = useState<Mode>('table');
+  const [stats, setStats] = useState<Stats>({});
+  useEffect(() => void getKV<Stats>('kanaStats', {}).then(setStats), []);
+
+  const pool = KANA.filter((k) => k.tags![0] === script && groups.includes(k.tags![1]));
+  const toggle = (g: string) =>
+    setGroups((gs) => (gs.includes(g) ? (gs.length > 1 ? gs.filter((x) => x !== g) : gs) : [...gs, g]));
+
+  const record = (k: Item, ok: boolean) => {
+    const s = stats[k.front] ?? { c: 0, w: 0 };
+    const next = { ...stats, [k.front]: ok ? { ...s, c: s.c + 1 } : { ...s, w: s.w + 1 } };
+    setStats(next);
+    setKV('kanaStats', next); // 답할 때마다 저장 → 중간 이탈해도 유지
+  };
+
+  return (
+    <>
+      <div className="seg">
+        <button className={script === 'hiragana' ? 'on' : ''} onClick={() => setScript('hiragana')}>히라가나</button>
+        <button className={script === 'katakana' ? 'on' : ''} onClick={() => setScript('katakana')}>가타카나</button>
+      </div>
+      <div className="seg">
+        {GROUPS.map((g) => (
+          <button key={g.id} className={groups.includes(g.id) ? 'on' : ''} onClick={() => toggle(g.id)} aria-pressed={groups.includes(g.id)}>
+            {g.name}
+          </button>
+        ))}
+      </div>
+      <div className="seg">
+        <button className={mode === 'table' ? 'on' : ''} onClick={() => setMode('table')}>표</button>
+        <button className={mode === 'read' ? 'on' : ''} onClick={() => setMode('read')}>글자→발음</button>
+        <button className={mode === 'pick' ? 'on' : ''} onClick={() => setMode('pick')}>발음→글자</button>
+      </div>
+      {mode === 'table' ? (
+        <Table pool={pool} stats={stats} />
+      ) : (
+        <Drill key={mode + script + groups.join()} pool={pool} stats={stats} reverse={mode === 'pick'} onAnswer={record} />
+      )}
+    </>
+  );
+}
+
+function Table({ pool, stats }: { pool: Item[]; stats: Stats }) {
+  const voice = useJaVoice();
+  const cell = (k: Item) => {
+    const acc = accuracy(stats[k.front]);
+    return (
+      <button key={k.id} className="kana-cell" onClick={() => speak(k.front)}>
+        <span className="kana-char">{k.front}</span>
+        <span className="kana-sub">{label(k)}</span>
+        {acc !== undefined && <span className={`kana-acc ${acc >= 0.8 ? 'good' : acc < 0.5 ? 'bad' : ''}`}>{Math.round(acc * 100)}%</span>}
+      </button>
+    );
+  };
+  return (
+    <>
+      {!voice && <p className="muted small">이 기기에 일본어 음성이 없어 발음 재생을 할 수 없습니다. (설정 → 언어에서 일본어 음성을 추가하면 됩니다)</p>}
+      {GROUPS.map((g) => {
+        const items = pool.filter((k) => k.tags![1] === g.id);
+        if (!items.length) return null;
+        const yoon = g.id === 'yoon';
+        return (
+          <section key={g.id} className="card">
+            <h2 className="h2">{g.name}</h2>
+            <div className={`kana-grid ${yoon ? 'cols3' : ''}`}>
+              {g.id === 'basic' ? BASIC_LAYOUT.map((i, n) => (i < 0 ? <span key={'x' + n} /> : cell(items[i]))) : items.map(cell)}
+            </div>
+          </section>
+        );
+      })}
+      {pool.some((k) => k.tags![1] === 'basic') && <Rules voice={voice} />}
+    </>
+  );
+}
+
+const RULES = [
+  { t: '촉음 っ/ッ', d: '작은 つ는 다음 자음 앞에서 한 박자 멈춤', ex: [['きって', '우표'], ['がっこう', '학교']] },
+  { t: '장음', d: '모음을 한 박자 더 길게. 가타카나는 ー로 표시', ex: [['おかあさん', '어머니'], ['せんせい', '선생님'], ['コーヒー', '커피']] },
+];
+
+function Rules({ voice }: { voice: boolean }) {
+  return (
+    <section className="card">
+      <h2 className="h2">촉음·장음</h2>
+      {RULES.map((r) => (
+        <div key={r.t} className="rule">
+          <b>{r.t}</b> <span className="muted small">{r.d}</span>
+          <div className="rule-ex">
+            {r.ex.map(([ja, ko]) => (
+              <button key={ja} onClick={() => speak(ja)} disabled={!voice}>
+                {ja} <span className="muted small">{ko}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats; reverse: boolean; onAnswer: (k: Item, ok: boolean) => void }) {
+  const voice = useJaVoice();
+  const [n, setN] = useState(0);
+  const [score, setScore] = useState(0);
+  const [wrong, setWrong] = useState<Item[]>([]);
+  const [q, setQ] = useState(() => newQ(pool, stats));
+  const [picked, setPicked] = useState<Item>();
+
+  const next = () => {
+    setPicked(undefined);
+    setN((x) => x + 1);
+    setQ(newQ(pool, stats, q.target.id));
+  };
+
+  const answer = (k: Item) => {
+    if (picked) return;
+    const ok = label(k) === label(q.target);
+    setPicked(k);
+    onAnswer(q.target, ok);
+    speak(q.target.front);
+    if (ok) {
+      setScore((s) => s + 1);
+      setTimeout(next, 700);
+    } else setWrong((w) => (w.includes(q.target) ? w : [...w, q.target]));
+  };
+
+  if (n >= SESSION)
+    return (
+      <section className="card center">
+        <p className="big">{score} / {SESSION}</p>
+        {wrong.length > 0 && <p>틀린 글자: <span className="ja">{wrong.map((k) => k.front).join(' ')}</span></p>}
+        <button className="primary" onClick={() => { setN(0); setScore(0); setWrong([]); setQ(newQ(pool, stats)); setPicked(undefined); }}>한 번 더</button>
+      </section>
+    );
+
+  const t = q.target;
+  return (
+    <section className="card">
+      <p className="muted small">{n + 1} / {SESSION} · 정답 {score}</p>
+      <div className="prompt">
+        {reverse ? <span className="prompt-ko">{label(t)}</span> : <span className="kana-char huge">{t.front}</span>}
+        {reverse && voice && <button onClick={() => speak(t.front)} aria-label="발음 듣기">🔊</button>}
+      </div>
+      <div className="opts">
+        {q.opts.map((k) => {
+          const st = picked && (label(k) === label(t) ? 'good' : k === picked ? 'bad' : '');
+          return (
+            <button key={k.id} className={`opt ${st || ''} ${reverse ? 'ja-opt' : ''}`} onClick={() => answer(k)}>
+              {reverse ? k.front : label(k)}
+            </button>
+          );
+        })}
+      </div>
+      {picked && label(picked) !== label(t) && (
+        <button className="primary wide" onClick={next}>다음</button>
+      )}
+    </section>
+  );
+}
+
+function newQ(pool: Item[], stats: Stats, prevId?: string) {
+  const target = pickNext(pool, stats, prevId);
+  return { target, opts: options(target, pool) };
 }
