@@ -1,0 +1,10426 @@
+[
+ {
+  "id": "vocab:赤ちゃん",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 0,
+  "front": "赤ちゃん",
+  "reading": "あかちゃん",
+  "meaningKo": "아기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:赤ん坊",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 1,
+  "front": "赤ん坊",
+  "reading": "あかんぼう",
+  "meaningKo": "갓난아기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:親",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 2,
+  "front": "親",
+  "reading": "おや",
+  "meaningKo": "부모",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:息子",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 3,
+  "front": "息子",
+  "reading": "むすこ",
+  "meaningKo": "아들",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:娘",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 4,
+  "front": "娘",
+  "reading": "むすめ",
+  "meaningKo": "딸",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:お嬢さん",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 5,
+  "front": "お嬢さん",
+  "reading": "おじょうさん",
+  "meaningKo": "따님, 아가씨",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:夫",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 6,
+  "front": "夫",
+  "reading": "おっと",
+  "meaningKo": "(나의) 남편",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:妻",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 7,
+  "front": "妻",
+  "reading": "つま",
+  "meaningKo": "(나의) 아내",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:家内",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 8,
+  "front": "家内",
+  "reading": "かない",
+  "meaningKo": "(나의) 아내, 집사람",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:主人",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 9,
+  "front": "主人",
+  "reading": "しゅじん",
+  "meaningKo": "남편, 주인",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ご主人",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 10,
+  "front": "ご主人",
+  "reading": "ごしゅじん",
+  "meaningKo": "(남의) 남편",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:僕",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 11,
+  "front": "僕",
+  "reading": "ぼく",
+  "meaningKo": "나(남자)",
+  "tags": [
+   "대명사"
+  ]
+ },
+ {
+  "id": "vocab:君",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 12,
+  "front": "君",
+  "reading": "きみ",
+  "meaningKo": "너, 자네",
+  "tags": [
+   "대명사"
+  ]
+ },
+ {
+  "id": "vocab:彼ら",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 13,
+  "front": "彼ら",
+  "reading": "かれら",
+  "meaningKo": "그들",
+  "tags": [
+   "대명사"
+  ]
+ },
+ {
+  "id": "vocab:皆",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 14,
+  "front": "皆",
+  "reading": "みな",
+  "meaningKo": "모두",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:客",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 15,
+  "front": "客",
+  "reading": "きゃく",
+  "meaningKo": "손님",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:お客さん",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 16,
+  "front": "お客さん",
+  "reading": "おきゃくさん",
+  "meaningKo": "손님",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:先輩",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 17,
+  "front": "先輩",
+  "reading": "せんぱい",
+  "meaningKo": "선배",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:後輩",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 18,
+  "front": "後輩",
+  "reading": "こうはい",
+  "meaningKo": "후배",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:社長",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 19,
+  "front": "社長",
+  "reading": "しゃちょう",
+  "meaningKo": "사장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:部長",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 20,
+  "front": "部長",
+  "reading": "ぶちょう",
+  "meaningKo": "부장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:課長",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 21,
+  "front": "課長",
+  "reading": "かちょう",
+  "meaningKo": "과장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:店員",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 22,
+  "front": "店員",
+  "reading": "てんいん",
+  "meaningKo": "점원",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:運転手",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 23,
+  "front": "運転手",
+  "reading": "うんてんしゅ",
+  "meaningKo": "운전기사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:看護師",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 24,
+  "front": "看護師",
+  "reading": "かんごし",
+  "meaningKo": "간호사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:歯医者",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 25,
+  "front": "歯医者",
+  "reading": "はいしゃ",
+  "meaningKo": "치과 의사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:公務員",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 26,
+  "front": "公務員",
+  "reading": "こうむいん",
+  "meaningKo": "공무원",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:大学生",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 27,
+  "front": "大学生",
+  "reading": "だいがくせい",
+  "meaningKo": "대학생",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:高校生",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 28,
+  "front": "高校生",
+  "reading": "こうこうせい",
+  "meaningKo": "고등학생",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:中学生",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 29,
+  "front": "中学生",
+  "reading": "ちゅうがくせい",
+  "meaningKo": "중학생",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:小学生",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 30,
+  "front": "小学生",
+  "reading": "しょうがくせい",
+  "meaningKo": "초등학생",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:校長",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 31,
+  "front": "校長",
+  "reading": "こうちょう",
+  "meaningKo": "교장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:市民",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 32,
+  "front": "市民",
+  "reading": "しみん",
+  "meaningKo": "시민",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:男性",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 33,
+  "front": "男性",
+  "reading": "だんせい",
+  "meaningKo": "남성",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:女性",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 34,
+  "front": "女性",
+  "reading": "じょせい",
+  "meaningKo": "여성",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:泥棒",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 35,
+  "front": "泥棒",
+  "reading": "どろぼう",
+  "meaningKo": "도둑",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:アナウンサー",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 36,
+  "front": "アナウンサー",
+  "meaningKo": "아나운서",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:子",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 37,
+  "front": "子",
+  "reading": "こ",
+  "meaningKo": "아이",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:人口",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 38,
+  "front": "人口",
+  "reading": "じんこう",
+  "meaningKo": "인구",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:昔",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 39,
+  "front": "昔",
+  "reading": "むかし",
+  "meaningKo": "옛날",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:最近",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 40,
+  "front": "最近",
+  "reading": "さいきん",
+  "meaningKo": "최근",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:最初",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 41,
+  "front": "最初",
+  "reading": "さいしょ",
+  "meaningKo": "최초, 처음",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:最後",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 42,
+  "front": "最後",
+  "reading": "さいご",
+  "meaningKo": "마지막",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:今度",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 43,
+  "front": "今度",
+  "reading": "こんど",
+  "meaningKo": "이번, 다음번",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:この間",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 44,
+  "front": "この間",
+  "reading": "このあいだ",
+  "meaningKo": "요전, 지난번",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:さっき",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 45,
+  "front": "さっき",
+  "meaningKo": "아까",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:これから",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 46,
+  "front": "これから",
+  "meaningKo": "앞으로, 지금부터",
+  "tags": [
+   "표현"
+  ]
+ },
+ {
+  "id": "vocab:将来",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 47,
+  "front": "将来",
+  "reading": "しょうらい",
+  "meaningKo": "장래",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:再来週",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 48,
+  "front": "再来週",
+  "reading": "さらいしゅう",
+  "meaningKo": "다다음 주",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:再来月",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 49,
+  "front": "再来月",
+  "reading": "さらいげつ",
+  "meaningKo": "다다음 달",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:再来年",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 50,
+  "front": "再来年",
+  "reading": "さらいねん",
+  "meaningKo": "내후년",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:昼間",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 51,
+  "front": "昼間",
+  "reading": "ひるま",
+  "meaningKo": "낮 동안",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:昼休み",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 52,
+  "front": "昼休み",
+  "reading": "ひるやすみ",
+  "meaningKo": "점심시간",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:夜中",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 53,
+  "front": "夜中",
+  "reading": "よなか",
+  "meaningKo": "한밤중",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:時代",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 54,
+  "front": "時代",
+  "reading": "じだい",
+  "meaningKo": "시대",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:季節",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 55,
+  "front": "季節",
+  "reading": "きせつ",
+  "meaningKo": "계절",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:間",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 56,
+  "front": "間",
+  "reading": "あいだ",
+  "meaningKo": "사이, 동안",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:途中",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 57,
+  "front": "途中",
+  "reading": "とちゅう",
+  "meaningKo": "도중",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:以上",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 58,
+  "front": "以上",
+  "reading": "いじょう",
+  "meaningKo": "이상",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:以下",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 59,
+  "front": "以下",
+  "reading": "いか",
+  "meaningKo": "이하",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:以内",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 60,
+  "front": "以内",
+  "reading": "いない",
+  "meaningKo": "이내",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:以外",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 61,
+  "front": "以外",
+  "reading": "いがい",
+  "meaningKo": "이외",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:予定",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 62,
+  "front": "予定",
+  "reading": "よてい",
+  "meaningKo": "예정",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:都合",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 63,
+  "front": "都合",
+  "reading": "つごう",
+  "meaningKo": "사정, 형편",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:久しぶり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 64,
+  "front": "久しぶり",
+  "reading": "ひさしぶり",
+  "meaningKo": "오랜만",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:会場",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 65,
+  "front": "会場",
+  "reading": "かいじょう",
+  "meaningKo": "회장(행사장)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:会議室",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 66,
+  "front": "会議室",
+  "reading": "かいぎしつ",
+  "meaningKo": "회의실",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:事務所",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 67,
+  "front": "事務所",
+  "reading": "じむしょ",
+  "meaningKo": "사무소",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:受付",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 68,
+  "front": "受付",
+  "reading": "うけつけ",
+  "meaningKo": "접수(처)",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:工場",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 69,
+  "front": "工場",
+  "reading": "こうじょう",
+  "meaningKo": "공장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:空港",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 70,
+  "front": "空港",
+  "reading": "くうこう",
+  "meaningKo": "공항",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:飛行場",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 71,
+  "front": "飛行場",
+  "reading": "ひこうじょう",
+  "meaningKo": "비행장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:港",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 72,
+  "front": "港",
+  "reading": "みなと",
+  "meaningKo": "항구",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:駐車場",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 73,
+  "front": "駐車場",
+  "reading": "ちゅうしゃじょう",
+  "meaningKo": "주차장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:美術館",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 74,
+  "front": "美術館",
+  "reading": "びじゅつかん",
+  "meaningKo": "미술관",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:動物園",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 75,
+  "front": "動物園",
+  "reading": "どうぶつえん",
+  "meaningKo": "동물원",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:神社",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 76,
+  "front": "神社",
+  "reading": "じんじゃ",
+  "meaningKo": "신사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:寺",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 77,
+  "front": "寺",
+  "reading": "てら",
+  "meaningKo": "절",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:教会",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 78,
+  "front": "教会",
+  "reading": "きょうかい",
+  "meaningKo": "교회",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:小学校",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 79,
+  "front": "小学校",
+  "reading": "しょうがっこう",
+  "meaningKo": "초등학교",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:中学校",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 80,
+  "front": "中学校",
+  "reading": "ちゅうがっこう",
+  "meaningKo": "중학교",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:高校",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 81,
+  "front": "高校",
+  "reading": "こうこう",
+  "meaningKo": "고등학교",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:講堂",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 82,
+  "front": "講堂",
+  "reading": "こうどう",
+  "meaningKo": "강당",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:屋上",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 83,
+  "front": "屋上",
+  "reading": "おくじょう",
+  "meaningKo": "옥상",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:売り場",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 84,
+  "front": "売り場",
+  "reading": "うりば",
+  "meaningKo": "매장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:床屋",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 85,
+  "front": "床屋",
+  "reading": "とこや",
+  "meaningKo": "이발소",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:旅館",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 86,
+  "front": "旅館",
+  "reading": "りょかん",
+  "meaningKo": "여관",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:下宿",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 87,
+  "front": "下宿",
+  "reading": "げしゅく",
+  "meaningKo": "하숙",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:田舎",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 88,
+  "front": "田舎",
+  "reading": "いなか",
+  "meaningKo": "시골",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:郊外",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 89,
+  "front": "郊外",
+  "reading": "こうがい",
+  "meaningKo": "교외",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:近所",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 90,
+  "front": "近所",
+  "reading": "きんじょ",
+  "meaningKo": "근처, 이웃",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:島",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 91,
+  "front": "島",
+  "reading": "しま",
+  "meaningKo": "섬",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:湖",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 92,
+  "front": "湖",
+  "reading": "みずうみ",
+  "meaningKo": "호수",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:森",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 93,
+  "front": "森",
+  "reading": "もり",
+  "meaningKo": "숲",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:林",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 94,
+  "front": "林",
+  "reading": "はやし",
+  "meaningKo": "숲(작은 숲)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:坂",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 95,
+  "front": "坂",
+  "reading": "さか",
+  "meaningKo": "언덕, 비탈",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:海岸",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 96,
+  "front": "海岸",
+  "reading": "かいがん",
+  "meaningKo": "해안",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:世界",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 97,
+  "front": "世界",
+  "reading": "せかい",
+  "meaningKo": "세계",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:市",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 98,
+  "front": "市",
+  "reading": "し",
+  "meaningKo": "시(도시)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:県",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 99,
+  "front": "県",
+  "reading": "けん",
+  "meaningKo": "현(행정 구역)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アジア",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 100,
+  "front": "アジア",
+  "meaningKo": "아시아",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アメリカ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 101,
+  "front": "アメリカ",
+  "meaningKo": "미국",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アフリカ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 102,
+  "front": "アフリカ",
+  "meaningKo": "아프리카",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ヨーロッパ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 103,
+  "front": "ヨーロッパ",
+  "meaningKo": "유럽",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:隅",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 104,
+  "front": "隅",
+  "reading": "すみ",
+  "meaningKo": "구석",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:真ん中",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 105,
+  "front": "真ん中",
+  "reading": "まんなか",
+  "meaningKo": "한가운데",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:周り",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 106,
+  "front": "周り",
+  "reading": "まわり",
+  "meaningKo": "주위",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:表",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 107,
+  "front": "表",
+  "reading": "おもて",
+  "meaningKo": "겉, 앞면",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:裏",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 108,
+  "front": "裏",
+  "reading": "うら",
+  "meaningKo": "뒤, 뒷면",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:内",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 109,
+  "front": "内",
+  "reading": "うち",
+  "meaningKo": "안, 내부",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:奥",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 110,
+  "front": "奥",
+  "reading": "おく",
+  "meaningKo": "안쪽",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:線",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 111,
+  "front": "線",
+  "reading": "せん",
+  "meaningKo": "선",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:点",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 112,
+  "front": "点",
+  "reading": "てん",
+  "meaningKo": "점",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:席",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 113,
+  "front": "席",
+  "reading": "せき",
+  "meaningKo": "자리, 좌석",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:場所",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 114,
+  "front": "場所",
+  "reading": "ばしょ",
+  "meaningKo": "장소",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:遠く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 115,
+  "front": "遠く",
+  "reading": "とおく",
+  "meaningKo": "먼 곳",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:壁",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 116,
+  "front": "壁",
+  "reading": "かべ",
+  "meaningKo": "벽",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:畳",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 117,
+  "front": "畳",
+  "reading": "たたみ",
+  "meaningKo": "다다미",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:押し入れ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 118,
+  "front": "押し入れ",
+  "reading": "おしいれ",
+  "meaningKo": "붙박이장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:引き出し",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 119,
+  "front": "引き出し",
+  "reading": "ひきだし",
+  "meaningKo": "서랍",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:布団",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 120,
+  "front": "布団",
+  "reading": "ふとん",
+  "meaningKo": "이불",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:カーテン",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 121,
+  "front": "カーテン",
+  "meaningKo": "커튼",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:鏡",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 122,
+  "front": "鏡",
+  "reading": "かがみ",
+  "meaningKo": "거울",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:人形",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 123,
+  "front": "人形",
+  "reading": "にんぎょう",
+  "meaningKo": "인형",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:おもちゃ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 124,
+  "front": "おもちゃ",
+  "meaningKo": "장난감",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:糸",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 125,
+  "front": "糸",
+  "reading": "いと",
+  "meaningKo": "실",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:手袋",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 126,
+  "front": "手袋",
+  "reading": "てぶくろ",
+  "meaningKo": "장갑",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:指輪",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 127,
+  "front": "指輪",
+  "reading": "ゆびわ",
+  "meaningKo": "반지",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:下着",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 128,
+  "front": "下着",
+  "reading": "したぎ",
+  "meaningKo": "속옷",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:着物",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 129,
+  "front": "着物",
+  "reading": "きもの",
+  "meaningKo": "기모노",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:道具",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 130,
+  "front": "道具",
+  "reading": "どうぐ",
+  "meaningKo": "도구",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:品物",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 131,
+  "front": "品物",
+  "reading": "しなもの",
+  "meaningKo": "물건, 상품",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:贈り物",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 132,
+  "front": "贈り物",
+  "reading": "おくりもの",
+  "meaningKo": "선물",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:お土産",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 133,
+  "front": "お土産",
+  "reading": "おみやげ",
+  "meaningKo": "기념품, 선물",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:プレゼント",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 134,
+  "front": "プレゼント",
+  "meaningKo": "선물",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:消しゴム",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 135,
+  "front": "消しゴム",
+  "reading": "けしゴム",
+  "meaningKo": "지우개",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:辞典",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 136,
+  "front": "辞典",
+  "reading": "じてん",
+  "meaningKo": "사전",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:小説",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 137,
+  "front": "小説",
+  "reading": "しょうせつ",
+  "meaningKo": "소설",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:漫画",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 138,
+  "front": "漫画",
+  "reading": "まんが",
+  "meaningKo": "만화",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:日記",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 139,
+  "front": "日記",
+  "reading": "にっき",
+  "meaningKo": "일기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:テキスト",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 140,
+  "front": "テキスト",
+  "meaningKo": "교재",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ガラス",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 141,
+  "front": "ガラス",
+  "meaningKo": "유리",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ガス",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 142,
+  "front": "ガス",
+  "meaningKo": "가스",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ガソリン",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 143,
+  "front": "ガソリン",
+  "meaningKo": "휘발유",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ステレオ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 144,
+  "front": "ステレオ",
+  "meaningKo": "오디오",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ワープロ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 145,
+  "front": "ワープロ",
+  "meaningKo": "워드프로세서",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アクセサリー",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 146,
+  "front": "アクセサリー",
+  "meaningKo": "액세서리",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:スーツ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 147,
+  "front": "スーツ",
+  "meaningKo": "정장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:スーツケース",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 148,
+  "front": "スーツケース",
+  "meaningKo": "여행 가방",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ハンドバッグ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 149,
+  "front": "ハンドバッグ",
+  "meaningKo": "핸드백",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:コンピューター",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 150,
+  "front": "コンピューター",
+  "meaningKo": "컴퓨터",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:インターネット",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 151,
+  "front": "インターネット",
+  "meaningKo": "인터넷",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:メール",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 152,
+  "front": "メール",
+  "meaningKo": "메일",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:携帯電話",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 153,
+  "front": "携帯電話",
+  "reading": "けいたいでんわ",
+  "meaningKo": "휴대전화",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:電灯",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 154,
+  "front": "電灯",
+  "reading": "でんとう",
+  "meaningKo": "전등",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:暖房",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 155,
+  "front": "暖房",
+  "reading": "だんぼう",
+  "meaningKo": "난방",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:冷房",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 156,
+  "front": "冷房",
+  "reading": "れいぼう",
+  "meaningKo": "냉방",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:水道",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 157,
+  "front": "水道",
+  "reading": "すいどう",
+  "meaningKo": "수도",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ごみ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 158,
+  "front": "ごみ",
+  "meaningKo": "쓰레기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:乗り物",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 159,
+  "front": "乗り物",
+  "reading": "のりもの",
+  "meaningKo": "탈것",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:汽車",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 160,
+  "front": "汽車",
+  "reading": "きしゃ",
+  "meaningKo": "기차",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:急行",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 161,
+  "front": "急行",
+  "reading": "きゅうこう",
+  "meaningKo": "급행",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:特急",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 162,
+  "front": "特急",
+  "reading": "とっきゅう",
+  "meaningKo": "특급",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:味",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 163,
+  "front": "味",
+  "reading": "あじ",
+  "meaningKo": "맛",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:食事",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 164,
+  "front": "食事",
+  "reading": "しょくじ",
+  "meaningKo": "식사",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:食料品",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 165,
+  "front": "食料品",
+  "reading": "しょくりょうひん",
+  "meaningKo": "식료품",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:米",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 166,
+  "front": "米",
+  "reading": "こめ",
+  "meaningKo": "쌀",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:味噌",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 167,
+  "front": "味噌",
+  "reading": "みそ",
+  "meaningKo": "된장",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ご馳走",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 168,
+  "front": "ご馳走",
+  "reading": "ごちそう",
+  "meaningKo": "맛있는 음식, 대접",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:湯",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 169,
+  "front": "湯",
+  "reading": "ゆ",
+  "meaningKo": "뜨거운 물",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アルコール",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 170,
+  "front": "アルコール",
+  "meaningKo": "알코올, 술",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ぶどう",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 171,
+  "front": "ぶどう",
+  "meaningKo": "포도",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:ケーキ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 172,
+  "front": "ケーキ",
+  "meaningKo": "케이크",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:サラダ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 173,
+  "front": "サラダ",
+  "meaningKo": "샐러드",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ステーキ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 174,
+  "front": "ステーキ",
+  "meaningKo": "스테이크",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:サンドイッチ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 175,
+  "front": "サンドイッチ",
+  "meaningKo": "샌드위치",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ハンバーグ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 176,
+  "front": "ハンバーグ",
+  "meaningKo": "햄버그스테이크",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ジャム",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 177,
+  "front": "ジャム",
+  "meaningKo": "잼",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:バター",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 178,
+  "front": "バター",
+  "meaningKo": "버터",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:チーズ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 179,
+  "front": "チーズ",
+  "meaningKo": "치즈",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:スープ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 180,
+  "front": "スープ",
+  "meaningKo": "수프",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:首",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 181,
+  "front": "首",
+  "reading": "くび",
+  "meaningKo": "목",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:喉",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 182,
+  "front": "喉",
+  "reading": "のど",
+  "meaningKo": "목구멍",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:背中",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 183,
+  "front": "背中",
+  "reading": "せなか",
+  "meaningKo": "등",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:指",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 184,
+  "front": "指",
+  "reading": "ゆび",
+  "meaningKo": "손가락",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:髪",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 185,
+  "front": "髪",
+  "reading": "かみ",
+  "meaningKo": "머리카락",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:毛",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 186,
+  "front": "毛",
+  "reading": "け",
+  "meaningKo": "털",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:髭",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 187,
+  "front": "髭",
+  "reading": "ひげ",
+  "meaningKo": "수염",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:血",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 188,
+  "front": "血",
+  "reading": "ち",
+  "meaningKo": "피",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:力",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 189,
+  "front": "力",
+  "reading": "ちから",
+  "meaningKo": "힘",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:心",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 190,
+  "front": "心",
+  "reading": "こころ",
+  "meaningKo": "마음",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:気分",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 191,
+  "front": "気分",
+  "reading": "きぶん",
+  "meaningKo": "기분",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:気持ち",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 192,
+  "front": "気持ち",
+  "reading": "きもち",
+  "meaningKo": "기분, 마음",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:具合",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 193,
+  "front": "具合",
+  "reading": "ぐあい",
+  "meaningKo": "상태, 컨디션",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:熱",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 194,
+  "front": "熱",
+  "reading": "ねつ",
+  "meaningKo": "열",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:怪我",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 195,
+  "front": "怪我",
+  "reading": "けが",
+  "meaningKo": "상처, 부상",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:注射",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 196,
+  "front": "注射",
+  "reading": "ちゅうしゃ",
+  "meaningKo": "주사",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:入院",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 197,
+  "front": "入院",
+  "reading": "にゅういん",
+  "meaningKo": "입원",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:退院",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 198,
+  "front": "退院",
+  "reading": "たいいん",
+  "meaningKo": "퇴원",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:お見舞い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 199,
+  "front": "お見舞い",
+  "reading": "おみまい",
+  "meaningKo": "병문안",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:空気",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 200,
+  "front": "空気",
+  "reading": "くうき",
+  "meaningKo": "공기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:光",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 201,
+  "front": "光",
+  "reading": "ひかり",
+  "meaningKo": "빛",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:音",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 202,
+  "front": "音",
+  "reading": "おと",
+  "meaningKo": "소리",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:葉",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 203,
+  "front": "葉",
+  "reading": "は",
+  "meaningKo": "잎",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:草",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 204,
+  "front": "草",
+  "reading": "くさ",
+  "meaningKo": "풀",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:枝",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 205,
+  "front": "枝",
+  "reading": "えだ",
+  "meaningKo": "가지",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:砂",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 206,
+  "front": "砂",
+  "reading": "すな",
+  "meaningKo": "모래",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:虫",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 207,
+  "front": "虫",
+  "reading": "むし",
+  "meaningKo": "벌레",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:景色",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 208,
+  "front": "景色",
+  "reading": "けしき",
+  "meaningKo": "경치",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:台風",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 209,
+  "front": "台風",
+  "reading": "たいふう",
+  "meaningKo": "태풍",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:地震",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 210,
+  "front": "地震",
+  "reading": "じしん",
+  "meaningKo": "지진",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:火事",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 211,
+  "front": "火事",
+  "reading": "かじ",
+  "meaningKo": "화재",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:天気予報",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 212,
+  "front": "天気予報",
+  "reading": "てんきよほう",
+  "meaningKo": "일기 예보",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:教育",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 213,
+  "front": "教育",
+  "reading": "きょういく",
+  "meaningKo": "교육",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:入学",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 214,
+  "front": "入学",
+  "reading": "にゅうがく",
+  "meaningKo": "입학",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:卒業",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 215,
+  "front": "卒業",
+  "reading": "そつぎょう",
+  "meaningKo": "졸업",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:講義",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 216,
+  "front": "講義",
+  "reading": "こうぎ",
+  "meaningKo": "강의",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:出席",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 217,
+  "front": "出席",
+  "reading": "しゅっせき",
+  "meaningKo": "출석",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:復習",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 218,
+  "front": "復習",
+  "reading": "ふくしゅう",
+  "meaningKo": "복습",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:予習",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 219,
+  "front": "予習",
+  "reading": "よしゅう",
+  "meaningKo": "예습",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:数学",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 220,
+  "front": "数学",
+  "reading": "すうがく",
+  "meaningKo": "수학",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:科学",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 221,
+  "front": "科学",
+  "reading": "かがく",
+  "meaningKo": "과학",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:医学",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 222,
+  "front": "医学",
+  "reading": "いがく",
+  "meaningKo": "의학",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:文学",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 223,
+  "front": "文学",
+  "reading": "ぶんがく",
+  "meaningKo": "문학",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:歴史",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 224,
+  "front": "歴史",
+  "reading": "れきし",
+  "meaningKo": "역사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:地理",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 225,
+  "front": "地理",
+  "reading": "ちり",
+  "meaningKo": "지리",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:法律",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 226,
+  "front": "法律",
+  "reading": "ほうりつ",
+  "meaningKo": "법률",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:文法",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 227,
+  "front": "文法",
+  "reading": "ぶんぽう",
+  "meaningKo": "문법",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:発音",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 228,
+  "front": "発音",
+  "reading": "はつおん",
+  "meaningKo": "발음",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:字",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 229,
+  "front": "字",
+  "reading": "じ",
+  "meaningKo": "글자",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:会話",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 230,
+  "front": "会話",
+  "reading": "かいわ",
+  "meaningKo": "회화",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:翻訳",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 231,
+  "front": "翻訳",
+  "reading": "ほんやく",
+  "meaningKo": "번역",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:研究",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 232,
+  "front": "研究",
+  "reading": "けんきゅう",
+  "meaningKo": "연구",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:専門",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 233,
+  "front": "専門",
+  "reading": "せんもん",
+  "meaningKo": "전공, 전문",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:説明",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 234,
+  "front": "説明",
+  "reading": "せつめい",
+  "meaningKo": "설명",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:意見",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 235,
+  "front": "意見",
+  "reading": "いけん",
+  "meaningKo": "의견",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:答案",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 236,
+  "front": "答案",
+  "reading": "とうあん",
+  "meaningKo": "답안",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:試合",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 237,
+  "front": "試合",
+  "reading": "しあい",
+  "meaningKo": "시합",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:競争",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 238,
+  "front": "競争",
+  "reading": "きょうそう",
+  "meaningKo": "경쟁",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:点数",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 239,
+  "front": "点数",
+  "reading": "てんすう",
+  "meaningKo": "점수",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:成績",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 240,
+  "front": "成績",
+  "reading": "せいせき",
+  "meaningKo": "성적",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:社会",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 241,
+  "front": "社会",
+  "reading": "しゃかい",
+  "meaningKo": "사회",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:経済",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 242,
+  "front": "経済",
+  "reading": "けいざい",
+  "meaningKo": "경제",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:政治",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 243,
+  "front": "政治",
+  "reading": "せいじ",
+  "meaningKo": "정치",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:産業",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 244,
+  "front": "産業",
+  "reading": "さんぎょう",
+  "meaningKo": "산업",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:工業",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 245,
+  "front": "工業",
+  "reading": "こうぎょう",
+  "meaningKo": "공업",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:生産",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 246,
+  "front": "生産",
+  "reading": "せいさん",
+  "meaningKo": "생산",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:貿易",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 247,
+  "front": "貿易",
+  "reading": "ぼうえき",
+  "meaningKo": "무역",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:輸出",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 248,
+  "front": "輸出",
+  "reading": "ゆしゅつ",
+  "meaningKo": "수출",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:輸入",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 249,
+  "front": "輸入",
+  "reading": "ゆにゅう",
+  "meaningKo": "수입",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:技術",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 250,
+  "front": "技術",
+  "reading": "ぎじゅつ",
+  "meaningKo": "기술",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:国際",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 251,
+  "front": "国際",
+  "reading": "こくさい",
+  "meaningKo": "국제",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:交通",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 252,
+  "front": "交通",
+  "reading": "こうつう",
+  "meaningKo": "교통",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:放送",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 253,
+  "front": "放送",
+  "reading": "ほうそう",
+  "meaningKo": "방송",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:番組",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 254,
+  "front": "番組",
+  "reading": "ばんぐみ",
+  "meaningKo": "(방송) 프로그램",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:新聞社",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 255,
+  "front": "新聞社",
+  "reading": "しんぶんしゃ",
+  "meaningKo": "신문사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:警察",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 256,
+  "front": "警察",
+  "reading": "けいさつ",
+  "meaningKo": "경찰",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:戦争",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 257,
+  "front": "戦争",
+  "reading": "せんそう",
+  "meaningKo": "전쟁",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:事故",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 258,
+  "front": "事故",
+  "reading": "じこ",
+  "meaningKo": "사고",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:文化",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 259,
+  "front": "文化",
+  "reading": "ぶんか",
+  "meaningKo": "문화",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:西洋",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 260,
+  "front": "西洋",
+  "reading": "せいよう",
+  "meaningKo": "서양",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:生活",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 261,
+  "front": "生活",
+  "reading": "せいかつ",
+  "meaningKo": "생활",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:習慣",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 262,
+  "front": "習慣",
+  "reading": "しゅうかん",
+  "meaningKo": "습관",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:規則",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 263,
+  "front": "規則",
+  "reading": "きそく",
+  "meaningKo": "규칙",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:会議",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 264,
+  "front": "会議",
+  "reading": "かいぎ",
+  "meaningKo": "회의",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:計画",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 265,
+  "front": "計画",
+  "reading": "けいかく",
+  "meaningKo": "계획",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:経験",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 266,
+  "front": "経験",
+  "reading": "けいけん",
+  "meaningKo": "경험",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:関係",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 267,
+  "front": "関係",
+  "reading": "かんけい",
+  "meaningKo": "관계",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:アルバイト",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 268,
+  "front": "アルバイト",
+  "meaningKo": "아르바이트",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:給料",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 269,
+  "front": "給料",
+  "reading": "きゅうりょう",
+  "meaningKo": "월급",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:値段",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 270,
+  "front": "値段",
+  "reading": "ねだん",
+  "meaningKo": "가격",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:お金持ち",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 271,
+  "front": "お金持ち",
+  "reading": "おかねもち",
+  "meaningKo": "부자",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:住所",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 272,
+  "front": "住所",
+  "reading": "じゅうしょ",
+  "meaningKo": "주소",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:用事",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 273,
+  "front": "用事",
+  "reading": "ようじ",
+  "meaningKo": "볼일",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:用",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 274,
+  "front": "用",
+  "reading": "よう",
+  "meaningKo": "용무, 볼일",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:約束",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 275,
+  "front": "約束",
+  "reading": "やくそく",
+  "meaningKo": "약속",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:予約",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 276,
+  "front": "予約",
+  "reading": "よやく",
+  "meaningKo": "예약",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:連絡",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 277,
+  "front": "連絡",
+  "reading": "れんらく",
+  "meaningKo": "연락",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:相談",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 278,
+  "front": "相談",
+  "reading": "そうだん",
+  "meaningKo": "상담, 의논",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:案内",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 279,
+  "front": "案内",
+  "reading": "あんない",
+  "meaningKo": "안내",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:紹介",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 280,
+  "front": "紹介",
+  "reading": "しょうかい",
+  "meaningKo": "소개",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:招待",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 281,
+  "front": "招待",
+  "reading": "しょうたい",
+  "meaningKo": "초대",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:準備",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 282,
+  "front": "準備",
+  "reading": "じゅんび",
+  "meaningKo": "준비",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:用意",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 283,
+  "front": "用意",
+  "reading": "ようい",
+  "meaningKo": "준비",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:支度",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 284,
+  "front": "支度",
+  "reading": "したく",
+  "meaningKo": "채비, 준비",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:出発",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 285,
+  "front": "出発",
+  "reading": "しゅっぱつ",
+  "meaningKo": "출발",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:見物",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 286,
+  "front": "見物",
+  "reading": "けんぶつ",
+  "meaningKo": "구경",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:花見",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 287,
+  "front": "花見",
+  "reading": "はなみ",
+  "meaningKo": "꽃구경",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:お祭り",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 288,
+  "front": "お祭り",
+  "reading": "おまつり",
+  "meaningKo": "축제",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:踊り",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 289,
+  "front": "踊り",
+  "reading": "おどり",
+  "meaningKo": "춤",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:趣味",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 290,
+  "front": "趣味",
+  "reading": "しゅみ",
+  "meaningKo": "취미",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:興味",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 291,
+  "front": "興味",
+  "reading": "きょうみ",
+  "meaningKo": "흥미",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:水泳",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 292,
+  "front": "水泳",
+  "reading": "すいえい",
+  "meaningKo": "수영",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:柔道",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 293,
+  "front": "柔道",
+  "reading": "じゅうどう",
+  "meaningKo": "유도",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:運動",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 294,
+  "front": "運動",
+  "reading": "うんどう",
+  "meaningKo": "운동",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:コンサート",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 295,
+  "front": "コンサート",
+  "meaningKo": "콘서트",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:展覧会",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 296,
+  "front": "展覧会",
+  "reading": "てんらんかい",
+  "meaningKo": "전람회",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:遊び",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 297,
+  "front": "遊び",
+  "reading": "あそび",
+  "meaningKo": "놀이",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:楽しみ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 298,
+  "front": "楽しみ",
+  "reading": "たのしみ",
+  "meaningKo": "즐거움, 기대",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:夢",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 299,
+  "front": "夢",
+  "reading": "ゆめ",
+  "meaningKo": "꿈",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:嘘",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 300,
+  "front": "嘘",
+  "reading": "うそ",
+  "meaningKo": "거짓말",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:挨拶",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 301,
+  "front": "挨拶",
+  "reading": "あいさつ",
+  "meaningKo": "인사",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:お礼",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 302,
+  "front": "お礼",
+  "reading": "おれい",
+  "meaningKo": "감사(인사), 사례",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:お祝い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 303,
+  "front": "お祝い",
+  "reading": "おいわい",
+  "meaningKo": "축하(선물)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:喧嘩",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 304,
+  "front": "喧嘩",
+  "reading": "けんか",
+  "meaningKo": "싸움",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:失敗",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 305,
+  "front": "失敗",
+  "reading": "しっぱい",
+  "meaningKo": "실패",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:失礼",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 306,
+  "front": "失礼",
+  "reading": "しつれい",
+  "meaningKo": "실례",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:遠慮",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 307,
+  "front": "遠慮",
+  "reading": "えんりょ",
+  "meaningKo": "사양, 삼감",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:注意",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 308,
+  "front": "注意",
+  "reading": "ちゅうい",
+  "meaningKo": "주의",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:世話",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 309,
+  "front": "世話",
+  "reading": "せわ",
+  "meaningKo": "돌봄, 신세",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:返事",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 310,
+  "front": "返事",
+  "reading": "へんじ",
+  "meaningKo": "대답, 답장",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:理由",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 311,
+  "front": "理由",
+  "reading": "りゆう",
+  "meaningKo": "이유",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:原因",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 312,
+  "front": "原因",
+  "reading": "げんいん",
+  "meaningKo": "원인",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:場合",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 313,
+  "front": "場合",
+  "reading": "ばあい",
+  "meaningKo": "경우",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:機会",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 314,
+  "front": "機会",
+  "reading": "きかい",
+  "meaningKo": "기회",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:仕方",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 315,
+  "front": "仕方",
+  "reading": "しかた",
+  "meaningKo": "방법",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:訳",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 316,
+  "front": "訳",
+  "reading": "わけ",
+  "meaningKo": "이유, 까닭",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:割合",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 317,
+  "front": "割合",
+  "reading": "わりあい",
+  "meaningKo": "비율",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:倍",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 318,
+  "front": "倍",
+  "reading": "ばい",
+  "meaningKo": "배(곱절)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:程",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 319,
+  "front": "程",
+  "reading": "ほど",
+  "meaningKo": "정도",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:別",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 320,
+  "front": "別",
+  "reading": "べつ",
+  "meaningKo": "다름, 별개",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:代わり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 321,
+  "front": "代わり",
+  "reading": "かわり",
+  "meaningKo": "대신",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:帰り",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 322,
+  "front": "帰り",
+  "reading": "かえり",
+  "meaningKo": "귀가, 돌아오는 길",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:終わり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 323,
+  "front": "終わり",
+  "reading": "おわり",
+  "meaningKo": "끝",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:留守",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 324,
+  "front": "留守",
+  "reading": "るす",
+  "meaningKo": "부재중",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:寝坊",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 325,
+  "front": "寝坊",
+  "reading": "ねぼう",
+  "meaningKo": "늦잠",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:運転",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 326,
+  "front": "運転",
+  "reading": "うんてん",
+  "meaningKo": "운전",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:利用",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 327,
+  "front": "利用",
+  "reading": "りよう",
+  "meaningKo": "이용",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:安心",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 328,
+  "front": "安心",
+  "reading": "あんしん",
+  "meaningKo": "안심",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:安全",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 329,
+  "front": "安全",
+  "reading": "あんぜん",
+  "meaningKo": "안전",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:危険",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 330,
+  "front": "危険",
+  "reading": "きけん",
+  "meaningKo": "위험",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:自由",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 331,
+  "front": "自由",
+  "reading": "じゆう",
+  "meaningKo": "자유",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:必要",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 332,
+  "front": "必要",
+  "reading": "ひつよう",
+  "meaningKo": "필요",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:反対",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 333,
+  "front": "反対",
+  "reading": "はんたい",
+  "meaningKo": "반대",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:賛成",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 334,
+  "front": "賛成",
+  "reading": "さんせい",
+  "meaningKo": "찬성",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:故障",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 335,
+  "front": "故障",
+  "reading": "こしょう",
+  "meaningKo": "고장",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:引っ越し",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 336,
+  "front": "引っ越し",
+  "reading": "ひっこし",
+  "meaningKo": "이사",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:合う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 337,
+  "front": "合う",
+  "reading": "あう",
+  "meaningKo": "맞다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:上がる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 338,
+  "front": "上がる",
+  "reading": "あがる",
+  "meaningKo": "오르다, 올라가다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:空く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 339,
+  "front": "空く",
+  "reading": "あく",
+  "meaningKo": "비다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:集まる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 340,
+  "front": "集まる",
+  "reading": "あつまる",
+  "meaningKo": "모이다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:集める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 341,
+  "front": "集める",
+  "reading": "あつめる",
+  "meaningKo": "모으다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:謝る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 342,
+  "front": "謝る",
+  "reading": "あやまる",
+  "meaningKo": "사과하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:生きる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 343,
+  "front": "生きる",
+  "reading": "いきる",
+  "meaningKo": "살다(생존)",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:いじめる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 344,
+  "front": "いじめる",
+  "meaningKo": "괴롭히다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:致す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 345,
+  "front": "致す",
+  "reading": "いたす",
+  "meaningKo": "하다(겸양)",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:頂く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 346,
+  "front": "頂く",
+  "reading": "いただく",
+  "meaningKo": "받다(겸양), 먹다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:祈る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 347,
+  "front": "祈る",
+  "reading": "いのる",
+  "meaningKo": "빌다, 기도하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:いらっしゃる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 348,
+  "front": "いらっしゃる",
+  "meaningKo": "계시다, 가시다, 오시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:植える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 349,
+  "front": "植える",
+  "reading": "うえる",
+  "meaningKo": "심다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:伺う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 350,
+  "front": "伺う",
+  "reading": "うかがう",
+  "meaningKo": "여쭙다, 찾아뵙다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:受ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 351,
+  "front": "受ける",
+  "reading": "うける",
+  "meaningKo": "받다, (시험을) 치르다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:動く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 352,
+  "front": "動く",
+  "reading": "うごく",
+  "meaningKo": "움직이다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:打つ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 353,
+  "front": "打つ",
+  "reading": "うつ",
+  "meaningKo": "치다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:写す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 354,
+  "front": "写す",
+  "reading": "うつす",
+  "meaningKo": "베끼다, (사진을) 찍다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:移る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 355,
+  "front": "移る",
+  "reading": "うつる",
+  "meaningKo": "옮기다, 이동하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:選ぶ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 356,
+  "front": "選ぶ",
+  "reading": "えらぶ",
+  "meaningKo": "고르다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:おいでになる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 357,
+  "front": "おいでになる",
+  "meaningKo": "오시다, 계시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:遅れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 358,
+  "front": "遅れる",
+  "reading": "おくれる",
+  "meaningKo": "늦다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:起こす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 359,
+  "front": "起こす",
+  "reading": "おこす",
+  "meaningKo": "깨우다, 일으키다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:行う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 360,
+  "front": "行う",
+  "reading": "おこなう",
+  "meaningKo": "행하다, 실시하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:怒る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 361,
+  "front": "怒る",
+  "reading": "おこる",
+  "meaningKo": "화내다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:落ちる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 362,
+  "front": "落ちる",
+  "reading": "おちる",
+  "meaningKo": "떨어지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:おっしゃる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 363,
+  "front": "おっしゃる",
+  "meaningKo": "말씀하시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:落とす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 364,
+  "front": "落とす",
+  "reading": "おとす",
+  "meaningKo": "떨어뜨리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:踊る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 365,
+  "front": "踊る",
+  "reading": "おどる",
+  "meaningKo": "춤추다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:驚く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 366,
+  "front": "驚く",
+  "reading": "おどろく",
+  "meaningKo": "놀라다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:思い出す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 367,
+  "front": "思い出す",
+  "reading": "おもいだす",
+  "meaningKo": "떠올리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:折る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 368,
+  "front": "折る",
+  "reading": "おる",
+  "meaningKo": "접다, 꺾다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:折れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 369,
+  "front": "折れる",
+  "reading": "おれる",
+  "meaningKo": "부러지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:下ろす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 370,
+  "front": "下ろす",
+  "reading": "おろす",
+  "meaningKo": "내리다, (돈을) 찾다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:変える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 371,
+  "front": "変える",
+  "reading": "かえる",
+  "meaningKo": "바꾸다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:飾る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 372,
+  "front": "飾る",
+  "reading": "かざる",
+  "meaningKo": "장식하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:片付ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 373,
+  "front": "片付ける",
+  "reading": "かたづける",
+  "meaningKo": "정리하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:勝つ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 374,
+  "front": "勝つ",
+  "reading": "かつ",
+  "meaningKo": "이기다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:構う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 375,
+  "front": "構う",
+  "reading": "かまう",
+  "meaningKo": "상관하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:噛む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 376,
+  "front": "噛む",
+  "reading": "かむ",
+  "meaningKo": "씹다, 물다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:通う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 377,
+  "front": "通う",
+  "reading": "かよう",
+  "meaningKo": "다니다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:乾く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 378,
+  "front": "乾く",
+  "reading": "かわく",
+  "meaningKo": "마르다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:変わる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 379,
+  "front": "変わる",
+  "reading": "かわる",
+  "meaningKo": "바뀌다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:考える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 380,
+  "front": "考える",
+  "reading": "かんがえる",
+  "meaningKo": "생각하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:頑張る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 381,
+  "front": "頑張る",
+  "reading": "がんばる",
+  "meaningKo": "힘내다, 분발하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:聞こえる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 382,
+  "front": "聞こえる",
+  "reading": "きこえる",
+  "meaningKo": "들리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:決まる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 383,
+  "front": "決まる",
+  "reading": "きまる",
+  "meaningKo": "정해지다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:決める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 384,
+  "front": "決める",
+  "reading": "きめる",
+  "meaningKo": "정하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:下さる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 385,
+  "front": "下さる",
+  "reading": "くださる",
+  "meaningKo": "주시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:比べる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 386,
+  "front": "比べる",
+  "reading": "くらべる",
+  "meaningKo": "비교하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:暮れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 387,
+  "front": "暮れる",
+  "reading": "くれる",
+  "meaningKo": "(날이) 저물다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:込む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 388,
+  "front": "込む",
+  "reading": "こむ",
+  "meaningKo": "붐비다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:ご覧になる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 389,
+  "front": "ご覧になる",
+  "reading": "ごらんになる",
+  "meaningKo": "보시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:壊す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 390,
+  "front": "壊す",
+  "reading": "こわす",
+  "meaningKo": "부수다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:壊れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 391,
+  "front": "壊れる",
+  "reading": "こわれる",
+  "meaningKo": "부서지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:探す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 392,
+  "front": "探す",
+  "reading": "さがす",
+  "meaningKo": "찾다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:下がる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 393,
+  "front": "下がる",
+  "reading": "さがる",
+  "meaningKo": "내려가다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:下げる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 394,
+  "front": "下げる",
+  "reading": "さげる",
+  "meaningKo": "내리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:差し上げる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 395,
+  "front": "差し上げる",
+  "reading": "さしあげる",
+  "meaningKo": "드리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:騒ぐ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 396,
+  "front": "騒ぐ",
+  "reading": "さわぐ",
+  "meaningKo": "떠들다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:触る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 397,
+  "front": "触る",
+  "reading": "さわる",
+  "meaningKo": "만지다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:叱る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 398,
+  "front": "叱る",
+  "reading": "しかる",
+  "meaningKo": "꾸짖다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:調べる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 399,
+  "front": "調べる",
+  "reading": "しらべる",
+  "meaningKo": "조사하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:知らせる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 400,
+  "front": "知らせる",
+  "reading": "しらせる",
+  "meaningKo": "알리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:過ぎる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 401,
+  "front": "過ぎる",
+  "reading": "すぎる",
+  "meaningKo": "지나다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:空く(すく)",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 402,
+  "front": "空く",
+  "reading": "すく",
+  "meaningKo": "(배가) 고프다, 비다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:進む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 403,
+  "front": "進む",
+  "reading": "すすむ",
+  "meaningKo": "나아가다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:捨てる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 404,
+  "front": "捨てる",
+  "reading": "すてる",
+  "meaningKo": "버리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:滑る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 405,
+  "front": "滑る",
+  "reading": "すべる",
+  "meaningKo": "미끄러지다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:済む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 406,
+  "front": "済む",
+  "reading": "すむ",
+  "meaningKo": "끝나다, 해결되다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:育てる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 407,
+  "front": "育てる",
+  "reading": "そだてる",
+  "meaningKo": "키우다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:倒れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 408,
+  "front": "倒れる",
+  "reading": "たおれる",
+  "meaningKo": "쓰러지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:足す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 409,
+  "front": "足す",
+  "reading": "たす",
+  "meaningKo": "더하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:訪ねる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 410,
+  "front": "訪ねる",
+  "reading": "たずねる",
+  "meaningKo": "방문하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:尋ねる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 411,
+  "front": "尋ねる",
+  "reading": "たずねる",
+  "meaningKo": "묻다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:立てる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 412,
+  "front": "立てる",
+  "reading": "たてる",
+  "meaningKo": "세우다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:建てる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 413,
+  "front": "建てる",
+  "reading": "たてる",
+  "meaningKo": "(건물을) 짓다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:楽しむ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 414,
+  "front": "楽しむ",
+  "reading": "たのしむ",
+  "meaningKo": "즐기다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:足りる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 415,
+  "front": "足りる",
+  "reading": "たりる",
+  "meaningKo": "충분하다, 족하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:捕まえる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 416,
+  "front": "捕まえる",
+  "reading": "つかまえる",
+  "meaningKo": "붙잡다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:付く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 417,
+  "front": "付く",
+  "reading": "つく",
+  "meaningKo": "붙다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:漬ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 418,
+  "front": "漬ける",
+  "reading": "つける",
+  "meaningKo": "담그다, 절이다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:伝える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 419,
+  "front": "伝える",
+  "reading": "つたえる",
+  "meaningKo": "전하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:続く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 420,
+  "front": "続く",
+  "reading": "つづく",
+  "meaningKo": "계속되다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:続ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 421,
+  "front": "続ける",
+  "reading": "つづける",
+  "meaningKo": "계속하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:包む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 422,
+  "front": "包む",
+  "reading": "つつむ",
+  "meaningKo": "싸다, 포장하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:釣る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 423,
+  "front": "釣る",
+  "reading": "つる",
+  "meaningKo": "낚다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:連れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 424,
+  "front": "連れる",
+  "reading": "つれる",
+  "meaningKo": "데리고 가다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:手伝う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 425,
+  "front": "手伝う",
+  "reading": "てつだう",
+  "meaningKo": "돕다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:通る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 426,
+  "front": "通る",
+  "reading": "とおる",
+  "meaningKo": "지나가다, 통과하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:届ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 427,
+  "front": "届ける",
+  "reading": "とどける",
+  "meaningKo": "보내 주다, 신고하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:泊まる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 428,
+  "front": "泊まる",
+  "reading": "とまる",
+  "meaningKo": "묵다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:止める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 429,
+  "front": "止める",
+  "reading": "とめる",
+  "meaningKo": "멈추다, 세우다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:取り替える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 430,
+  "front": "取り替える",
+  "reading": "とりかえる",
+  "meaningKo": "교환하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:直す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 431,
+  "front": "直す",
+  "reading": "なおす",
+  "meaningKo": "고치다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:治る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 432,
+  "front": "治る",
+  "reading": "なおる",
+  "meaningKo": "(병이) 낫다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:直る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 433,
+  "front": "直る",
+  "reading": "なおる",
+  "meaningKo": "고쳐지다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:無くなる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 434,
+  "front": "無くなる",
+  "reading": "なくなる",
+  "meaningKo": "없어지다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:亡くなる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 435,
+  "front": "亡くなる",
+  "reading": "なくなる",
+  "meaningKo": "돌아가시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:投げる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 436,
+  "front": "投げる",
+  "reading": "なげる",
+  "meaningKo": "던지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:鳴る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 437,
+  "front": "鳴る",
+  "reading": "なる",
+  "meaningKo": "울리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:慣れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 438,
+  "front": "慣れる",
+  "reading": "なれる",
+  "meaningKo": "익숙해지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:逃げる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 439,
+  "front": "逃げる",
+  "reading": "にげる",
+  "meaningKo": "도망치다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:似る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 440,
+  "front": "似る",
+  "reading": "にる",
+  "meaningKo": "닮다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:盗む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 441,
+  "front": "盗む",
+  "reading": "ぬすむ",
+  "meaningKo": "훔치다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:塗る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 442,
+  "front": "塗る",
+  "reading": "ぬる",
+  "meaningKo": "칠하다, 바르다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:濡れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 443,
+  "front": "濡れる",
+  "reading": "ぬれる",
+  "meaningKo": "젖다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:眠る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 444,
+  "front": "眠る",
+  "reading": "ねむる",
+  "meaningKo": "잠들다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:残る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 445,
+  "front": "残る",
+  "reading": "のこる",
+  "meaningKo": "남다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:乗り換える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 446,
+  "front": "乗り換える",
+  "reading": "のりかえる",
+  "meaningKo": "갈아타다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:拝見",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 447,
+  "front": "拝見",
+  "reading": "はいけん",
+  "meaningKo": "삼가 봄(겸양)",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:運ぶ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 448,
+  "front": "運ぶ",
+  "reading": "はこぶ",
+  "meaningKo": "나르다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:払う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 449,
+  "front": "払う",
+  "reading": "はらう",
+  "meaningKo": "지불하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:冷える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 450,
+  "front": "冷える",
+  "reading": "ひえる",
+  "meaningKo": "차가워지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:光る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 451,
+  "front": "光る",
+  "reading": "ひかる",
+  "meaningKo": "빛나다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:引き出す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 452,
+  "front": "引き出す",
+  "reading": "ひきだす",
+  "meaningKo": "끌어내다, (돈을) 인출하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:引っ越す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 453,
+  "front": "引っ越す",
+  "reading": "ひっこす",
+  "meaningKo": "이사하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:開く(ひらく)",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 454,
+  "front": "開く",
+  "reading": "ひらく",
+  "meaningKo": "열다, 펴다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:拾う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 455,
+  "front": "拾う",
+  "reading": "ひろう",
+  "meaningKo": "줍다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:増える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 456,
+  "front": "増える",
+  "reading": "ふえる",
+  "meaningKo": "늘다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:太る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 457,
+  "front": "太る",
+  "reading": "ふとる",
+  "meaningKo": "살찌다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:踏む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 458,
+  "front": "踏む",
+  "reading": "ふむ",
+  "meaningKo": "밟다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:褒める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 459,
+  "front": "褒める",
+  "reading": "ほめる",
+  "meaningKo": "칭찬하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:参る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 460,
+  "front": "参る",
+  "reading": "まいる",
+  "meaningKo": "가다·오다(겸양)",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:負ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 461,
+  "front": "負ける",
+  "reading": "まける",
+  "meaningKo": "지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:間違える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 462,
+  "front": "間違える",
+  "reading": "まちがえる",
+  "meaningKo": "틀리다, 착각하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:間に合う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 463,
+  "front": "間に合う",
+  "reading": "まにあう",
+  "meaningKo": "시간에 맞추다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:回る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 464,
+  "front": "回る",
+  "reading": "まわる",
+  "meaningKo": "돌다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:見える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 465,
+  "front": "見える",
+  "reading": "みえる",
+  "meaningKo": "보이다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:見つかる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 466,
+  "front": "見つかる",
+  "reading": "みつかる",
+  "meaningKo": "발견되다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:見つける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 467,
+  "front": "見つける",
+  "reading": "みつける",
+  "meaningKo": "찾아내다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:向かう",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 468,
+  "front": "向かう",
+  "reading": "むかう",
+  "meaningKo": "향하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:迎える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 469,
+  "front": "迎える",
+  "reading": "むかえる",
+  "meaningKo": "맞이하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:召し上がる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 470,
+  "front": "召し上がる",
+  "reading": "めしあがる",
+  "meaningKo": "드시다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:申し上げる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 471,
+  "front": "申し上げる",
+  "reading": "もうしあげる",
+  "meaningKo": "말씀드리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:申す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 472,
+  "front": "申す",
+  "reading": "もうす",
+  "meaningKo": "말하다(겸양)",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:焼く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 473,
+  "front": "焼く",
+  "reading": "やく",
+  "meaningKo": "굽다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:焼ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 474,
+  "front": "焼ける",
+  "reading": "やける",
+  "meaningKo": "구워지다, 타다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:痩せる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 475,
+  "front": "痩せる",
+  "reading": "やせる",
+  "meaningKo": "살이 빠지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:止む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 476,
+  "front": "止む",
+  "reading": "やむ",
+  "meaningKo": "그치다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:辞める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 477,
+  "front": "辞める",
+  "reading": "やめる",
+  "meaningKo": "그만두다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:揺れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 478,
+  "front": "揺れる",
+  "reading": "ゆれる",
+  "meaningKo": "흔들리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:汚れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 479,
+  "front": "汚れる",
+  "reading": "よごれる",
+  "meaningKo": "더러워지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:寄る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 480,
+  "front": "寄る",
+  "reading": "よる",
+  "meaningKo": "들르다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:喜ぶ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 481,
+  "front": "喜ぶ",
+  "reading": "よろこぶ",
+  "meaningKo": "기뻐하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:沸かす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 482,
+  "front": "沸かす",
+  "reading": "わかす",
+  "meaningKo": "끓이다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:別れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 483,
+  "front": "別れる",
+  "reading": "わかれる",
+  "meaningKo": "헤어지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:沸く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 484,
+  "front": "沸く",
+  "reading": "わく",
+  "meaningKo": "끓다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:笑う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 485,
+  "front": "笑う",
+  "reading": "わらう",
+  "meaningKo": "웃다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:割れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 486,
+  "front": "割れる",
+  "reading": "われる",
+  "meaningKo": "깨지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:戻る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 487,
+  "front": "戻る",
+  "reading": "もどる",
+  "meaningKo": "되돌아가다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:数える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 488,
+  "front": "数える",
+  "reading": "かぞえる",
+  "meaningKo": "세다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:覚める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 489,
+  "front": "覚める",
+  "reading": "さめる",
+  "meaningKo": "(잠이) 깨다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:冷める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 490,
+  "front": "冷める",
+  "reading": "さめる",
+  "meaningKo": "식다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:起こる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 491,
+  "front": "起こる",
+  "reading": "おこる",
+  "meaningKo": "일어나다, 발생하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:泊める",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 492,
+  "front": "泊める",
+  "reading": "とめる",
+  "meaningKo": "재우다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:落ち着く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 493,
+  "front": "落ち着く",
+  "reading": "おちつく",
+  "meaningKo": "진정되다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:手に入る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 494,
+  "front": "手に入る",
+  "reading": "てにはいる",
+  "meaningKo": "손에 들어오다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:役に立つ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 495,
+  "front": "役に立つ",
+  "reading": "やくにたつ",
+  "meaningKo": "도움이 되다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:気がつく",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 496,
+  "front": "気がつく",
+  "reading": "きがつく",
+  "meaningKo": "알아차리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:浅い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 497,
+  "front": "浅い",
+  "reading": "あさい",
+  "meaningKo": "얕다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:美しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 498,
+  "front": "美しい",
+  "reading": "うつくしい",
+  "meaningKo": "아름답다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:嬉しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 499,
+  "front": "嬉しい",
+  "reading": "うれしい",
+  "meaningKo": "기쁘다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:悲しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 500,
+  "front": "悲しい",
+  "reading": "かなしい",
+  "meaningKo": "슬프다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:寂しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 501,
+  "front": "寂しい",
+  "reading": "さびしい",
+  "meaningKo": "쓸쓸하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:怖い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 502,
+  "front": "怖い",
+  "reading": "こわい",
+  "meaningKo": "무섭다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:凄い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 503,
+  "front": "凄い",
+  "reading": "すごい",
+  "meaningKo": "대단하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:正しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 504,
+  "front": "正しい",
+  "reading": "ただしい",
+  "meaningKo": "올바르다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:苦い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 505,
+  "front": "苦い",
+  "reading": "にがい",
+  "meaningKo": "쓰다(맛)",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:眠い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 506,
+  "front": "眠い",
+  "reading": "ねむい",
+  "meaningKo": "졸리다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:恥ずかしい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 507,
+  "front": "恥ずかしい",
+  "reading": "はずかしい",
+  "meaningKo": "부끄럽다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:酷い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 508,
+  "front": "酷い",
+  "reading": "ひどい",
+  "meaningKo": "심하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:深い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 509,
+  "front": "深い",
+  "reading": "ふかい",
+  "meaningKo": "깊다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:細かい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 510,
+  "front": "細かい",
+  "reading": "こまかい",
+  "meaningKo": "잘다, 세세하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:珍しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 511,
+  "front": "珍しい",
+  "reading": "めずらしい",
+  "meaningKo": "드물다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:柔らかい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 512,
+  "front": "柔らかい",
+  "reading": "やわらかい",
+  "meaningKo": "부드럽다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:硬い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 513,
+  "front": "硬い",
+  "reading": "かたい",
+  "meaningKo": "딱딱하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:優しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 514,
+  "front": "優しい",
+  "reading": "やさしい",
+  "meaningKo": "상냥하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:宜しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 515,
+  "front": "宜しい",
+  "reading": "よろしい",
+  "meaningKo": "좋다(정중)",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:羨ましい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 516,
+  "front": "羨ましい",
+  "reading": "うらやましい",
+  "meaningKo": "부럽다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:懐かしい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 517,
+  "front": "懐かしい",
+  "reading": "なつかしい",
+  "meaningKo": "그립다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:素晴らしい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 518,
+  "front": "素晴らしい",
+  "reading": "すばらしい",
+  "meaningKo": "훌륭하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:きつい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 519,
+  "front": "きつい",
+  "meaningKo": "빡빡하다, 힘들다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:一生懸命",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 520,
+  "front": "一生懸命",
+  "reading": "いっしょうけんめい",
+  "meaningKo": "열심히",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:急",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 521,
+  "front": "急",
+  "reading": "きゅう",
+  "meaningKo": "갑작스러움",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:盛ん",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 522,
+  "front": "盛ん",
+  "reading": "さかん",
+  "meaningKo": "왕성함, 성행함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:残念",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 523,
+  "front": "残念",
+  "reading": "ざんねん",
+  "meaningKo": "유감스러움",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:十分",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 524,
+  "front": "十分",
+  "reading": "じゅうぶん",
+  "meaningKo": "충분함",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:真面目",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 525,
+  "front": "真面目",
+  "reading": "まじめ",
+  "meaningKo": "성실함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:丁寧",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 526,
+  "front": "丁寧",
+  "reading": "ていねい",
+  "meaningKo": "정중함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:適当",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 527,
+  "front": "適当",
+  "reading": "てきとう",
+  "meaningKo": "적당함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:特別",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 528,
+  "front": "特別",
+  "reading": "とくべつ",
+  "meaningKo": "특별함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:熱心",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 529,
+  "front": "熱心",
+  "reading": "ねっしん",
+  "meaningKo": "열심임",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:複雑",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 530,
+  "front": "複雑",
+  "reading": "ふくざつ",
+  "meaningKo": "복잡함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:普通",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 531,
+  "front": "普通",
+  "reading": "ふつう",
+  "meaningKo": "보통",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:変",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 532,
+  "front": "変",
+  "reading": "へん",
+  "meaningKo": "이상함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:無理",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 533,
+  "front": "無理",
+  "reading": "むり",
+  "meaningKo": "무리",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:大事",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 534,
+  "front": "大事",
+  "reading": "だいじ",
+  "meaningKo": "중요함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:確か",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 535,
+  "front": "確か",
+  "reading": "たしか",
+  "meaningKo": "확실함, 아마",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:簡単",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 536,
+  "front": "簡単",
+  "reading": "かんたん",
+  "meaningKo": "간단함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:立派",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 537,
+  "front": "立派",
+  "reading": "りっぱ",
+  "meaningKo": "훌륭함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:得意",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 538,
+  "front": "得意",
+  "reading": "とくい",
+  "meaningKo": "자신 있음, 잘함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:苦手",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 539,
+  "front": "苦手",
+  "reading": "にがて",
+  "meaningKo": "서투름, 질색",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:幸せ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 540,
+  "front": "幸せ",
+  "reading": "しあわせ",
+  "meaningKo": "행복함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:必ず",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 541,
+  "front": "必ず",
+  "reading": "かならず",
+  "meaningKo": "반드시",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:決して",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 542,
+  "front": "決して",
+  "reading": "けっして",
+  "meaningKo": "결코",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:しっかり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 543,
+  "front": "しっかり",
+  "meaningKo": "단단히, 착실히",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:随分",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 544,
+  "front": "随分",
+  "reading": "ずいぶん",
+  "meaningKo": "꽤, 상당히",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:是非",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 545,
+  "front": "是非",
+  "reading": "ぜひ",
+  "meaningKo": "꼭",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:そろそろ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 546,
+  "front": "そろそろ",
+  "meaningKo": "슬슬",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:大体",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 547,
+  "front": "大体",
+  "reading": "だいたい",
+  "meaningKo": "대체로",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:例えば",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 548,
+  "front": "例えば",
+  "reading": "たとえば",
+  "meaningKo": "예를 들면",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:とうとう",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 549,
+  "front": "とうとう",
+  "meaningKo": "드디어, 결국",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:特に",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 550,
+  "front": "特に",
+  "reading": "とくに",
+  "meaningKo": "특히",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:中々",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 551,
+  "front": "中々",
+  "reading": "なかなか",
+  "meaningKo": "좀처럼, 꽤",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:はっきり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 552,
+  "front": "はっきり",
+  "meaningKo": "분명히",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:非常に",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 553,
+  "front": "非常に",
+  "reading": "ひじょうに",
+  "meaningKo": "매우",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:ほとんど",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 554,
+  "front": "ほとんど",
+  "meaningKo": "거의",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:先ず",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 555,
+  "front": "先ず",
+  "reading": "まず",
+  "meaningKo": "우선",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:又は",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 556,
+  "front": "又は",
+  "reading": "または",
+  "meaningKo": "또는",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:もし",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 557,
+  "front": "もし",
+  "meaningKo": "만약",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:やっと",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 558,
+  "front": "やっと",
+  "meaningKo": "겨우, 간신히",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:やはり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 559,
+  "front": "やはり",
+  "meaningKo": "역시",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:もちろん",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 560,
+  "front": "もちろん",
+  "meaningKo": "물론",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:それで",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 561,
+  "front": "それで",
+  "meaningKo": "그래서",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:それに",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 562,
+  "front": "それに",
+  "meaningKo": "게다가",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:それほど",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 563,
+  "front": "それほど",
+  "meaningKo": "그다지, 그렇게",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:けれども",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 564,
+  "front": "けれども",
+  "meaningKo": "하지만",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:すると",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 565,
+  "front": "すると",
+  "meaningKo": "그러자",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:ところで",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 566,
+  "front": "ところで",
+  "meaningKo": "그런데",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:なるほど",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 567,
+  "front": "なるほど",
+  "meaningKo": "과연, 그렇군",
+  "tags": [
+   "감탄사"
+  ]
+ },
+ {
+  "id": "vocab:一度",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 568,
+  "front": "一度",
+  "reading": "いちど",
+  "meaningKo": "한 번",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:今にも",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 569,
+  "front": "今にも",
+  "reading": "いまにも",
+  "meaningKo": "당장이라도",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:急に",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 570,
+  "front": "急に",
+  "reading": "きゅうに",
+  "meaningKo": "갑자기",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:すっかり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 571,
+  "front": "すっかり",
+  "meaningKo": "완전히",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:ずっと",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 572,
+  "front": "ずっと",
+  "meaningKo": "계속, 훨씬",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:たまに",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 573,
+  "front": "たまに",
+  "meaningKo": "가끔",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:できるだけ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 574,
+  "front": "できるだけ",
+  "meaningKo": "가능한 한",
+  "tags": [
+   "표현"
+  ]
+ },
+ {
+  "id": "vocab:どんどん",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 575,
+  "front": "どんどん",
+  "meaningKo": "척척, 자꾸",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:びっくり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 576,
+  "front": "びっくり",
+  "meaningKo": "깜짝 놀람",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:ぴったり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 577,
+  "front": "ぴったり",
+  "meaningKo": "꼭 맞음",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:いっぱい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 578,
+  "front": "いっぱい",
+  "meaningKo": "가득",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:さっぱり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 579,
+  "front": "さっぱり",
+  "meaningKo": "산뜻함, 전혀",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:にこにこ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 580,
+  "front": "にこにこ",
+  "meaningKo": "싱글벙글",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:もうすぐ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 581,
+  "front": "もうすぐ",
+  "meaningKo": "이제 곧",
+  "tags": [
+   "표현"
+  ]
+ },
+ {
+  "id": "vocab:しばらく",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 582,
+  "front": "しばらく",
+  "meaningKo": "잠시, 한동안",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:預ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 583,
+  "front": "預ける",
+  "reading": "あずける",
+  "meaningKo": "맡기다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:現れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 584,
+  "front": "現れる",
+  "reading": "あらわれる",
+  "meaningKo": "나타나다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:表す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 585,
+  "front": "表す",
+  "reading": "あらわす",
+  "meaningKo": "나타내다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:慌てる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 586,
+  "front": "慌てる",
+  "reading": "あわてる",
+  "meaningKo": "당황하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:祝う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 587,
+  "front": "祝う",
+  "reading": "いわう",
+  "meaningKo": "축하하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:動かす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 588,
+  "front": "動かす",
+  "reading": "うごかす",
+  "meaningKo": "움직이게 하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:疑う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 589,
+  "front": "疑う",
+  "reading": "うたがう",
+  "meaningKo": "의심하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:終える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 590,
+  "front": "終える",
+  "reading": "おえる",
+  "meaningKo": "끝내다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:教わる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 591,
+  "front": "教わる",
+  "reading": "おそわる",
+  "meaningKo": "배우다, 가르침을 받다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:下りる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 592,
+  "front": "下りる",
+  "reading": "おりる",
+  "meaningKo": "내려가다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:隠す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 593,
+  "front": "隠す",
+  "reading": "かくす",
+  "meaningKo": "숨기다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:隠れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 594,
+  "front": "隠れる",
+  "reading": "かくれる",
+  "meaningKo": "숨다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:乾かす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 595,
+  "front": "乾かす",
+  "reading": "かわかす",
+  "meaningKo": "말리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:気に入る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 596,
+  "front": "気に入る",
+  "reading": "きにいる",
+  "meaningKo": "마음에 들다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:切れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 597,
+  "front": "切れる",
+  "reading": "きれる",
+  "meaningKo": "끊어지다, 잘리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:繰り返す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 598,
+  "front": "繰り返す",
+  "reading": "くりかえす",
+  "meaningKo": "반복하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:加える",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 599,
+  "front": "加える",
+  "reading": "くわえる",
+  "meaningKo": "더하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:断る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 600,
+  "front": "断る",
+  "reading": "ことわる",
+  "meaningKo": "거절하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:転ぶ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 601,
+  "front": "転ぶ",
+  "reading": "ころぶ",
+  "meaningKo": "넘어지다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:誘う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 602,
+  "front": "誘う",
+  "reading": "さそう",
+  "meaningKo": "권하다, 꾀다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:信じる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 603,
+  "front": "信じる",
+  "reading": "しんじる",
+  "meaningKo": "믿다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:過ごす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 604,
+  "front": "過ごす",
+  "reading": "すごす",
+  "meaningKo": "지내다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:黙る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 605,
+  "front": "黙る",
+  "reading": "だまる",
+  "meaningKo": "입을 다물다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:試す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 606,
+  "front": "試す",
+  "reading": "ためす",
+  "meaningKo": "시험해 보다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:近づく",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 607,
+  "front": "近づく",
+  "reading": "ちかづく",
+  "meaningKo": "다가가다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:付き合う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 608,
+  "front": "付き合う",
+  "reading": "つきあう",
+  "meaningKo": "사귀다, 어울리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:出会う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 609,
+  "front": "出会う",
+  "reading": "であう",
+  "meaningKo": "(우연히) 만나다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:閉じる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 610,
+  "front": "閉じる",
+  "reading": "とじる",
+  "meaningKo": "(눈·책을) 감다, 닫다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:届く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 611,
+  "front": "届く",
+  "reading": "とどく",
+  "meaningKo": "닿다, 도착하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:治す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 612,
+  "front": "治す",
+  "reading": "なおす",
+  "meaningKo": "(병을) 고치다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:流れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 613,
+  "front": "流れる",
+  "reading": "ながれる",
+  "meaningKo": "흐르다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:悩む",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 614,
+  "front": "悩む",
+  "reading": "なやむ",
+  "meaningKo": "고민하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:握る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 615,
+  "front": "握る",
+  "reading": "にぎる",
+  "meaningKo": "쥐다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:似合う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 616,
+  "front": "似合う",
+  "reading": "にあう",
+  "meaningKo": "어울리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:願う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 617,
+  "front": "願う",
+  "reading": "ねがう",
+  "meaningKo": "바라다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:残す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 618,
+  "front": "残す",
+  "reading": "のこす",
+  "meaningKo": "남기다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:伸びる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 619,
+  "front": "伸びる",
+  "reading": "のびる",
+  "meaningKo": "늘어나다, 자라다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:計る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 620,
+  "front": "計る",
+  "reading": "はかる",
+  "meaningKo": "재다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:話し合う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 621,
+  "front": "話し合う",
+  "reading": "はなしあう",
+  "meaningKo": "의논하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:離れる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 622,
+  "front": "離れる",
+  "reading": "はなれる",
+  "meaningKo": "떨어지다, 멀어지다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:冷やす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 623,
+  "front": "冷やす",
+  "reading": "ひやす",
+  "meaningKo": "차게 하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:拭く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 624,
+  "front": "拭く",
+  "reading": "ふく",
+  "meaningKo": "닦다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:増やす",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 625,
+  "front": "増やす",
+  "reading": "ふやす",
+  "meaningKo": "늘리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:振る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 626,
+  "front": "振る",
+  "reading": "ふる",
+  "meaningKo": "흔들다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:減る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 627,
+  "front": "減る",
+  "reading": "へる",
+  "meaningKo": "줄다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:干す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 628,
+  "front": "干す",
+  "reading": "ほす",
+  "meaningKo": "(빨래를) 말리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:任せる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 629,
+  "front": "任せる",
+  "reading": "まかせる",
+  "meaningKo": "맡기다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:曲げる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 630,
+  "front": "曲げる",
+  "reading": "まげる",
+  "meaningKo": "구부리다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:混ぜる",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 631,
+  "front": "混ぜる",
+  "reading": "まぜる",
+  "meaningKo": "섞다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:学ぶ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 632,
+  "front": "学ぶ",
+  "reading": "まなぶ",
+  "meaningKo": "배우다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:守る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 633,
+  "front": "守る",
+  "reading": "まもる",
+  "meaningKo": "지키다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:迷う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 634,
+  "front": "迷う",
+  "reading": "まよう",
+  "meaningKo": "헤매다, 망설이다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:見送る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 635,
+  "front": "見送る",
+  "reading": "みおくる",
+  "meaningKo": "배웅하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:戻す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 636,
+  "front": "戻す",
+  "reading": "もどす",
+  "meaningKo": "되돌리다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:破る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 637,
+  "front": "破る",
+  "reading": "やぶる",
+  "meaningKo": "찢다, 어기다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:譲る",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 638,
+  "front": "譲る",
+  "reading": "ゆずる",
+  "meaningKo": "양보하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:許す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 639,
+  "front": "許す",
+  "reading": "ゆるす",
+  "meaningKo": "허락하다, 용서하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:汚す",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 640,
+  "front": "汚す",
+  "reading": "よごす",
+  "meaningKo": "더럽히다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:酔う",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 641,
+  "front": "酔う",
+  "reading": "よう",
+  "meaningKo": "취하다",
+  "tags": [
+   "동사-1그룹"
+  ]
+ },
+ {
+  "id": "vocab:分ける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 642,
+  "front": "分ける",
+  "reading": "わける",
+  "meaningKo": "나누다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:気をつける",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 643,
+  "front": "気をつける",
+  "reading": "きをつける",
+  "meaningKo": "조심하다",
+  "tags": [
+   "동사-2그룹"
+  ]
+ },
+ {
+  "id": "vocab:自然",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 644,
+  "front": "自然",
+  "reading": "しぜん",
+  "meaningKo": "자연",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:環境",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 645,
+  "front": "環境",
+  "reading": "かんきょう",
+  "meaningKo": "환경",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:地球",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 646,
+  "front": "地球",
+  "reading": "ちきゅう",
+  "meaningKo": "지구",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:太陽",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 647,
+  "front": "太陽",
+  "reading": "たいよう",
+  "meaningKo": "태양",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:温度",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 648,
+  "front": "温度",
+  "reading": "おんど",
+  "meaningKo": "온도",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:気温",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 649,
+  "front": "気温",
+  "reading": "きおん",
+  "meaningKo": "기온",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:部分",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 650,
+  "front": "部分",
+  "reading": "ぶぶん",
+  "meaningKo": "부분",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:全体",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 651,
+  "front": "全体",
+  "reading": "ぜんたい",
+  "meaningKo": "전체",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:数",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 652,
+  "front": "数",
+  "reading": "かず",
+  "meaningKo": "수",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:量",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 653,
+  "front": "量",
+  "reading": "りょう",
+  "meaningKo": "양",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:種類",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 654,
+  "front": "種類",
+  "reading": "しゅるい",
+  "meaningKo": "종류",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:形",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 655,
+  "front": "形",
+  "reading": "かたち",
+  "meaningKo": "모양",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:大きさ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 656,
+  "front": "大きさ",
+  "reading": "おおきさ",
+  "meaningKo": "크기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:重さ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 657,
+  "front": "重さ",
+  "reading": "おもさ",
+  "meaningKo": "무게",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:長さ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 658,
+  "front": "長さ",
+  "reading": "ながさ",
+  "meaningKo": "길이",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:高さ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 659,
+  "front": "高さ",
+  "reading": "たかさ",
+  "meaningKo": "높이",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:方法",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 660,
+  "front": "方法",
+  "reading": "ほうほう",
+  "meaningKo": "방법",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:目的",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 661,
+  "front": "目的",
+  "reading": "もくてき",
+  "meaningKo": "목적",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:結果",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 662,
+  "front": "結果",
+  "reading": "けっか",
+  "meaningKo": "결과",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:内容",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 663,
+  "front": "内容",
+  "reading": "ないよう",
+  "meaningKo": "내용",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:情報",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 664,
+  "front": "情報",
+  "reading": "じょうほう",
+  "meaningKo": "정보",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:事",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 665,
+  "front": "事",
+  "reading": "こと",
+  "meaningKo": "일, 것",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:心配",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 666,
+  "front": "心配",
+  "reading": "しんぱい",
+  "meaningKo": "걱정",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:秘密",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 667,
+  "front": "秘密",
+  "reading": "ひみつ",
+  "meaningKo": "비밀",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:自信",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 668,
+  "front": "自信",
+  "reading": "じしん",
+  "meaningKo": "자신감",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:努力",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 669,
+  "front": "努力",
+  "reading": "どりょく",
+  "meaningKo": "노력",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:成功",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 670,
+  "front": "成功",
+  "reading": "せいこう",
+  "meaningKo": "성공",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:目標",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 671,
+  "front": "目標",
+  "reading": "もくひょう",
+  "meaningKo": "목표",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:健康",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 672,
+  "front": "健康",
+  "reading": "けんこう",
+  "meaningKo": "건강",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:面接",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 673,
+  "front": "面接",
+  "reading": "めんせつ",
+  "meaningKo": "면접",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:書類",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 674,
+  "front": "書類",
+  "reading": "しょるい",
+  "meaningKo": "서류",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:資料",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 675,
+  "front": "資料",
+  "reading": "しりょう",
+  "meaningKo": "자료",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:報告",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 676,
+  "front": "報告",
+  "reading": "ほうこく",
+  "meaningKo": "보고",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:締め切り",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 677,
+  "front": "締め切り",
+  "reading": "しめきり",
+  "meaningKo": "마감",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:残業",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 678,
+  "front": "残業",
+  "reading": "ざんぎょう",
+  "meaningKo": "야근, 잔업",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:休憩",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 679,
+  "front": "休憩",
+  "reading": "きゅうけい",
+  "meaningKo": "휴식",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:観光",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 680,
+  "front": "観光",
+  "reading": "かんこう",
+  "meaningKo": "관광",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:家具",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 681,
+  "front": "家具",
+  "reading": "かぐ",
+  "meaningKo": "가구",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:窓口",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 682,
+  "front": "窓口",
+  "reading": "まどぐち",
+  "meaningKo": "창구",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:列",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 683,
+  "front": "列",
+  "reading": "れつ",
+  "meaningKo": "줄, 열",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:料金",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 684,
+  "front": "料金",
+  "reading": "りょうきん",
+  "meaningKo": "요금",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:お釣り",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 685,
+  "front": "お釣り",
+  "reading": "おつり",
+  "meaningKo": "거스름돈",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:現金",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 686,
+  "front": "現金",
+  "reading": "げんきん",
+  "meaningKo": "현금",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:物語",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 687,
+  "front": "物語",
+  "reading": "ものがたり",
+  "meaningKo": "이야기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:歌手",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 688,
+  "front": "歌手",
+  "reading": "かしゅ",
+  "meaningKo": "가수",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:両方",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 689,
+  "front": "両方",
+  "reading": "りょうほう",
+  "meaningKo": "양쪽",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:信号",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 690,
+  "front": "信号",
+  "reading": "しんごう",
+  "meaningKo": "신호등",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:横断歩道",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 691,
+  "front": "横断歩道",
+  "reading": "おうだんほどう",
+  "meaningKo": "횡단보도",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:道路",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 692,
+  "front": "道路",
+  "reading": "どうろ",
+  "meaningKo": "도로",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:鍋",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 693,
+  "front": "鍋",
+  "reading": "なべ",
+  "meaningKo": "냄비",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:包丁",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 694,
+  "front": "包丁",
+  "reading": "ほうちょう",
+  "meaningKo": "부엌칼",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:洗濯機",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 695,
+  "front": "洗濯機",
+  "reading": "せんたくき",
+  "meaningKo": "세탁기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:掃除機",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 696,
+  "front": "掃除機",
+  "reading": "そうじき",
+  "meaningKo": "청소기",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:エアコン",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 697,
+  "front": "エアコン",
+  "meaningKo": "에어컨",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:選手",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 698,
+  "front": "選手",
+  "reading": "せんしゅ",
+  "meaningKo": "선수",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:優勝",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 699,
+  "front": "優勝",
+  "reading": "ゆうしょう",
+  "meaningKo": "우승",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:夕食",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 700,
+  "front": "夕食",
+  "reading": "ゆうしょく",
+  "meaningKo": "저녁 식사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:朝食",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 701,
+  "front": "朝食",
+  "reading": "ちょうしょく",
+  "meaningKo": "아침 식사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:昼食",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 702,
+  "front": "昼食",
+  "reading": "ちゅうしょく",
+  "meaningKo": "점심 식사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:材料",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 703,
+  "front": "材料",
+  "reading": "ざいりょう",
+  "meaningKo": "재료",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:性格",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 704,
+  "front": "性格",
+  "reading": "せいかく",
+  "meaningKo": "성격",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:様子",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 705,
+  "front": "様子",
+  "reading": "ようす",
+  "meaningKo": "모습, 상태",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:笑顔",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 706,
+  "front": "笑顔",
+  "reading": "えがお",
+  "meaningKo": "웃는 얼굴",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:涙",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 707,
+  "front": "涙",
+  "reading": "なみだ",
+  "meaningKo": "눈물",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:家賃",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 708,
+  "front": "家賃",
+  "reading": "やちん",
+  "meaningKo": "집세",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アパート",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 709,
+  "front": "アパート",
+  "meaningKo": "(연립) 아파트",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:マンション",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 710,
+  "front": "マンション",
+  "meaningKo": "맨션(고층 아파트)",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ビル",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 711,
+  "front": "ビル",
+  "meaningKo": "빌딩",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ドラマ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 712,
+  "front": "ドラマ",
+  "meaningKo": "드라마",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ゲーム",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 713,
+  "front": "ゲーム",
+  "meaningKo": "게임",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:アニメ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 714,
+  "front": "アニメ",
+  "meaningKo": "애니메이션",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:チケット",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 715,
+  "front": "チケット",
+  "meaningKo": "티켓",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:レジ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 716,
+  "front": "レジ",
+  "meaningKo": "계산대",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:サービス",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 717,
+  "front": "サービス",
+  "meaningKo": "서비스",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:セール",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 718,
+  "front": "セール",
+  "meaningKo": "세일",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:カード",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 719,
+  "front": "カード",
+  "meaningKo": "카드",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:レポート",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 720,
+  "front": "レポート",
+  "meaningKo": "리포트",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:スケジュール",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 721,
+  "front": "スケジュール",
+  "meaningKo": "스케줄",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ルール",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 722,
+  "front": "ルール",
+  "meaningKo": "규칙",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:チーム",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 723,
+  "front": "チーム",
+  "meaningKo": "팀",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ボール",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 724,
+  "front": "ボール",
+  "meaningKo": "공",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ジョギング",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 725,
+  "front": "ジョギング",
+  "meaningKo": "조깅",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:ダイエット",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 726,
+  "front": "ダイエット",
+  "meaningKo": "다이어트",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:ストレス",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 727,
+  "front": "ストレス",
+  "meaningKo": "스트레스",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:外食",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 728,
+  "front": "外食",
+  "reading": "がいしょく",
+  "meaningKo": "외식",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:社員",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 729,
+  "front": "社員",
+  "reading": "しゃいん",
+  "meaningKo": "사원",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:上司",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 730,
+  "front": "上司",
+  "reading": "じょうし",
+  "meaningKo": "상사",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:部下",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 731,
+  "front": "部下",
+  "reading": "ぶか",
+  "meaningKo": "부하",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:仲間",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 732,
+  "front": "仲間",
+  "reading": "なかま",
+  "meaningKo": "동료, 한패",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:恋人",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 733,
+  "front": "恋人",
+  "reading": "こいびと",
+  "meaningKo": "애인",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:夫婦",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 734,
+  "front": "夫婦",
+  "reading": "ふうふ",
+  "meaningKo": "부부",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:人生",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 735,
+  "front": "人生",
+  "reading": "じんせい",
+  "meaningKo": "인생",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:平和",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 736,
+  "front": "平和",
+  "reading": "へいわ",
+  "meaningKo": "평화",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:現在",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 737,
+  "front": "現在",
+  "reading": "げんざい",
+  "meaningKo": "현재",
+  "tags": [
+   "명사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:一日中",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 738,
+  "front": "一日中",
+  "reading": "いちにちじゅう",
+  "meaningKo": "하루 종일",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:年末",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 739,
+  "front": "年末",
+  "reading": "ねんまつ",
+  "meaningKo": "연말",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:正月",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 740,
+  "front": "正月",
+  "reading": "しょうがつ",
+  "meaningKo": "설, 정월",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:休日",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 741,
+  "front": "休日",
+  "reading": "きゅうじつ",
+  "meaningKo": "휴일",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:平日",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 742,
+  "front": "平日",
+  "reading": "へいじつ",
+  "meaningKo": "평일",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:連休",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 743,
+  "front": "連休",
+  "reading": "れんきゅう",
+  "meaningKo": "연휴",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:日付",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 744,
+  "front": "日付",
+  "reading": "ひづけ",
+  "meaningKo": "날짜",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:時刻",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 745,
+  "front": "時刻",
+  "reading": "じこく",
+  "meaningKo": "시각",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:汗",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 746,
+  "front": "汗",
+  "reading": "あせ",
+  "meaningKo": "땀",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:息",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 747,
+  "front": "息",
+  "reading": "いき",
+  "meaningKo": "숨",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:骨",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 748,
+  "front": "骨",
+  "reading": "ほね",
+  "meaningKo": "뼈",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:胸",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 749,
+  "front": "胸",
+  "reading": "むね",
+  "meaningKo": "가슴",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:腰",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 750,
+  "front": "腰",
+  "reading": "こし",
+  "meaningKo": "허리",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:肩",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 751,
+  "front": "肩",
+  "reading": "かた",
+  "meaningKo": "어깨",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:温かい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 752,
+  "front": "温かい",
+  "reading": "あたたかい",
+  "meaningKo": "(음식·마음이) 따뜻하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:臭い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 753,
+  "front": "臭い",
+  "reading": "くさい",
+  "meaningKo": "냄새 나다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:酸っぱい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 754,
+  "front": "酸っぱい",
+  "reading": "すっぱい",
+  "meaningKo": "시다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:しょっぱい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 755,
+  "front": "しょっぱい",
+  "meaningKo": "짜다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:偉い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 756,
+  "front": "偉い",
+  "reading": "えらい",
+  "meaningKo": "훌륭하다, 지위가 높다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:賢い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 757,
+  "front": "賢い",
+  "reading": "かしこい",
+  "meaningKo": "현명하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:詳しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 758,
+  "front": "詳しい",
+  "reading": "くわしい",
+  "meaningKo": "자세하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:親しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 759,
+  "front": "親しい",
+  "reading": "したしい",
+  "meaningKo": "친하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:激しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 760,
+  "front": "激しい",
+  "reading": "はげしい",
+  "meaningKo": "격렬하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:緩い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 761,
+  "front": "緩い",
+  "reading": "ゆるい",
+  "meaningKo": "느슨하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:悔しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 762,
+  "front": "悔しい",
+  "reading": "くやしい",
+  "meaningKo": "분하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:怪しい",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 763,
+  "front": "怪しい",
+  "reading": "あやしい",
+  "meaningKo": "수상하다",
+  "tags": [
+   "い형용사"
+  ]
+ },
+ {
+  "id": "vocab:新鮮",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 764,
+  "front": "新鮮",
+  "reading": "しんせん",
+  "meaningKo": "신선함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:素敵",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 765,
+  "front": "素敵",
+  "reading": "すてき",
+  "meaningKo": "멋짐",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:不安",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 766,
+  "front": "不安",
+  "reading": "ふあん",
+  "meaningKo": "불안함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:楽",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 767,
+  "front": "楽",
+  "reading": "らく",
+  "meaningKo": "편함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:面倒",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 768,
+  "front": "面倒",
+  "reading": "めんどう",
+  "meaningKo": "귀찮음",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:迷惑",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 769,
+  "front": "迷惑",
+  "reading": "めいわく",
+  "meaningKo": "폐, 성가심",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:正直",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 770,
+  "front": "正直",
+  "reading": "しょうじき",
+  "meaningKo": "정직함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:様々",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 771,
+  "front": "様々",
+  "reading": "さまざま",
+  "meaningKo": "다양함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:平気",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 772,
+  "front": "平気",
+  "reading": "へいき",
+  "meaningKo": "아무렇지 않음",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:退屈",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 773,
+  "front": "退屈",
+  "reading": "たいくつ",
+  "meaningKo": "지루함",
+  "tags": [
+   "な형용사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:派手",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 774,
+  "front": "派手",
+  "reading": "はで",
+  "meaningKo": "화려함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:地味",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 775,
+  "front": "地味",
+  "reading": "じみ",
+  "meaningKo": "수수함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:豊か",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 776,
+  "front": "豊か",
+  "reading": "ゆたか",
+  "meaningKo": "풍부함",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:意外",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 777,
+  "front": "意外",
+  "reading": "いがい",
+  "meaningKo": "의외임",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:いつか",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 778,
+  "front": "いつか",
+  "meaningKo": "언젠가",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:いつでも",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 779,
+  "front": "いつでも",
+  "meaningKo": "언제든지",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:結局",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 780,
+  "front": "結局",
+  "reading": "けっきょく",
+  "meaningKo": "결국",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:実は",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 781,
+  "front": "実は",
+  "reading": "じつは",
+  "meaningKo": "실은",
+  "tags": [
+   "표현"
+  ]
+ },
+ {
+  "id": "vocab:偶然",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 782,
+  "front": "偶然",
+  "reading": "ぐうぜん",
+  "meaningKo": "우연히",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:突然",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 783,
+  "front": "突然",
+  "reading": "とつぜん",
+  "meaningKo": "갑자기",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:早速",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 784,
+  "front": "早速",
+  "reading": "さっそく",
+  "meaningKo": "즉시, 곧바로",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:全く",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 785,
+  "front": "全く",
+  "reading": "まったく",
+  "meaningKo": "전혀, 완전히",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:少しも",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 786,
+  "front": "少しも",
+  "reading": "すこしも",
+  "meaningKo": "조금도",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:絶対",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 787,
+  "front": "絶対",
+  "reading": "ぜったい",
+  "meaningKo": "절대로",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:一応",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 788,
+  "front": "一応",
+  "reading": "いちおう",
+  "meaningKo": "일단",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:割と",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 789,
+  "front": "割と",
+  "reading": "わりと",
+  "meaningKo": "비교적",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:最も",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 790,
+  "front": "最も",
+  "reading": "もっとも",
+  "meaningKo": "가장",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:なるべく",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 791,
+  "front": "なるべく",
+  "meaningKo": "되도록",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:わざわざ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 792,
+  "front": "わざわざ",
+  "meaningKo": "일부러",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:ちゃんと",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 793,
+  "front": "ちゃんと",
+  "meaningKo": "제대로",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:きちんと",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 794,
+  "front": "きちんと",
+  "meaningKo": "깔끔히, 제대로",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:そっと",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 795,
+  "front": "そっと",
+  "meaningKo": "살짝",
+  "tags": [
+   "부사",
+   "する동사"
+  ]
+ },
+ {
+  "id": "vocab:お互い",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 796,
+  "front": "お互い",
+  "reading": "おたがい",
+  "meaningKo": "서로",
+  "tags": [
+   "명사"
+  ]
+ },
+ {
+  "id": "vocab:ただ",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 797,
+  "front": "ただ",
+  "meaningKo": "단지, 그냥",
+  "tags": [
+   "な형용사"
+  ]
+ },
+ {
+  "id": "vocab:つまり",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 798,
+  "front": "つまり",
+  "meaningKo": "즉",
+  "tags": [
+   "부사"
+  ]
+ },
+ {
+  "id": "vocab:ところが",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 799,
+  "front": "ところが",
+  "meaningKo": "그런데(역접)",
+  "tags": [
+   "접속사"
+  ]
+ },
+ {
+  "id": "vocab:だけど",
+  "kind": "vocab",
+  "level": "N4",
+  "stage": 3,
+  "order": 800,
+  "front": "だけど",
+  "meaningKo": "하지만",
+  "tags": [
+   "접속사"
+  ]
+ }
+]
