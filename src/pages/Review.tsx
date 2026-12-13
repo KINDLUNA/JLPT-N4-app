@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import Confetti from '../components/Confetti';
 import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
 import { getReviews, saveGrade } from '../lib/db';
@@ -26,9 +27,11 @@ export default function Review() {
   const item = queue[0];
   if (!item)
     return (
-      <section className="card center">
-        <p className="big">✅</p>
+      <section className="card center pop-in">
+        <Confetti />
+        <p className="big float">✅</p>
         <p>오늘 복습할 카드를 모두 끝냈습니다.</p>
+        <a className="btn primary wide" href="#/quiz">퀴즈로 확인하기</a>
       </section>
     );
 
@@ -45,14 +48,14 @@ export default function Review() {
   return (
     <>
       <p className="muted small">남은 카드 {queue.length}</p>
-      <section className="card flash">
+      <section key={item.id + queue.length} className="card flash slide-in">
         <p className="muted small">
           {KIND_KO[item.kind]}
           {!prev && ' · 신규'}
         </p>
         <div className="flash-front ja">{item.front}</div>
         {shown && (
-          <div className="flash-back">
+          <div className="flash-back flip-in">
             {item.reading && <p className="ja reading">{item.reading}</p>}
             <p className="meaning">{item.meaningKo}</p>
             {item.examples?.map((e) => (

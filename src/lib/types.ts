@@ -39,5 +39,7 @@ export interface DayLog {
   minutes: number;
   newCount: number;
   reviewCount: number;
-  correctRate: number;
+  correctRate: number; // 카드 평가 정답률(좋음 이상)
+  quizTotal?: number;
+  quizCorrect?: number;
 }

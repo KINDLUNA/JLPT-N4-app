@@ -5,6 +5,7 @@ import { getKV, logActivity, setKV } from '../lib/db';
 import { today } from '../lib/date';
 import { accuracy, label, options, pickNext, type Stats } from '../lib/kana';
 import { speak, useJaVoice } from '../lib/tts';
+import Confetti from '../components/Confetti';
 
 const KANA = kanaData as Item[];
 const GROUPS = [
@@ -129,6 +130,7 @@ function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats;
   const [wrong, setWrong] = useState<Item[]>([]);
   const [q, setQ] = useState(() => newQ(pool, stats));
   const [picked, setPicked] = useState<Item>();
+  const [combo, setCombo] = useState(0);
 
   const next = () => {
     setPicked(undefined);
@@ -142,6 +144,7 @@ function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats;
     setPicked(k);
     onAnswer(q.target, ok);
     speak(q.target.front);
+    setCombo((c) => (ok ? c + 1 : 0));
     if (ok) {
       setScore((s) => s + 1);
       setTimeout(next, 700);
@@ -150,18 +153,24 @@ function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats;
 
   if (n >= SESSION)
     return (
-      <section className="card center">
+      <section className="card center pop-in">
+        {score >= SESSION * 0.8 && <Confetti />}
         <p className="big">{score} / {SESSION}</p>
+        <p>{score === SESSION ? '만점! 🏆' : score >= SESSION * 0.8 ? '아주 좋아요! 🎉' : '틀린 글자는 더 자주 나와요 💪'}</p>
         {wrong.length > 0 && <p>틀린 글자: <span className="ja">{wrong.map((k) => k.front).join(' ')}</span></p>}
-        <button className="primary" onClick={() => { setN(0); setScore(0); setWrong([]); setQ(newQ(pool, stats)); setPicked(undefined); }}>한 번 더</button>
+        <button className="primary" onClick={() => { setN(0); setScore(0); setWrong([]); setCombo(0); setQ(newQ(pool, stats)); setPicked(undefined); }}>한 번 더</button>
       </section>
     );
 
   const t = q.target;
   return (
     <section className="card">
-      <p className="muted small">{n + 1} / {SESSION} · 정답 {score}</p>
-      <div className="prompt">
+      <p className="muted small">
+        {n + 1} / {SESSION} · 정답 {score}
+        {combo >= 3 && <span key={combo} className="combo pop-in"> · 🔥{combo}연속</span>}
+      </p>
+      <div className="qbar"><div style={{ width: `${(100 * n) / SESSION}%` }} /></div>
+      <div key={n} className={`prompt slide-in ${picked ? (label(picked) === label(t) ? 'pop' : 'shake') : ''}`}>
         {reverse ? <span className="prompt-ko">{label(t)}</span> : <span className="kana-char huge">{t.front}</span>}
         {reverse && voice && <button onClick={() => speak(t.front)} aria-label="발음 듣기">🔊</button>}
       </div>
@@ -169,7 +178,7 @@ function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats;
         {q.opts.map((k) => {
           const st = picked && (label(k) === label(t) ? 'good' : k === picked ? 'bad' : '');
           return (
-            <button key={k.id} className={`opt ${st || ''} ${reverse ? 'ja-opt' : ''}`} onClick={() => answer(k)}>
+            <button key={k.id} className={`opt ${st || ''} ${st === 'good' ? 'pop' : ''} ${reverse ? 'ja-opt' : ''}`} onClick={() => answer(k)}>
               {reverse ? k.front : label(k)}
             </button>
           );

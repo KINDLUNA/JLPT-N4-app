@@ -11,7 +11,7 @@ export default function TabBar({ route }: { route: string }) {
   return (
     <nav className="tabbar">
       {TABS.map((t) => (
-        <a key={t.path} href={`#${t.path}`} className={route === t.path ? 'active' : ''} aria-current={route === t.path ? 'page' : undefined}>
+        <a key={t.path} href={`#${t.path}`} className={isActive(route, t.path) ? 'active' : ''} aria-current={isActive(route, t.path) ? 'page' : undefined}>
           <span aria-hidden="true">{t.icon}</span>
           {t.label}
         </a>
@@ -19,3 +19,5 @@ export default function TabBar({ route }: { route: string }) {
     </nav>
   );
 }
+
+const isActive = (route: string, path: string) => route === path || (route === '/weekly' && path === '/quiz');
