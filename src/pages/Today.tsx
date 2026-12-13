@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { SRS_ITEMS } from '../lib/content';
+import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
 import { buildQueue } from '../lib/srs';
 import { getDays, getKV, getReviews, setKV } from '../lib/db';
@@ -18,10 +18,10 @@ export default function Today() {
   const checksKey = `checks:${date}`;
 
   useEffect(() => {
-    getReviews().then((rv) => {
+    Promise.all([getReviews(), loadSrsItems()]).then(([rv, items]) => {
       const p = todayPlan(rv.values(), date);
       // 실제 남은 콘텐츠 수로 제한된 신규 수 = 복습 화면 큐에서 밀린 복습을 뺀 수
-      setPlan({ ...p, newTotal: buildQueue(SRS_ITEMS, rv, date, p.newLeft).length - p.due });
+      setPlan({ ...p, newTotal: buildQueue(items, rv, date, p.newLeft).length - p.due });
     });
     getDays().then(setDays);
     getKV<string[]>(checksKey, []).then(setChecks);

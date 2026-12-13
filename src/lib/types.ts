@@ -1,5 +1,13 @@
 export type CardKind = 'kana' | 'vocab' | 'kanji' | 'grammar';
 
+export interface Example {
+  ja: string;
+  ko: string;
+  chunks?: string[]; // 문법 예문: 문장 배열(★) 문제용 덩어리
+  target?: string; // 문법 예문: 빈칸이 될 부분
+  distractors?: string[]; // 문법 예문: 직접 지정한 오답
+}
+
 /** 정적 콘텐츠 (빌드에 포함) */
 export interface Item {
   id: string; // 'vocab:食べる'
@@ -10,7 +18,7 @@ export interface Item {
   front: string;
   reading?: string;
   meaningKo: string;
-  examples?: { ja: string; ko: string }[];
+  examples?: Example[];
   tags?: string[];
 }
 

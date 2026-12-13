@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { SRS_ITEMS } from '../lib/content';
+import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
 import { getReviews, saveGrade } from '../lib/db';
 import { todayPlan } from '../lib/plan';
@@ -16,9 +16,9 @@ export default function Review() {
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
-    getReviews().then((rv) => {
+    Promise.all([getReviews(), loadSrsItems()]).then(([rv, items]) => {
       setReviews(rv);
-      setQueue(buildQueue(SRS_ITEMS, rv, today(), todayPlan(rv.values(), today()).newLeft));
+      setQueue(buildQueue(items, rv, today(), todayPlan(rv.values(), today()).newLeft));
     });
   }, []);
 
