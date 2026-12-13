@@ -1,6 +1,7 @@
 import type { ComponentType } from 'react';
 import { useRoute } from './lib/router';
 import TabBar, { TABS } from './components/TabBar';
+import BadgeCelebration from './components/BadgeCelebration';
 import Today from './pages/Today';
 import Kana from './pages/Kana';
 import Review from './pages/Review';
@@ -29,6 +30,7 @@ export default function App() {
         <Page />
       </main>
       <TabBar route={route} />
+      <BadgeCelebration route={route} />
     </>
   );
 }

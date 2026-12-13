@@ -7,6 +7,7 @@ import { stageOf } from '../lib/plan';
 import { buildQuiz, QTYPE_KO, type Question, type QuizPool } from '../lib/quiz';
 import { speak, useJaVoice } from '../lib/tts';
 import { useCountUp } from '../lib/useCountUp';
+import { addBadgeFlag } from '../lib/badges';
 
 export default function Quiz({ weekly = false }: { weekly?: boolean }) {
   const voice = useJaVoice();
@@ -52,10 +53,10 @@ export default function Quiz({ weekly = false }: { weekly?: boolean }) {
       </div>
     );
 
-  return <Session key={qs.map((q) => q.prompt).join()} qs={qs} onRestart={start} />;
+  return <Session key={qs.map((q) => q.prompt).join()} qs={qs} weekly={weekly} onRestart={start} />;
 }
 
-function Session({ qs, onRestart }: { qs: Question[]; onRestart: () => void }) {
+function Session({ qs, weekly, onRestart }: { qs: Question[]; weekly: boolean; onRestart: () => void }) {
   const voice = useJaVoice();
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<string>();
@@ -66,7 +67,7 @@ function Session({ qs, onRestart }: { qs: Question[]; onRestart: () => void }) {
     if (q?.speak) speak(q.speak);
   }, [q]);
 
-  if (!q) return <Result qs={qs} results={results} onRestart={onRestart} />;
+  if (!q) return <Result qs={qs} results={results} weekly={weekly} onRestart={onRestart} />;
 
   const answer = (o: string) => {
     if (picked) return;
@@ -114,9 +115,13 @@ function Session({ qs, onRestart }: { qs: Question[]; onRestart: () => void }) {
   );
 }
 
-function Result({ qs, results, onRestart }: { qs: Question[]; results: boolean[]; onRestart: () => void }) {
+function Result({ qs, results, weekly, onRestart }: { qs: Question[]; results: boolean[]; weekly: boolean; onRestart: () => void }) {
   const correct = results.filter(Boolean).length;
   const pct = Math.round((100 * correct) / qs.length);
+  useEffect(() => {
+    if (pct === 100 && qs.length >= 10) addBadgeFlag('perfect');
+    if (weekly && pct >= 70 && qs.length >= 10) addBadgeFlag('weeklyPass');
+  }, [pct, weekly, qs.length]);
   const shown = useCountUp(pct);
   const weak = [...new Set(qs.filter((_, i) => !results[i]).map((q) => QTYPE_KO[q.type]))];
   return (

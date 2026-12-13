@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import kanaData from '../data/kana.json';
 import PlanBars from '../components/PlanBars';
+import BadgeGrid from '../components/BadgeGrid';
 import { today } from '../lib/date';
 import { getDays, getKV, getReviews, type TagStats } from '../lib/db';
 import { accuracy, type Stats } from '../lib/kana';
@@ -41,6 +42,8 @@ export default function Progress() {
         <KanaMeter n={data.kana} total={kanaData.length} />
         <PlanBars learned={data.learned} date={date} />
       </section>
+
+      <BadgeGrid />
 
       {cur ? <Week w={cur} current /> : <p className="card muted">12/14부터 주간 리포트가 쌓입니다.</p>}
 
