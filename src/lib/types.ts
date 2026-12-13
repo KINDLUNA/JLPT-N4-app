@@ -23,6 +23,7 @@ export interface Review {
   reps: number;
   lapses: number;
   lastGrade: 0 | 1 | 2 | 3;
+  added: string; // 처음 학습한 날 (할당량·주간 리포트용)
 }
 
 export interface DayLog {

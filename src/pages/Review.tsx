@@ -1,13 +1,12 @@
 import { useEffect, useState } from 'react';
 import { SRS_ITEMS } from '../lib/content';
 import { today } from '../lib/date';
-import { getDay, getReviews, saveGrade } from '../lib/db';
+import { getReviews, saveGrade } from '../lib/db';
+import { todayPlan } from '../lib/plan';
 import { buildQueue, grade, GRADE_LABELS, type Grade } from '../lib/srs';
 import { speak, useJaVoice } from '../lib/tts';
 import type { Item, Review as R } from '../lib/types';
 
-// shortcut: 하루 신규 고정 10장. M4에서 plan.ts 할당량으로 교체
-const NEW_PER_DAY = 10;
 const KIND_KO = { kana: '가나', vocab: '어휘', kanji: '한자', grammar: '문법' };
 
 export default function Review() {
@@ -17,9 +16,9 @@ export default function Review() {
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
-    Promise.all([getReviews(), getDay(today())]).then(([rv, day]) => {
+    getReviews().then((rv) => {
       setReviews(rv);
-      setQueue(buildQueue(SRS_ITEMS, rv, today(), NEW_PER_DAY - day.newCount));
+      setQueue(buildQueue(SRS_ITEMS, rv, today(), todayPlan(rv.values(), today()).newLeft));
     });
   }, []);
 

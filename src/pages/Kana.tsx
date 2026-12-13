@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import kanaData from '../data/kana.json';
 import type { Item } from '../lib/types';
-import { getKV, setKV } from '../lib/db';
+import { getKV, logActivity, setKV } from '../lib/db';
+import { today } from '../lib/date';
 import { accuracy, label, options, pickNext, type Stats } from '../lib/kana';
 import { speak, useJaVoice } from '../lib/tts';
 
@@ -33,6 +34,7 @@ export default function Kana() {
     const next = { ...stats, [k.front]: ok ? { ...s, c: s.c + 1 } : { ...s, w: s.w + 1 } };
     setStats(next);
     setKV('kanaStats', next); // 답할 때마다 저장 → 중간 이탈해도 유지
+    logActivity(today());
   };
 
   return (

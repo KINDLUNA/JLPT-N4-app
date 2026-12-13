@@ -1,6 +1,6 @@
 // SM-2 변형. 평가: 0 다시 / 1 어려움 / 2 좋음 / 3 쉬움
 import { addDays } from './date';
-import type { Item, Review } from './types';
+import type { CardKind, Item, Review } from './types';
 
 export const INITIAL_EASE = 2.5;
 export const MIN_EASE = 1.3;
@@ -16,7 +16,7 @@ export const GRADE_LABELS = ['다시', '어려움', '좋음', '쉬움'] as const
 
 /** 카드를 평가해 새 Review를 만든다. prev가 없으면 새 카드. */
 export function grade(itemId: string, prev: Review | undefined, g: Grade, today: string): Review {
-  const r = prev ?? { itemId, ease: INITIAL_EASE, intervalDays: 0, due: today, reps: 0, lapses: 0, lastGrade: g };
+  const r = prev ?? { itemId, ease: INITIAL_EASE, intervalDays: 0, due: today, reps: 0, lapses: 0, lastGrade: g, added: today };
   const ease = Math.max(MIN_EASE, r.ease + EASE_DELTA[g]);
   let interval: number;
   if (g === 0) interval = 0; // 오늘 다시
@@ -35,17 +35,23 @@ export function grade(itemId: string, prev: Review | undefined, g: Grade, today:
     reps: g === 0 ? 0 : r.reps + 1,
     lapses: r.lapses + (g === 0 && prev && prev.reps > 0 ? 1 : 0),
     lastGrade: g,
+    added: r.added,
   };
 }
 
-/** 오늘 세션 순서: 밀린 복습(오래된 것부터) → 신규(단계·순서대로, newLimit개) */
-export function buildQueue(items: Item[], reviews: Map<string, Review>, today: string, newLimit: number): Item[] {
+/** 오늘 세션 순서: 밀린 복습(오래된 것부터) → 신규(단계·순서대로, 종류별 newLimit개) */
+export function buildQueue(items: Item[], reviews: Map<string, Review>, today: string, newLimit: Partial<Record<CardKind, number>>): Item[] {
   const due = items
     .filter((i) => reviews.has(i.id) && reviews.get(i.id)!.due <= today)
     .sort((a, b) => reviews.get(a.id)!.due.localeCompare(reviews.get(b.id)!.due) || a.order - b.order);
   const fresh = items
     .filter((i) => !reviews.has(i.id))
-    .sort((a, b) => a.stage - b.stage || a.order - b.order)
-    .slice(0, Math.max(0, newLimit));
-  return [...due, ...fresh];
+    .sort((a, b) => a.stage - b.stage || a.order - b.order);
+  const left = { ...newLimit };
+  const picked = fresh.filter((i) => {
+    const n = left[i.kind] ?? 0;
+    left[i.kind] = n - 1;
+    return n > 0;
+  });
+  return [...due, ...picked];
 }

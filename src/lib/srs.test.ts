@@ -10,6 +10,7 @@ describe('grade', () => {
     expect(grade('a', undefined, 0, T).due).toBe(T);
     expect(grade('a', undefined, 2, T).due).toBe('2026-12-15');
     expect(grade('a', undefined, 3, T).due).toBe('2026-12-17');
+    expect(grade('a', grade('a', undefined, 2, T), 2, '2026-12-15').added).toBe(T);
   });
 
   it('좋음 반복 시 간격이 계속 늘어난다 (1 → 3 → 8 …)', () => {
@@ -36,7 +37,7 @@ describe('grade', () => {
   });
 
   it('어려움도 간격은 줄지 않는다', () => {
-    const r: Review = { itemId: 'a', ease: 1.3, intervalDays: 10, due: T, reps: 4, lapses: 0, lastGrade: 2 };
+    const r: Review = { itemId: 'a', ease: 1.3, intervalDays: 10, due: T, reps: 4, lapses: 0, lastGrade: 2, added: T };
     expect(grade('a', r, 1, T).intervalDays).toBeGreaterThan(10);
   });
 });
@@ -53,11 +54,11 @@ describe('date', () => {
 describe('buildQueue', () => {
   const item = (id: string, stage: 1 | 2 | 3, order: number): Item => ({ id, kind: 'vocab', level: 'N5', stage, order, front: id, meaningKo: id });
   const items = [item('n2', 2, 0), item('n1', 1, 5), item('d1', 1, 0), item('d2', 1, 1), item('later', 1, 2)];
-  const rv = (itemId: string, due: string): Review => ({ itemId, ease: 2.5, intervalDays: 1, due, reps: 1, lapses: 0, lastGrade: 2 });
+  const rv = (itemId: string, due: string): Review => ({ itemId, ease: 2.5, intervalDays: 1, due, reps: 1, lapses: 0, lastGrade: 2, added: T });
   const reviews = new Map([['d1', rv('d1', T)], ['d2', rv('d2', '2026-12-10')], ['later', rv('later', '2026-12-20')]]);
 
   it('밀린 복습 먼저(오래된 순), 미래 카드 제외, 신규는 단계 순서로 상한까지', () => {
-    expect(buildQueue(items, reviews, T, 1).map((i) => i.id)).toEqual(['d2', 'd1', 'n1']);
-    expect(buildQueue(items, reviews, T, 0).map((i) => i.id)).toEqual(['d2', 'd1']);
+    expect(buildQueue(items, reviews, T, { vocab: 1 }).map((i) => i.id)).toEqual(['d2', 'd1', 'n1']);
+    expect(buildQueue(items, reviews, T, { vocab: 0, kanji: 5 }).map((i) => i.id)).toEqual(['d2', 'd1']);
   });
 });

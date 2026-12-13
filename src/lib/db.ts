@@ -33,13 +33,40 @@ export async function getReviews(): Promise<Map<string, Review>> {
 }
 
 export async function getDay(date: string): Promise<DayLog> {
-  return (await (await dbPromise).get('days', date)) ?? { date, minutes: 0, newCount: 0, reviewCount: 0, correctRate: 0 };
+  return getDayIn((await dbPromise).transaction('days').store, date);
 }
+
+export async function getDays(): Promise<DayLog[]> {
+  return (await dbPromise).getAll('days');
+}
+
+// 학습 시간: 답할 때마다 직전 답 이후 경과 시간을 더함(자리 비움 대비 최대 2분)
+const MAX_GAP_MS = 120_000;
+const FIRST_ANSWER_MS = 10_000;
+let lastAnswerAt = 0;
+function elapsedMinutes(): number {
+  const now = Date.now();
+  const ms = lastAnswerAt ? Math.min(now - lastAnswerAt, MAX_GAP_MS) : FIRST_ANSWER_MS;
+  lastAnswerAt = now;
+  return ms / 60000;
+}
+
+/** 가나 드릴 등 카드 외 학습 시간 기록 */
+export async function logActivity(date: string): Promise<void> {
+  const tx = (await dbPromise).transaction('days', 'readwrite');
+  const d = await getDayIn(tx.store, date);
+  d.minutes += elapsedMinutes();
+  await Promise.all([tx.store.put(d), tx.done]);
+}
+
+const getDayIn = async (store: { get(k: string): Promise<DayLog | undefined> }, date: string): Promise<DayLog> =>
+  (await store.get(date)) ?? { date, minutes: 0, newCount: 0, reviewCount: 0, correctRate: 0 };
 
 /** 카드 평가 1건을 즉시 저장(복습 기록 + 일일 로그를 한 트랜잭션으로) */
 export async function saveGrade(r: Review, isNew: boolean, ok: boolean, date: string): Promise<void> {
   const tx = (await dbPromise).transaction(['reviews', 'days'], 'readwrite');
-  const d = (await tx.objectStore('days').get(date)) ?? { date, minutes: 0, newCount: 0, reviewCount: 0, correctRate: 0 };
+  const d = await getDayIn(tx.objectStore('days'), date);
+  d.minutes += elapsedMinutes();
   const n = d.newCount + d.reviewCount;
   d.correctRate = (d.correctRate * n + (ok ? 1 : 0)) / (n + 1);
   if (isNew) d.newCount++;
