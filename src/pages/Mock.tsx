@@ -67,7 +67,13 @@ export default function Mock() {
 
   if (!results || run === undefined) return null;
   if (done) return <Result {...done} onClose={() => setDone(undefined)} />;
-  if (run) return <Exam run={run} setRun={setRun} onFinish={finish} />;
+  const quit = () => {
+    if (!confirm('이 시험을 그만둘까요? 지금까지 푼 내용은 저장되지 않아요.')) return;
+    setRun(null); // 시험 화면을 먼저 내려 자동 저장을 멈춘 뒤 지움
+    setKV(RUN_KEY, null);
+  };
+
+  if (run) return <Exam run={run} setRun={setRun} onFinish={finish} onQuit={quit} />;
 
   return (
     <div className="stagger">
@@ -106,7 +112,7 @@ export default function Mock() {
   );
 }
 
-function Exam({ run, setRun, onFinish }: { run: Run; setRun: Dispatch<SetStateAction<Run | null | undefined>>; onFinish: (r: Run) => void }) {
+function Exam({ run, setRun, onFinish, onQuit }: { run: Run; setRun: Dispatch<SetStateAction<Run | null | undefined>>; onFinish: (r: Run) => void; onQuit: () => void }) {
   const voice = useJaVoice();
   const sec = SECTIONS[run.sec];
   const qs = run.sections[run.sec];
@@ -156,6 +162,7 @@ function Exam({ run, setRun, onFinish }: { run: Run; setRun: Dispatch<SetStateAc
           </>
         )}
         <a className="btn wide" href="#/">나중에 이어서 (시간 멈춤)</a>
+        <button className="wide link" onClick={onQuit}>포기하기 (기록 안 남김)</button>
       </section>
     );
 
