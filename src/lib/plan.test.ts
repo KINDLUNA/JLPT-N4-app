@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dDay, expected, quota, stageOf, streak, todayPlan } from './plan';
+import { dDay, expandRange, expected, groupRanges, quota, RECOVERY_REVIEWS, stageOf, streak, todayPlan } from './plan';
 import type { Review } from './types';
 
 describe('stageOf / dDay', () => {
@@ -53,11 +53,28 @@ describe('todayPlan', () => {
     expect(p.due).toBe(2);
     expect(p.learned.vocab).toBe(2);
   });
-  it('밀린 복습 100장 초과 시 신규 0', () => {
-    const many = Array.from({ length: 101 }, (_, i) => rv(`vocab:${i}`, '2027-01-01', '2027-01-05'));
+  const many = Array.from({ length: 101 }, (_, i) => rv(`vocab:${i}`, '2027-01-01', '2027-01-05'));
+  it('밀린 복습 100장 초과 → 복귀 모드: 복습 60장 상한, 신규는 할당량의 1/4', () => {
     const p = todayPlan(many, '2027-01-10');
-    expect(p.backlog).toBe(true);
-    expect(p.newLeft).toEqual({ vocab: 0, kanji: 0, grammar: 0 });
+    const full = todayPlan([], '2027-01-10');
+    expect(p.recovery).toBe(true);
+    expect(p.reviewLeft).toBe(RECOVERY_REVIEWS);
+    expect(p.newLeft.vocab).toBe(Math.ceil(p.quota.vocab.n / 4));
+    expect(p.newLeft.vocab).toBeLessThan(full.newLeft.vocab);
+    expect(full.recovery).toBe(false);
+    expect(full.reviewLeft).toBe(Infinity);
+  });
+  it('복귀 모드는 하루 중에 풀리지 않음 (오늘 복습한 만큼 상한에서 차감)', () => {
+    const p = todayPlan(many.slice(0, 60), '2027-01-10', { reviewedToday: 50 }); // 아침엔 110장
+    expect(p.recovery).toBe(true);
+    expect(p.reviewLeft).toBe(10);
+  });
+  it('쉬는 날: 오늘이면 신규 0, 앞으로 쉬는 날은 할당량을 남은 학습일로 재분배', () => {
+    expect(todayPlan([], '2027-01-22', { rest: new Set(['2027-01-22']) }).newLeft).toEqual({ vocab: 0, kanji: 0, grammar: 0 });
+    // 1/22~1/31 = 10일 중 5일 쉬면 남은 200개를 5일로 → 40 → 상한 25, over
+    const rest = new Set(expandRange('2027-01-27', '2027-01-31'));
+    expect(quota('vocab', '2027-01-22', 500)).toEqual({ n: 20, over: false });
+    expect(quota('vocab', '2027-01-22', 500, rest)).toEqual({ n: 25, over: true });
   });
 });
 
@@ -69,5 +86,22 @@ describe('streak', () => {
     expect(streak(days, '2027-01-02')).toBe(3);
     expect(streak(days, '2027-01-03')).toBe(0);
     expect(streak([day('2027-01-01', 0)], '2027-01-01')).toBe(0);
+  });
+  it('쉬는 날은 연속을 끊지 않고 세지도 않음', () => {
+    const days = [day('2026-12-28'), day('2026-12-29'), day('2027-01-02')];
+    const rest = new Set(expandRange('2026-12-30', '2027-01-01'));
+    expect(streak(days, '2027-01-02')).toBe(1);
+    expect(streak(days, '2027-01-02', rest)).toBe(3);
+    expect(streak(days, '2027-01-01', rest)).toBe(2); // 쉬는 날 당일
+  });
+});
+
+describe('groupRanges', () => {
+  it('연속 날짜를 구간으로 (월말 경계·중복·정렬)', () => {
+    expect(groupRanges(['2027-01-01', '2026-12-31', '2026-12-30', '2027-01-05', '2027-01-01'])).toEqual([
+      ['2026-12-30', '2027-01-01'],
+      ['2027-01-05', '2027-01-05'],
+    ]);
+    expect(groupRanges([])).toEqual([]);
   });
 });

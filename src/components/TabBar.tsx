@@ -20,4 +20,5 @@ export default function TabBar({ route }: { route: string }) {
   );
 }
 
-const isActive = (route: string, path: string) => route === path || (route === '/weekly' && path === '/quiz');
+const isActive = (route: string, path: string) =>
+  route === path || (route === '/weekly' && path === '/quiz') || (route === '/quick' && path === '/review');

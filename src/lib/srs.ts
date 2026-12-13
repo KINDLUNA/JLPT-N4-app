@@ -39,11 +39,21 @@ export function grade(itemId: string, prev: Review | undefined, g: Grade, today:
   };
 }
 
-/** 오늘 세션 순서: 밀린 복습(오래된 것부터) → 신규(단계·순서대로, 종류별 newLimit개) */
-export function buildQueue(items: Item[], reviews: Map<string, Review>, today: string, newLimit: Partial<Record<CardKind, number>>): Item[] {
+/**
+ * 오늘 세션 순서: 밀린 복습(자주 틀린 카드 → 오래 밀린 카드 순, reviewLimit장까지) → 신규(단계·순서대로, 종류별 newLimit개)
+ */
+export function buildQueue(
+  items: Item[],
+  reviews: Map<string, Review>,
+  today: string,
+  newLimit: Partial<Record<CardKind, number>>,
+  reviewLimit = Infinity,
+): Item[] {
+  const r = (i: Item) => reviews.get(i.id)!;
   const due = items
-    .filter((i) => reviews.has(i.id) && reviews.get(i.id)!.due <= today)
-    .sort((a, b) => reviews.get(a.id)!.due.localeCompare(reviews.get(b.id)!.due) || a.order - b.order);
+    .filter((i) => reviews.has(i.id) && r(i).due <= today)
+    .sort((a, b) => r(b).lapses - r(a).lapses || r(a).due.localeCompare(r(b).due) || a.order - b.order)
+    .slice(0, reviewLimit);
   const fresh = items
     .filter((i) => !reviews.has(i.id))
     .sort((a, b) => a.stage - b.stage || a.order - b.order);

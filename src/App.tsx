@@ -14,6 +14,7 @@ const PAGES: Record<string, ComponentType> = {
   '/review': Review,
   '/quiz': Quiz,
   '/weekly': () => <Quiz weekly />,
+  '/quick': () => <Review quick />,
   '/progress': Progress,
   '/settings': Settings,
 };
@@ -24,7 +25,7 @@ export default function App() {
   return (
     <>
       <main key={route} className="page">
-        <h1 className="page-title">{route === '/weekly' ? '주간 테스트' : (TABS.find((t) => t.path === route)?.label ?? '오늘')}</h1>
+        <h1 className="page-title">{route === '/weekly' ? '주간 테스트' : route === '/quick' ? '5분 복습' : (TABS.find((t) => t.path === route)?.label ?? '오늘')}</h1>
         <Page />
       </main>
       <TabBar route={route} />

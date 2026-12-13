@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { exportBackup, importBackup, parseBackup } from '../lib/backup';
-import { today } from '../lib/date';
+import { diffDays, today } from '../lib/date';
 import { setKV } from '../lib/db';
-import { DEFAULT_SETTINGS, getSettings } from '../lib/settings';
+import { expandRange, groupRanges } from '../lib/plan';
+import { DEFAULT_SETTINGS, getRestDays, getSettings, setRestDays } from '../lib/settings';
 import { useJaVoice } from '../lib/tts';
 
 const MINUTES = [30, 45, 60, 75, 90, 120];
@@ -56,6 +57,8 @@ export default function Settings() {
         <p className="muted small">평일 60~90분 + 주말 2시간이 계획의 전제입니다.</p>
       </section>
 
+      <RestDays />
+
       <section className="card">
         <h2 className="h2">백업</h2>
         <p className="muted small">학습 기록은 이 기기에만 저장됩니다. 기기를 바꾸거나 초기화하기 전에 백업 파일을 저장해 두세요.</p>
@@ -86,5 +89,73 @@ export default function Settings() {
         <p className="muted small">계정·서버·분석 도구가 없으며, 어떤 데이터도 외부로 전송하지 않습니다.</p>
       </section>
     </div>
+  );
+}
+
+const MAX_REST_SPAN = 60;
+const DOW = ['일', '월', '화', '수', '목', '금', '토'];
+const fmt = (iso: string) => {
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${m}/${d}(${DOW[new Date(y, m - 1, d).getDay()]})`;
+};
+
+/** 쉬는 날: 연속 기록이 끊기지 않고, 신규 할당량은 남은 학습일로 다시 나눔 */
+function RestDays() {
+  const [rest, setRest] = useState<Set<string>>(new Set());
+  const [from, setFrom] = useState('');
+  const [to, setTo] = useState('');
+  const [err, setErr] = useState('');
+  useEffect(() => void getRestDays().then(setRest), []);
+
+  const save = (next: Set<string>) => {
+    setRest(next);
+    setRestDays(next);
+  };
+  const add = () => {
+    const end = to || from;
+    if (!from) return setErr('시작 날짜를 고르세요.');
+    if (end < from) return setErr('끝 날짜가 시작보다 빠릅니다.');
+    if (diffDays(from, end) >= MAX_REST_SPAN) return setErr(`한 번에 ${MAX_REST_SPAN}일까지 추가할 수 있어요.`);
+    save(new Set([...rest, ...expandRange(from, end)]));
+    setFrom('');
+    setTo('');
+    setErr('');
+  };
+  const remove = ([a, b]: [string, string]) => {
+    const drop = new Set(expandRange(a, b));
+    save(new Set([...rest].filter((d) => !drop.has(d))));
+  };
+  // 지난 쉬는 날은 연속 기록 계산에 쓰이므로 지우지 않고, 목록에는 앞으로의 것만
+  const upcoming = groupRanges([...rest]).filter(([, b]) => b >= today());
+
+  return (
+    <section className="card">
+      <h2 className="h2">쉬는 날</h2>
+      <p className="muted small">훈련·근무 등으로 공부할 수 없는 날을 넣어 두면 연속 기록이 끊기지 않고, 신규 분량은 남은 날에 나눠서 배정돼요.</p>
+      <div className="date-row">
+        <label>
+          <span className="small muted">시작</span>
+          <input type="date" value={from} min={today()} onChange={(e) => setFrom(e.target.value)} />
+        </label>
+        <label>
+          <span className="small muted">끝 (하루면 비워 두기)</span>
+          <input type="date" value={to} min={from || today()} onChange={(e) => setTo(e.target.value)} />
+        </label>
+      </div>
+      <button className="primary wide" onClick={add}>추가</button>
+      {err && <p className="small bad" role="alert">{err}</p>}
+      {upcoming.length > 0 && (
+        <ul className="weak">
+          {upcoming.map((r) => (
+            <li key={r[0]} className="pop-in">
+              <span>
+                {r[0] === r[1] ? fmt(r[0]) : `${fmt(r[0])} ~ ${fmt(r[1])}`} <span className="muted small">{diffDays(r[0], r[1]) + 1}일</span>
+              </span>
+              <button className="icon" onClick={() => remove(r)} aria-label="삭제">✕</button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
   );
 }

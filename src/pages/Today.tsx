@@ -1,20 +1,19 @@
 import { useEffect, useState } from 'react';
-import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
-import { buildQueue } from '../lib/srs';
-import { getDays, getKV, getReviews, setKV } from '../lib/db';
-import { dDay, SEC_PER_NEW, SEC_PER_REVIEW, stageOf, START, streak, todayPlan } from '../lib/plan';
+import { getDays, getKV, setKV } from '../lib/db';
+import { dDay, SEC_PER_NEW, SEC_PER_REVIEW, stageOf, START, streak } from '../lib/plan';
+import { loadToday } from '../lib/session';
 import type { DayLog } from '../lib/types';
 import Confetti from '../components/Confetti';
 import PlanBars from '../components/PlanBars';
 import { useCountUp } from '../lib/useCountUp';
 import { DEFAULT_SETTINGS, getSettings } from '../lib/settings';
 
-type Plan = ReturnType<typeof todayPlan>;
+type Loaded = Awaited<ReturnType<typeof loadToday>>;
 
 export default function Today() {
   const date = today();
-  const [plan, setPlan] = useState<Plan & { newTotal: number }>();
+  const [data, setData] = useState<Loaded>();
   const [days, setDays] = useState<DayLog[]>([]);
   const [checks, setChecks] = useState<string[]>([]);
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
@@ -22,20 +21,16 @@ export default function Today() {
   const dday = useCountUp(Math.max(0, dDay(date)));
 
   useEffect(() => {
-    Promise.all([getReviews(), loadSrsItems()]).then(([rv, items]) => {
-      const p = todayPlan(rv.values(), date);
-      // 실제 남은 콘텐츠 수로 제한된 신규 수 = 복습 화면 큐에서 밀린 복습을 뺀 수
-      setPlan({ ...p, newTotal: buildQueue(items, rv, date, p.newLeft).length - p.due });
-    });
+    loadToday(date).then(setData);
     getDays().then(setDays);
     getKV<string[]>(checksKey, []).then(setChecks);
     getSettings().then(setSettings);
   }, [date, checksKey]);
 
-  if (!plan) return null;
+  if (!data) return null;
+  const { plan, rest, reviewCount, newCount: newTotal } = data;
   const stage = stageOf(date);
-  const { newTotal } = plan;
-  const minutes = Math.ceil((plan.due * SEC_PER_REVIEW + newTotal * SEC_PER_NEW) / 60);
+  const minutes = Math.ceil((reviewCount * SEC_PER_REVIEW + newTotal * SEC_PER_NEW) / 60);
   const day = days.find((d) => d.date === date);
   const studied = Math.round(day?.minutes ?? 0);
   const sunday = new Date().getDay() === 0;
@@ -56,7 +51,7 @@ export default function Today() {
           { id: 'kana-rules', label: '촉음·장음 예시 듣기 (가나 → 표)', href: '#/kana' },
         ]
       : [
-          { id: 'srs', label: `SRS 복습 ${plan.due}장`, href: '#/review', auto: plan.due === 0 },
+          { id: 'srs', label: plan.recovery ? `SRS 복습 ${reviewCount}장 (밀린 ${plan.due}장 중)` : `SRS 복습 ${reviewCount}장`, href: '#/review', auto: reviewCount === 0 },
           { id: 'new', label: `신규 카드 ${newTotal}장`, href: '#/review', auto: newTotal === 0 },
           sunday
             ? { id: 'quiz', label: '주간 테스트 20문항', href: '#/weekly', auto: (day?.quizTotal ?? 0) >= quizGoal }
@@ -88,8 +83,17 @@ export default function Today() {
         </p>
       )}
 
-      {plan.backlog && <p className="card warn">복습이 100장 넘게 밀려 있어 오늘은 신규 없이 복습만 합니다.</p>}
-      {plan.behind && <p className="card warn">계획보다 뒤처져 있습니다. 하루 상한까지 학습해도 이번 단계 목표를 다 채우기 어려울 수 있어요.</p>}
+      {nextTask && <a className="btn wide quick" href={stage.n === 1 ? '#/kana' : '#/quick'}>⚡ 시간 없으면 5분만</a>}
+
+      {plan.restToday && (
+        <p className="card info pop-in">😌 오늘은 쉬는 날로 정해 두었어요. 연속 기록은 끊기지 않아요. 여유가 생기면 5분만 해도 좋아요.</p>
+      )}
+      {plan.recovery && !plan.restToday && (
+        <p className="card info pop-in">
+          🌱 <b>복귀 모드</b> — 쉬는 동안 복습이 쌓였어요. 오늘은 자주 틀린 카드부터 {reviewCount}장, 신규는 조금만 할게요. 며칠이면 따라잡아요.
+        </p>
+      )}
+      {plan.behind && !plan.recovery && <p className="card warn">계획보다 뒤처져 있습니다. 하루 상한까지 학습해도 이번 단계 목표를 다 채우기 어려울 수 있어요.</p>}
 
       <section className="card">
         <h2 className="h2">오늘 할 일</h2>
@@ -109,7 +113,7 @@ export default function Today() {
         </ul>
         <div className="row small">
           <span className="muted">{stage.n === 1 ? '' : `예상 ${minutes}분 · `}오늘 {studied} / 목표 {settings.dailyMinutes}분</span>
-          <span><span className="flame">🔥</span> 연속 <b>{streak(days, date)}</b>일</span>
+          <span><span className="flame">🔥</span> 연속 <b>{streak(days, date, rest)}</b>일</span>
         </div>
         <div className="bar thin"><div style={{ width: `${Math.min(100, (100 * studied) / settings.dailyMinutes)}%` }} /></div>
       </section>

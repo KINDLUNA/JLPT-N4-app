@@ -1,37 +1,47 @@
 import { useEffect, useState } from 'react';
 import Confetti from '../components/Confetti';
 import StrokeOrder from '../components/StrokeOrder';
-import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
-import { getReviews, saveGrade } from '../lib/db';
-import { todayPlan } from '../lib/plan';
-import { buildQueue, grade, GRADE_LABELS, type Grade } from '../lib/srs';
+import { saveGrade } from '../lib/db';
+import { loadToday } from '../lib/session';
+import { grade, GRADE_LABELS, type Grade } from '../lib/srs';
 import { speak, useJaVoice } from '../lib/tts';
 import type { Item, Review as R } from '../lib/types';
 
 const KIND_KO = { kana: '가나', vocab: '어휘', kanji: '한자', grammar: '문법' };
+const QUICK_CARDS = 10; // 5분 모드: 밀린 복습 위주로 이만큼
 
-export default function Review() {
+export default function Review({ quick = false }: { quick?: boolean }) {
   const voice = useJaVoice();
   const [reviews, setReviews] = useState<Map<string, R>>();
   const [queue, setQueue] = useState<Item[]>([]);
+  const [recovery, setRecovery] = useState(false);
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
-    Promise.all([getReviews(), loadSrsItems()]).then(([rv, items]) => {
+    loadToday(today()).then(({ rv, plan, queue }) => {
       setReviews(rv);
-      setQueue(buildQueue(items, rv, today(), todayPlan(rv.values(), today()).newLeft));
+      setRecovery(plan.recovery);
+      setQueue(quick ? queue.slice(0, QUICK_CARDS) : queue);
     });
-  }, []);
+  }, [quick]);
 
   if (!reviews) return null;
   const item = queue[0];
   if (!item)
-    return (
+    return quick ? (
+      <section className="card center pop-in">
+        <Confetti />
+        <p className="big float">⚡</p>
+        <p>5분 복습 끝! 오늘도 이어 갔어요.</p>
+        <a className="btn primary wide" href="#/review">여유 있으면 계속하기</a>
+        <a className="btn wide" href="#/">오늘 화면으로</a>
+      </section>
+    ) : (
       <section className="card center pop-in">
         <Confetti />
         <p className="big float">✅</p>
-        <p>오늘 복습할 카드를 모두 끝냈습니다.</p>
+        <p>{recovery ? '오늘 분량 끝! 남은 밀린 카드는 내일 이어서 나와요.' : '오늘 복습할 카드를 모두 끝냈습니다.'}</p>
         <a className="btn primary wide" href="#/quiz">퀴즈로 확인하기</a>
       </section>
     );
@@ -48,7 +58,10 @@ export default function Review() {
 
   return (
     <>
-      <p className="muted small">남은 카드 {queue.length}</p>
+      <p className="muted small">
+        {quick && '⚡ 5분 모드 · '}
+        {recovery && '🌱 복귀 모드 · '}남은 카드 {queue.length}
+      </p>
       <section key={item.id + queue.length} className="card flash slide-in">
         <p className="muted small">
           {KIND_KO[item.kind]}

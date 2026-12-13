@@ -61,4 +61,9 @@ describe('buildQueue', () => {
     expect(buildQueue(items, reviews, T, { vocab: 1 }).map((i) => i.id)).toEqual(['d2', 'd1', 'n1']);
     expect(buildQueue(items, reviews, T, { vocab: 0, kanji: 5 }).map((i) => i.id)).toEqual(['d2', 'd1']);
   });
+  it('자주 틀린 카드가 먼저, reviewLimit장까지만', () => {
+    const lapsed = new Map(reviews).set('d1', { ...rv('d1', T), lapses: 3 });
+    expect(buildQueue(items, lapsed, T, {}).map((i) => i.id)).toEqual(['d1', 'd2']);
+    expect(buildQueue(items, lapsed, T, { vocab: 1 }, 1).map((i) => i.id)).toEqual(['d1', 'n1']);
+  });
 });
