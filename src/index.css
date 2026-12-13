@@ -218,3 +218,14 @@ a.btn.quick { min-height: 44px; font-size: 0.95rem; margin-top: -4px; }
 .badge-name { font-size: 0.7rem; font-weight: 700; word-break: keep-all; }
 .badge-sub { font-size: 0.62rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
 .grades.two { grid-template-columns: 1fr 1fr; }
+.mock-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mock-row p { margin: 4px 0 0; }
+.mock-row button { flex-shrink: 0; }
+.mock-row.due { box-shadow: 0 0 0 2px var(--accent); }
+.opt.chosen { background: #e6eee8; border-color: var(--accent); font-weight: 700; }
+.timer { font-variant-numeric: tabular-nums; font-weight: 700; }
+button.link { border: none; background: none; color: var(--muted); text-decoration: underline; margin-top: 8px; }
+.wrong-item { border-top: 1px solid var(--line); padding: 8px 0; }
+.wrong-item p { margin: 4px 0; }
+details.card summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+a.mock-advice { display: block; color: var(--fg); text-decoration: none; }

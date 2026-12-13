@@ -6,6 +6,7 @@ import Confetti from './Confetti';
 export default function BadgeCelebration({ route }: { route: string }) {
   const [newly, setNewly] = useState<Badge[]>([]);
   useEffect(() => {
+    if (route === '/mock') return; // 시험 중엔 방해하지 않음 → 다른 화면으로 갈 때 축하
     checkBadges().then((r) => r.newly.length && setNewly((n) => [...n, ...r.newly]));
   }, [route]);
   if (!newly.length) return null;

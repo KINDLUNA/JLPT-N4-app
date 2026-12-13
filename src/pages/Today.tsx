@@ -3,6 +3,7 @@ import { today } from '../lib/date';
 import { getDays, getKV, setKV } from '../lib/db';
 import { dDay, SEC_PER_NEW, SEC_PER_REVIEW, stageOf, START, streak } from '../lib/plan';
 import { loadToday } from '../lib/session';
+import { MOCKS, mockAdvice, type MockResults } from '../lib/mock';
 import type { DayLog } from '../lib/types';
 import Confetti from '../components/Confetti';
 import PlanBars from '../components/PlanBars';
@@ -17,6 +18,7 @@ export default function Today() {
   const [days, setDays] = useState<DayLog[]>([]);
   const [checks, setChecks] = useState<string[]>([]);
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
+  const [mocks, setMocks] = useState<MockResults>({});
   const checksKey = `checks:${date}`;
   const dday = useCountUp(Math.max(0, dDay(date)));
 
@@ -25,6 +27,7 @@ export default function Today() {
     getDays().then(setDays);
     getKV<string[]>(checksKey, []).then(setChecks);
     getSettings().then(setSettings);
+    getKV<MockResults>('mocks', {}).then(setMocks);
   }, [date, checksKey]);
 
   if (!data) return null;
@@ -35,6 +38,8 @@ export default function Today() {
   const studied = Math.round(day?.minutes ?? 0);
   const sunday = new Date().getDay() === 0;
   const quizGoal = sunday ? 20 : 10;
+  const advice = mockAdvice(date, mocks);
+  const mockToday = MOCKS.find((m) => mocks[m.id]?.some((t) => t.date === date)); // 오늘 이미 푼 회차
 
   const toggle = (id: string) => {
     const next = checks.includes(id) ? checks.filter((c) => c !== id) : [...checks, id];
@@ -53,7 +58,9 @@ export default function Today() {
       : [
           { id: 'srs', label: plan.recovery ? `SRS 복습 ${reviewCount}장 (밀린 ${plan.due}장 중)` : `SRS 복습 ${reviewCount}장`, href: '#/review', auto: reviewCount === 0 },
           { id: 'new', label: `신규 카드 ${newTotal}장`, href: '#/review', auto: newTotal === 0 },
-          sunday
+          advice?.status === 'due' || mockToday
+            ? { id: 'quiz', label: `실전 모의고사 ${(advice?.mock ?? mockToday)!.n}회`, href: '#/mock', auto: !!mockToday }
+            : sunday
             ? { id: 'quiz', label: '주간 테스트 20문항', href: '#/weekly', auto: (day?.quizTotal ?? 0) >= quizGoal }
             : { id: 'quiz', label: stage.n === 4 ? '모의 문제·청해 10문항' : '미니 퀴즈 10문항', href: '#/quiz', auto: (day?.quizTotal ?? 0) >= quizGoal },
         ];
@@ -85,6 +92,16 @@ export default function Today() {
 
       {nextTask && <a className="btn wide quick" href={stage.n === 1 ? '#/kana' : '#/quick'}>⚡ 시간 없으면 5분만</a>}
 
+      {advice?.status === 'due' && (
+        <a className="card info mock-advice pop-in" href="#/mock">
+          📝 <b>실전 모의고사 {advice.mock.n}회 · {advice.mock.title}</b> — 풀 차례예요. 약 50분, 중간에 멈춰도 이어서 풀 수 있어요. ›
+        </a>
+      )}
+      {advice?.status === 'soon' && (
+        <p className="card info pop-in">
+          📅 {advice.days}일 뒤({Number(advice.mock.date.slice(5, 7))}/{Number(advice.mock.date.slice(8))} 일요일) 실전 모의고사 {advice.mock.n}회 예정 — 50분 정도 비워 두세요.
+        </p>
+      )}
       {plan.restToday && (
         <p className="card info pop-in">😌 오늘은 쉬는 날로 정해 두었어요. 연속 기록은 끊기지 않아요. 여유가 생기면 5분만 해도 좋아요.</p>
       )}

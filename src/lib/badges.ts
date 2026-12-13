@@ -51,6 +51,7 @@ export const BADGES: Badge[] = [
   { id: 'h100', icon: '🏔️', name: '100시간', desc: '누적 학습 100시간', value: (s) => s.hours, goal: 100 },
   { id: 'perfect', icon: '💯', name: '만점', desc: '10문항 이상 퀴즈 만점', value: flag('perfect'), goal: 1 },
   { id: 'weekly', icon: '🎯', name: '합격선 돌파', desc: '주간 테스트 정답률 70% 이상', value: flag('weeklyPass'), goal: 1 },
+  { id: 'mock', icon: '🎓', name: '모의고사 합격', desc: '실전 모의고사 합격', value: flag('mockPass'), goal: 1 },
 ];
 
 const MIN_TRIES = 3;

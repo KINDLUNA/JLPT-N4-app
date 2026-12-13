@@ -127,20 +127,24 @@ export interface QuizPool {
   canListen: boolean;
 }
 
-/** 학습한 범위에서 n문항. 유형을 돌아가며 섞고, 만들 수 없는 유형은 건너뜀 */
-export function buildQuiz(pool: QuizPool, n: number, rand: Rand = Math.random): Question[] {
+/** 학습한 범위에서 n문항. 유형을 돌아가며 섞고, 만들 수 없는 유형은 건너뜀. types를 주면 그 유형만 */
+export function buildQuiz(pool: QuizPool, n: number, rand: Rand = Math.random, types?: QType[]): Question[] {
   const examples = pool.grammar.flatMap((g) => g.examples!.map((ex) => ({ g, ex })));
   const kanjiVocab = pool.vocab.filter((v) => v.reading && hasKanji(v.front));
   const gens: (() => Question | undefined)[] = [];
-  if (kanjiVocab.length >= 4) gens.push(() => kanjiRead(pick(kanjiVocab, rand), pool.vocab, rand), () => kanjiWrite(pick(kanjiVocab, rand), pool.vocab, rand));
-  if (examples.length && pool.vocab.length >= 4) gens.push(() => { const { g, ex } = pick(examples, rand); return context(ex, g.id, pool.vocab, rand); });
-  if (examples.length) {
-    gens.push(() => { const { g, ex } = pick(examples, rand); return grammarBlank(g, ex, pool.allGrammar, rand); });
-    gens.push(() => { const { g, ex } = pick(examples, rand); return order(g, ex, rand); });
+  const add = (t: QType, f: () => Question | undefined) => (!types || types.includes(t)) && gens.push(f);
+  if (kanjiVocab.length >= 4) {
+    add('kanjiRead', () => kanjiRead(pick(kanjiVocab, rand), pool.vocab, rand));
+    add('kanjiWrite', () => kanjiWrite(pick(kanjiVocab, rand), pool.vocab, rand));
   }
-  if (pool.canListen && examples.length >= 4) gens.push(() => { const { g, ex } = pick(examples, rand); return listen(ex, g.id, examples.map((e) => e.ex).filter((e) => e !== ex), rand); });
+  if (examples.length && pool.vocab.length >= 4) add('context', () => { const { g, ex } = pick(examples, rand); return context(ex, g.id, pool.vocab, rand); });
+  if (examples.length) {
+    add('grammarBlank', () => { const { g, ex } = pick(examples, rand); return grammarBlank(g, ex, pool.allGrammar, rand); });
+    add('order', () => { const { g, ex } = pick(examples, rand); return order(g, ex, rand); });
+  }
+  if (pool.canListen && examples.length >= 4) add('listen', () => { const { g, ex } = pick(examples, rand); return listen(ex, g.id, examples.map((e) => e.ex).filter((e) => e !== ex), rand); });
   const passageQs = pool.passages.flatMap((p) => p.questions.map((_, i) => () => readingQ(p, i, rand)));
-  if (passageQs.length) gens.push(() => pick(passageQs, rand)());
+  if (passageQs.length) add('reading', () => pick(passageQs, rand)());
   if (!gens.length) return [];
 
   // 한 유형이 세션을 독차지하지 않도록 유형당 상한. 문항이 모자라면 짧은 퀴즈가 됨

@@ -8,6 +8,7 @@ import Review from './pages/Review';
 import Quiz from './pages/Quiz';
 import Progress from './pages/Progress';
 import Settings from './pages/Settings';
+import Mock from './pages/Mock';
 
 const PAGES: Record<string, ComponentType> = {
   '/': Today,
@@ -17,6 +18,7 @@ const PAGES: Record<string, ComponentType> = {
   '/weekly': () => <Quiz weekly />,
   '/quick': () => <Review quick />,
   '/weak': () => <Review weak />,
+  '/mock': Mock,
   '/progress': Progress,
   '/settings': Settings,
 };
@@ -27,7 +29,7 @@ export default function App() {
   return (
     <>
       <main key={route} className="page">
-        <h1 className="page-title">{route === '/weekly' ? '주간 테스트' : route === '/quick' ? '5분 복습' : route === '/weak' ? '약점 복습' : (TABS.find((t) => t.path === route)?.label ?? '오늘')}</h1>
+        <h1 className="page-title">{route === '/weekly' ? '주간 테스트' : route === '/quick' ? '5분 복습' : route === '/weak' ? '약점 복습' : route === '/mock' ? '실전 모의고사' : (TABS.find((t) => t.path === route)?.label ?? '오늘')}</h1>
         <Page />
       </main>
       <TabBar route={route} />
