@@ -15,6 +15,9 @@ export const QTYPE_KO: Record<QType, string> = {
   listen: '청해',
 };
 
+/** 독해·청해는 문제·보기가 한국어 (일본어 글꼴을 쓰지 않음) */
+export const isKoText = (q: Question) => q.type === 'reading' || q.type === 'listen';
+
 export interface Question {
   type: QType;
   prompt: string; // 문제 본문 (일본어)

@@ -2,7 +2,7 @@
 import kanaData from '../data/kana.json';
 import { today } from './date';
 import { getDays, getKV, getReviews, setKV } from './db';
-import type { Stats } from './kana';
+import { mastered, type Stats } from './kana';
 import { streak } from './plan';
 import { getRestDays } from './settings';
 import type { DayLog, Review } from './types';
@@ -54,18 +54,12 @@ export const BADGES: Badge[] = [
   { id: 'mock', icon: '🎓', name: '모의고사 합격', desc: '실전 모의고사 합격', value: flag('mockPass'), goal: 1 },
 ];
 
-const MIN_TRIES = 3;
-
 export function computeStats(input: { reviews: Review[]; days: DayLog[]; kana: Stats; flags: string[]; rest: Set<string>; date: string }): BadgeStats {
-  const mastered = (script: string) =>
-    kanaData.filter((k) => {
-      const s = input.kana[k.front];
-      return k.tags[0] === script && s && s.c + s.w >= MIN_TRIES && s.c / (s.c + s.w) >= 0.8;
-    }).length;
+  const masteredIn = (script: string) => kanaData.filter((k) => k.tags[0] === script && mastered(input.kana[k.front])).length;
   const count = (kind: string) => input.reviews.filter((r) => r.itemId.startsWith(kind + ':')).length;
   return {
-    hiragana: mastered('hiragana'),
-    katakana: mastered('katakana'),
+    hiragana: masteredIn('hiragana'),
+    katakana: masteredIn('katakana'),
     vocab: count('vocab'),
     kanji: count('kanji'),
     grammar: count('grammar'),

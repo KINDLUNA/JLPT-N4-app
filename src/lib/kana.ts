@@ -7,6 +7,9 @@ export const label = (k: Item) => `${k.meaningKo} (${k.reading})`;
 
 export const accuracy = (s?: Stat) => (s && s.c + s.w ? s.c / (s.c + s.w) : undefined);
 
+/** 익힌 글자: 3번 이상 풀고 정답률 80% 이상 (한 번 맞힌 것만으로는 인정 안 함). 진도 화면·배지 공통 기준 */
+export const mastered = (s?: Stat) => !!s && s.c + s.w >= 3 && s.c / (s.c + s.w) >= 0.8;
+
 /** 출제 가중치: 처음 보는 글자 1, 틀릴수록 커지고 맞힐수록 작아짐(하한 0.1) */
 export const weight = (s?: Stat) => Math.max(0.1, (2 * (s?.w ?? 0) + 1) / ((s?.c ?? 0) + 1));
 

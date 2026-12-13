@@ -51,8 +51,8 @@ export default function Today() {
   const tasks =
     stage.n === 1
       ? [
-          { id: 'kana-read', label: '가나 드릴: 글자 → 발음', href: '#/kana' },
-          { id: 'kana-pick', label: '가나 드릴: 발음 → 글자', href: '#/kana' },
+          { id: 'kana-read', label: '가나 드릴: 글자→음', href: '#/kana' },
+          { id: 'kana-pick', label: '가나 드릴: 음→글자', href: '#/kana' },
           { id: 'kana-word', label: '가나 단어 읽기 (촉음·장음 포함)', href: '#/kana' },
         ]
       : [

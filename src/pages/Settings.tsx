@@ -24,11 +24,21 @@ export default function Settings() {
 
   const doExport = async () => {
     const b = await exportBackup();
-    const url = URL.createObjectURL(new Blob([JSON.stringify(b)], { type: 'application/json' }));
-    const a = Object.assign(document.createElement('a'), { href: url, download: `n4-backup-${today()}.json` });
-    a.click();
-    URL.revokeObjectURL(url);
-    setMsg({ ok: true, text: `백업 파일을 저장했습니다 (카드 ${b.reviews.length}장, 학습일 ${b.days.length}일).` });
+    const file = new File([JSON.stringify(b)], `n4-backup-${today()}.json`, { type: 'application/json' });
+    const done = `백업 파일을 저장했습니다 (카드 ${b.reviews.length}장, 학습일 ${b.days.length}일).`;
+    // 휴대폰은 공유 창(파일에 저장 등)이 다운로드보다 확실함. 못 쓰면 다운로드
+    if (navigator.canShare?.({ files: [file] })) {
+      try {
+        await navigator.share({ files: [file] });
+        return setMsg({ ok: true, text: done });
+      } catch (e) {
+        if ((e as Error).name === 'AbortError') return; // 사용자가 공유 창을 닫음
+      }
+    }
+    const url = URL.createObjectURL(file);
+    Object.assign(document.createElement('a'), { href: url, download: file.name }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000); // 바로 지우면 일부 브라우저(iOS)에서 다운로드가 취소됨
+    setMsg({ ok: true, text: done });
   };
 
   const doImport = async (f: File) => {

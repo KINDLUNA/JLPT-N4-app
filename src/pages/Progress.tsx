@@ -4,7 +4,7 @@ import PlanBars from '../components/PlanBars';
 import BadgeGrid from '../components/BadgeGrid';
 import { today } from '../lib/date';
 import { getDays, getKV, getReviews, type TagStats } from '../lib/db';
-import { accuracy, type Stats } from '../lib/kana';
+import { mastered, type Stats } from '../lib/kana';
 import { stageOf, todayPlan } from '../lib/plan';
 import { weekLabel, weeklyReports, type WeekReport } from '../lib/report';
 import { useCountUp } from '../lib/useCountUp';
@@ -27,7 +27,7 @@ export default function Progress() {
       setData({
         weeks: weeklyReports(days, reviews, date),
         learned: todayPlan(reviews, date).learned,
-        kana: kanaData.filter((k) => (accuracy(kana[k.front]) ?? 0) >= 0.8).length,
+        kana: kanaData.filter((k) => mastered(kana[k.front])).length,
         weak,
       });
     });
@@ -77,7 +77,7 @@ function KanaMeter({ n, total }: { n: number; total: number }) {
   return (
     <div className="prog">
       <div className="row small">
-        <span>가나 (정답률 80% 이상)</span>
+        <span>익힌 가나 (3번 이상·정답률 80%)</span>
         <span>{v} / {total}</span>
       </div>
       <div className="bar"><div style={{ width: `${(100 * n) / total}%` }} /></div>

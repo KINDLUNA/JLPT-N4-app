@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { checkBadges, type Badge } from '../lib/badges';
+import type { Badge } from '../lib/badges';
 import Confetti from './Confetti';
 
 /** 화면을 옮길 때마다 배지를 판정하고, 새로 딴 배지가 있으면 축하 창을 띄움 */
@@ -7,7 +7,9 @@ export default function BadgeCelebration({ route }: { route: string }) {
   const [newly, setNewly] = useState<Badge[]>([]);
   useEffect(() => {
     if (route === '/mock') return; // 시험 중엔 방해하지 않음 → 다른 화면으로 갈 때 축하
-    checkBadges().then((r) => r.newly.length && setNewly((n) => [...n, ...r.newly]));
+    // 화면을 빠르게 옮겨 판정이 겹쳐도 같은 배지는 한 번만
+    // 배지 판정(가나 데이터 포함)은 첫 화면 번들에서 빼고 따로 로드
+    import('../lib/badges').then((m) => m.checkBadges()).then((r) => r.newly.length && setNewly((n) => [...n, ...r.newly.filter((b) => !n.some((x) => x.id === b.id))]));
   }, [route]);
   if (!newly.length) return null;
   return (

@@ -5,9 +5,10 @@ import { loadReading, loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
 import { getKV, logActivity, pullDue, setKV } from '../lib/db';
 import { MOCKS, PASS_SECTION, PASS_TOTAL, score, SECTIONS, type Attempt, type Mock as MockDef, type MockResults } from '../lib/mock';
-import { buildQuiz, QTYPE_KO, type Question } from '../lib/quiz';
+import { buildQuiz, isKoText, QTYPE_KO, type Question } from '../lib/quiz';
+import QuestionView from '../components/QuestionView';
+import { ScoreRing } from '../components/Session';
 import { speak, useJaVoice } from '../lib/tts';
-import { useCountUp } from '../lib/useCountUp';
 
 /** 진행 중인 시험 (앱을 닫아도 이어서 풀 수 있게 저장) */
 interface Run {
@@ -113,7 +114,6 @@ export default function Mock() {
 }
 
 function Exam({ run, setRun, onFinish, onQuit }: { run: Run; setRun: Dispatch<SetStateAction<Run | null | undefined>>; onFinish: (r: Run) => void; onQuit: () => void }) {
-  const voice = useJaVoice();
   const sec = SECTIONS[run.sec];
   const qs = run.sections[run.sec];
   const q = qs[run.idx];
@@ -186,18 +186,7 @@ function Exam({ run, setRun, onFinish, onQuit }: { run: Run; setRun: Dispatch<Se
       </div>
       <div className="qbar"><div style={{ width: `${(100 * run.left) / (sec.minutes * 60)}%` }} /></div>
       <section key={`${run.sec}-${run.idx}`} className="card slide-in">
-        <p className="muted small">{run.idx + 1} / {qs.length} · {QTYPE_KO[q.type]}</p>
-        {q.passage && <p className="passage ja">{q.passage}</p>}
-        {q.speak && voice && <button className="icon big-icon" onClick={() => speak(q.speak!)} aria-label="다시 듣기">🔊</button>}
-        <p className={`qprompt ${q.type === 'reading' || q.type === 'listen' ? '' : 'ja'}`}>{q.prompt}</p>
-        {q.hint && <p className="muted small">{q.hint}</p>}
-        <div className="opts one">
-          {q.options.map((o) => (
-            <button key={o} className={`opt ${picked === o ? 'chosen' : ''} ${q.type === 'reading' || q.type === 'listen' ? '' : 'ja'}`} onClick={() => answer(o)} aria-pressed={picked === o}>
-              {o}
-            </button>
-          ))}
-        </div>
+        <QuestionView q={q} header={`${run.idx + 1} / ${qs.length} · ${QTYPE_KO[q.type]}`} onPick={answer} selected={picked} optionClass={(o) => (picked === o ? 'chosen' : '')} />
       </section>
       <div className="btn-row">
         <button disabled={run.idx === 0} onClick={() => update((p) => ({ ...p, idx: p.idx - 1 }))}>이전</button>
@@ -216,13 +205,12 @@ function Exam({ run, setRun, onFinish, onQuit }: { run: Run; setRun: Dispatch<Se
 
 function Result({ run, attempt, onClose }: { run: Run; attempt: Attempt; onClose: () => void }) {
   const pct = Math.round(attempt.pct * 100);
-  const shown = useCountUp(pct);
   const wrong = run.sections.flatMap((qs, s) => qs.map((q, i) => ({ q, a: run.answers[s][i] })).filter((x) => x.a !== x.q.answer));
   return (
     <div className="stagger">
       {attempt.pass && <Confetti count={60} />}
       <section className="card center">
-        <div className="ring pop-in" style={{ ['--p' as string]: `${shown}%` }}><span>{shown}%</span></div>
+        <ScoreRing pct={pct} />
         <p className="big">{attempt.pass ? '합격 🎓' : '불합격'}</p>
         <p className="small muted">기준: 전체 {PASS_TOTAL * 100}% · 영역별 {PASS_SECTION * 100}% 이상</p>
       </section>
@@ -246,7 +234,7 @@ function Result({ run, attempt, onClose }: { run: Run; attempt: Attempt; onClose
           {wrong.map(({ q, a }, i) => (
             <div key={i} className="wrong-item">
               <p className="small muted">{QTYPE_KO[q.type]}</p>
-              <p className={q.type === 'reading' || q.type === 'listen' ? '' : 'ja'}>{q.speak ?? q.prompt}</p>
+              <p className={isKoText(q) ? '' : 'ja'}>{q.speak ?? q.prompt}</p>
               <p className="small"><span className="bad">내 답: {a ?? '(안 풂)'}</span> · <span className="good">정답: {q.answer}</span></p>
               {q.after && <p className="small muted ja">{q.after}</p>}
             </div>

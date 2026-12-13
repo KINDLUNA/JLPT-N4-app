@@ -62,6 +62,7 @@ button {
   background: var(--card);
   color: var(--fg);
   cursor: pointer;
+  transition: transform 0.08s ease, background-color 0.2s, border-color 0.2s, color 0.2s;
 }
 button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
 button:disabled { opacity: 0.5; }
@@ -139,7 +140,7 @@ a.btn.primary { background: var(--accent); color: #fff; }
 .check { display: inline-flex; align-items: center; justify-content: center; width: 44px; min-height: 44px; padding: 0; border: none; background: none; font-size: 1.2rem; text-align: center; }
 .prog { margin-bottom: 12px; }
 .bar { position: relative; height: 10px; background: var(--line); border-radius: 5px; margin-top: 4px; }
-.bar div { height: 100%; background: var(--accent); border-radius: 5px; }
+.bar div { height: 100%; background: var(--accent); border-radius: 5px; animation: grow 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .bar i { position: absolute; top: -3px; width: 2px; height: 16px; background: var(--bad); }
 
 /* ===== 애니메이션 ===== */
@@ -171,10 +172,8 @@ a.btn.primary { background: var(--accent); color: #fff; }
 .pulse { animation: pulse 2s ease-in-out infinite; }
 .flame { display: inline-block; animation: flicker 1.2s ease-in-out infinite; }
 .float { display: inline-block; animation: float 2.4s ease-in-out infinite; }
-.bar div { animation: grow 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .tabbar a.active span { animation: bounce 0.45s ease-out; }
 .tabbar a:active span { transform: scale(0.88); }
-button { transition: transform 0.08s ease, background-color 0.2s, border-color 0.2s, color 0.2s; }
 button:active:not(:disabled) { transform: scale(0.96); }
 .confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 50; }
 .confetti i { position: absolute; top: 0; width: 8px; height: 12px; border-radius: 2px; animation: fall linear both; }

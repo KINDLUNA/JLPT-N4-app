@@ -11,5 +11,9 @@ describe('parseBackup', () => {
     expect(() => parseBackup(JSON.stringify({ ...ok, version: 2 }))).toThrow('버전');
     expect(() => parseBackup(JSON.stringify({ ...ok, reviews: [{ itemId: 1 }] }))).toThrow('복습 기록');
     expect(() => parseBackup(JSON.stringify({ ...ok, days: [{ date: 'x' }] }))).toThrow('학습 기록');
+    expect(() => parseBackup(JSON.stringify({ ...ok, kv: [['restDays', 'x']] }))).toThrow('설정');
+    expect(() => parseBackup(JSON.stringify({ ...ok, kv: [['badges', [1]]] }))).toThrow('설정');
+    expect(() => parseBackup(JSON.stringify({ ...ok, kv: [['checks:2027-01-01', [1]]] }))).toThrow('설정');
+    expect(parseBackup(JSON.stringify({ ...ok, kv: [['mockRun', null], ['restDays', ['2027-01-01']]] })).kv).toHaveLength(2);
   });
 });

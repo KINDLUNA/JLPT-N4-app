@@ -6,7 +6,8 @@ import { getReviews, saveQuizAnswer } from '../lib/db';
 import { stageOf } from '../lib/plan';
 import { buildQuiz, QTYPE_KO, type Question, type QuizPool } from '../lib/quiz';
 import { speak, useJaVoice } from '../lib/tts';
-import { useCountUp } from '../lib/useCountUp';
+import QuestionView from '../components/QuestionView';
+import { ScoreRing } from '../components/Session';
 import { addBadgeFlag } from '../lib/badges';
 
 export default function Quiz({ weekly = false }: { weekly?: boolean }) {
@@ -59,7 +60,6 @@ export default function Quiz({ weekly = false }: { weekly?: boolean }) {
 }
 
 function Session({ qs, weekly, onRestart }: { qs: Question[]; weekly: boolean; onRestart: () => void }) {
-  const voice = useJaVoice();
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<string>();
   const [results, setResults] = useState<boolean[]>([]);
@@ -92,17 +92,7 @@ function Session({ qs, weekly, onRestart }: { qs: Question[]; weekly: boolean; o
       </div>
       <div className="qbar"><div style={{ width: `${(100 * i) / qs.length}%` }} /></div>
       <section key={i} className={`card slide-in ${picked ? (ok ? 'glow-good' : 'shake') : ''}`}>
-        {q.passage && <p className="passage ja">{q.passage}</p>}
-        {q.speak && voice && <button className="icon big-icon" onClick={() => speak(q.speak!)} aria-label="다시 듣기">🔊</button>}
-        <p className={`qprompt ${q.type === 'reading' || q.type === 'listen' ? '' : 'ja'}`}>{q.prompt}</p>
-        {q.hint && <p className="muted small">{q.hint}</p>}
-        <div className="opts one">
-          {q.options.map((o) => (
-            <button key={o} className={`opt ${picked ? (o === q.answer ? 'good pop' : o === picked ? 'bad' : '') : ''} ${q.type === 'reading' || q.type === 'listen' ? '' : 'ja'}`} onClick={() => answer(o)}>
-              {o}
-            </button>
-          ))}
-        </div>
+        <QuestionView q={q} onPick={answer} optionClass={(o) => (picked ? (o === q.answer ? 'good pop' : o === picked ? 'bad' : '') : '')} />
         {picked && (
           <div className="fade-in-block">
             <p className={ok ? 'good' : 'bad'}>{ok ? '정답! 🎉' : `오답 — 정답: ${q.answer}`}</p>
@@ -124,15 +114,12 @@ function Result({ qs, results, weekly, onRestart }: { qs: Question[]; results: b
     if (pct === 100 && qs.length >= 10) addBadgeFlag('perfect');
     if (weekly && pct >= 70 && qs.length >= 10) addBadgeFlag('weeklyPass');
   }, [pct, weekly, qs.length]);
-  const shown = useCountUp(pct);
   const weak = [...new Set(qs.filter((_, i) => !results[i]).map((q) => QTYPE_KO[q.type]))];
   return (
     <div className="stagger">
       {pct >= 70 && <Confetti />}
       <section className="card center">
-        <div className="ring pop-in" style={{ ['--p' as string]: `${shown}%` }}>
-          <span>{shown}%</span>
-        </div>
+        <ScoreRing pct={pct} />
         <p className="big">{correct} / {qs.length}</p>
         <p>{pct >= 90 ? '완벽해요! 🏆' : pct >= 70 ? '합격선 돌파! 💪' : pct >= 50 ? '조금만 더! 🙂' : '복습하고 다시 도전해요 📚'}</p>
         {weak.length > 0 && <p className="muted small">약한 유형: {weak.join(', ')}</p>}

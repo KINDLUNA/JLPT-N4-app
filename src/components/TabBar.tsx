@@ -1,4 +1,4 @@
-export const TABS = [
+const TABS = [
   { path: '/', label: '오늘', icon: '📅' },
   { path: '/kana', label: '가나', icon: 'あ' },
   { path: '/review', label: '복습', icon: '🔁' },
@@ -7,11 +7,11 @@ export const TABS = [
   { path: '/settings', label: '설정', icon: '⚙️' },
 ];
 
-export default function TabBar({ route }: { route: string }) {
+export default function TabBar({ active }: { active: string }) {
   return (
     <nav className="tabbar">
       {TABS.map((t) => (
-        <a key={t.path} href={`#${t.path}`} className={isActive(route, t.path) ? 'active' : ''} aria-current={isActive(route, t.path) ? 'page' : undefined}>
+        <a key={t.path} href={`#${t.path}`} className={active === t.path ? 'active' : ''} aria-current={active === t.path ? 'page' : undefined}>
           <span aria-hidden="true">{t.icon}</span>
           {t.label}
         </a>
@@ -19,6 +19,3 @@ export default function TabBar({ route }: { route: string }) {
     </nav>
   );
 }
-
-const isActive = (route: string, path: string) =>
-  route === path || (['/weekly', '/mock', '/conj'].includes(route) && path === '/quiz') || (['/quick', '/weak'].includes(route) && path === '/review');

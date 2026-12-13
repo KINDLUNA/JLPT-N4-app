@@ -3,9 +3,9 @@ import kanaData from '../data/kana.json';
 import type { Item } from '../lib/types';
 import { getKV, logActivity, setKV } from '../lib/db';
 import { today } from '../lib/date';
-import { accuracy, label, options, pickNext, type Stats } from '../lib/kana';
+import { accuracy, label, options, pickNext, shuffle, type Stats } from '../lib/kana';
 import { speak, useJaVoice } from '../lib/tts';
-import Confetti from '../components/Confetti';
+import { SessionBar, SessionDone } from '../components/Session';
 import { loadSrsItems } from '../lib/content';
 import { kanaWords, wordQuestion, type WordQuestion } from '../lib/kanaword';
 
@@ -160,23 +160,16 @@ function Drill({ pool, stats, reverse, onAnswer }: { pool: Item[]; stats: Stats;
 
   if (n >= SESSION)
     return (
-      <section className="card center pop-in">
-        {score >= SESSION * 0.8 && <Confetti />}
-        <p className="big">{score} / {SESSION}</p>
-        <p>{score === SESSION ? '만점! 🏆' : score >= SESSION * 0.8 ? '아주 좋아요! 🎉' : '틀린 글자는 더 자주 나와요 💪'}</p>
+      <SessionDone score={score} total={SESSION} tip={score >= SESSION * 0.8 ? '아주 좋아요! 🎉' : '틀린 글자는 더 자주 나와요 💪'}>
         {wrong.length > 0 && <p>틀린 글자: <span className="ja">{wrong.map((k) => k.front).join(' ')}</span></p>}
         <button className="primary" onClick={() => { setN(0); setScore(0); setWrong([]); setCombo(0); setQ(newQ(pool, stats)); setPicked(undefined); }}>한 번 더</button>
-      </section>
+      </SessionDone>
     );
 
   const t = q.target;
   return (
     <section className="card">
-      <p className="muted small">
-        {n + 1} / {SESSION} · 정답 {score}
-        {combo >= 3 && <span key={combo} className="combo pop-in"> · 🔥{combo}연속</span>}
-      </p>
-      <div className="qbar"><div style={{ width: `${(100 * n) / SESSION}%` }} /></div>
+      <SessionBar n={n} total={SESSION} score={score} combo={combo} />
       <div key={n} className={`prompt slide-in ${picked ? (label(picked) === label(t) ? 'pop' : 'shake') : ''}`}>
         {reverse ? <span className="prompt-ko">{label(t)}</span> : <span className="kana-char huge">{t.front}</span>}
         {reverse && voice && <button onClick={() => speak(t.front)} aria-label="발음 듣기">🔊</button>}
@@ -214,7 +207,7 @@ function WordDrill({ script }: { script: 'hiragana' | 'katakana' }) {
   const [combo, setCombo] = useState(0);
 
   const newSession = (ws: { kana: string; item: Item }[]) => {
-    const pool = [...ws].sort(() => Math.random() - 0.5).slice(0, SESSION);
+    const pool = shuffle(ws).slice(0, SESSION);
     setQs(pool.map((w) => wordQuestion(w, ws)!).filter(Boolean));
     setN(0);
     setScore(0);
@@ -233,12 +226,9 @@ function WordDrill({ script }: { script: 'hiragana' | 'katakana' }) {
   const q = qs[n];
   if (!q)
     return (
-      <section className="card center pop-in">
-        {score >= qs.length * 0.8 && <Confetti />}
-        <p className="big">{score} / {qs.length}</p>
-        <p>{score === qs.length ? '완벽해요! 🏆' : '틀린 단어는 다시 나왔어요. 촉음(っ)·장음(ー)을 눈여겨보세요 💪'}</p>
+      <SessionDone score={score} total={qs.length} tip="틀린 단어는 다시 나왔어요. 촉음(っ)·장음(ー)을 눈여겨보세요 💪">
         <button className="primary wide" onClick={() => newSession(words)}>새 단어로 한 번 더</button>
-      </section>
+      </SessionDone>
     );
 
   const next = () => {
@@ -261,11 +251,7 @@ function WordDrill({ script }: { script: 'hiragana' | 'katakana' }) {
 
   return (
     <section className="card">
-      <p className="muted small">
-        {n + 1} / {qs.length} · 정답 {score}
-        {combo >= 3 && <span key={combo} className="combo pop-in"> · 🔥{combo}연속</span>}
-      </p>
-      <div className="qbar"><div style={{ width: `${(100 * n) / qs.length}%` }} /></div>
+      <SessionBar n={n} total={qs.length} score={score} combo={combo} />
       <div key={n} className={`prompt slide-in ${picked ? (ok ? 'pop' : 'shake') : ''}`}>
         <span className="kana-char word">{q.kana}</span>
         {voice && picked && <button className="icon" onClick={() => speak(q.kana)} aria-label="발음 듣기">🔊</button>}

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import Confetti from '../components/Confetti';
+import { SessionBar, SessionDone } from '../components/Session';
 import { ADJ_FORMS, conjQuestion, FORM_KO, kindOf, VERB_FORMS_N4, VERB_FORMS_N5, type ConjQuestion, type Form } from '../lib/conj';
 import { loadSrsItems } from '../lib/content';
 import { today } from '../lib/date';
@@ -77,13 +77,10 @@ export default function Conj() {
   const q = qs[n];
   if (!q)
     return (
-      <section className="card center pop-in">
-        {score >= qs.length * 0.8 && <Confetti />}
-        <p className="big">{score} / {qs.length}</p>
-        <p>{score === qs.length ? '완벽해요! 🏆' : '틀린 활용은 다시 나왔어요. 규칙 설명을 한 번 더 읽어 보세요 📚'}</p>
+      <SessionDone score={score} total={qs.length} tip="틀린 활용은 다시 나왔어요. 규칙 설명을 한 번 더 읽어 보세요 📚">
         <button className="primary wide" onClick={start}>한 번 더</button>
         <button className="wide" onClick={() => setQs(undefined)}>범위 바꾸기</button>
-      </section>
+      </SessionDone>
     );
 
   const next = () => {
@@ -103,8 +100,7 @@ export default function Conj() {
 
   return (
     <section className="card">
-      <p className="muted small">{n + 1} / {qs.length} · 정답 {score}</p>
-      <div className="qbar"><div style={{ width: `${(100 * n) / qs.length}%` }} /></div>
+      <SessionBar n={n} total={qs.length} score={score} />
       <div key={n} className={`prompt conj slide-in ${picked ? (ok ? 'pop' : 'shake') : ''}`}>
         <span className="ja conj-word">{q.item.front}</span>
         {q.item.reading && <span className="muted small ja">{q.item.reading}</span>}
