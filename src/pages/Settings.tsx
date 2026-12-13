@@ -3,7 +3,9 @@ import { exportBackup, importBackup, parseBackup } from '../lib/backup';
 import { diffDays, today } from '../lib/date';
 import { setKV } from '../lib/db';
 import { expandRange, groupRanges } from '../lib/plan';
-import { DEFAULT_SETTINGS, getRestDays, getSettings, setRestDays } from '../lib/settings';
+import { DEFAULT_SETTINGS, getReports, getRestDays, getSettings, setReports, setRestDays } from '../lib/settings';
+import { loadSrsItems } from '../lib/content';
+import type { Item } from '../lib/types';
 import { useJaVoice } from '../lib/tts';
 
 const MINUTES = [30, 45, 60, 75, 90, 120];
@@ -58,6 +60,8 @@ export default function Settings() {
       </section>
 
       <RestDays />
+
+      <Reports />
 
       <section className="card">
         <h2 className="h2">백업</h2>
@@ -155,6 +159,60 @@ function RestDays() {
             </li>
           ))}
         </ul>
+      )}
+    </section>
+  );
+}
+
+/** '이 카드 이상해요'로 표시한 카드: 목록을 복사해 개발자에게 전달 → 데이터 수정 */
+function Reports() {
+  const [list, setList] = useState<{ item: Item; date: string }[]>();
+  const [msg, setMsg] = useState('');
+  const load = () =>
+    Promise.all([getReports(), loadSrsItems()]).then(([r, items]) =>
+      setList(items.filter((i) => r[i.id]).map((item) => ({ item, date: r[item.id] }))),
+    );
+  useEffect(() => void load(), []);
+  if (!list) return null;
+
+  const save = (keep: typeof list) => {
+    setList(keep);
+    setReports(Object.fromEntries(keep.map((x) => [x.item.id, x.date])));
+  };
+  const text = ['N4 행군 — 이상한 카드 목록', ...list.map(({ item: i }) => `${i.id} | ${i.reading ?? ''} | ${i.meaningKo}`)].join('\n');
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setMsg(`${list.length}장을 복사했어요. 대화창에 붙여 넣어 보내 주세요.`);
+    } catch {
+      setMsg('복사가 막혀 있어요. 아래 목록을 길게 눌러 직접 복사해 주세요.');
+    }
+  };
+
+  return (
+    <section className="card">
+      <h2 className="h2">이상한 카드 표시 {list.length ? `(${list.length})` : ''}</h2>
+      {!list.length ? (
+        <p className="muted small">복습 카드 뒷면의 ⚑ 버튼으로 뜻·예문이 어색한 카드를 표시하면 여기에 모여요.</p>
+      ) : (
+        <>
+          <ul className="weak">
+            {list.map((x) => (
+              <li key={x.item.id}>
+                <span>
+                  <span className="ja">{x.item.front}</span> <span className="muted small">{x.item.meaningKo}</span>
+                </span>
+                <button className="icon" aria-label="표시 해제" onClick={() => save(list.filter((y) => y !== x))}>✕</button>
+              </li>
+            ))}
+          </ul>
+          <div className="btn-row">
+            <button className="primary" onClick={copy}>목록 복사</button>
+            <button onClick={() => confirm('표시를 모두 지울까요?') && save([])}>모두 지우기</button>
+          </div>
+          {msg && <p className="small pop-in" role="status">{msg}</p>}
+          {msg.startsWith('복사가 막혀') && <textarea className="copy-box" readOnly value={text} onFocus={(e) => e.target.select()} />}
+        </>
       )}
     </section>
   );

@@ -5,6 +5,7 @@ import { today } from '../lib/date';
 import { getReviews, logActivity, pullDue, saveGrade } from '../lib/db';
 import { loadSrsItems } from '../lib/content';
 import { loadToday } from '../lib/session';
+import { getReports, setReports } from '../lib/settings';
 import { grade, GRADE_LABELS, weakCards, type Grade } from '../lib/srs';
 import { speak, useJaVoice } from '../lib/tts';
 import type { Item, Review as R } from '../lib/types';
@@ -20,6 +21,8 @@ export default function Review({ quick = false, weak = false }: { quick?: boolea
   const [recovery, setRecovery] = useState(false);
   const [shown, setShown] = useState(false);
   const [missed, setMissed] = useState<Set<string>>(new Set()); // 약점 모드: 모른 카드
+  const [reports, setRep] = useState<Record<string, string>>({});
+  useEffect(() => void getReports().then(setRep), []);
 
   useEffect(() => {
     if (weak)
@@ -130,6 +133,20 @@ export default function Review({ quick = false, weak = false }: { quick?: boolea
         )}
         {shown && voice && item.kind === 'vocab' && (
           <button className="icon" onClick={() => speak(item.front)} aria-label="발음 듣기">🔊</button>
+        )}
+        {shown && (
+          <button
+            className={`report ${reports[item.id] ? 'on' : ''}`}
+            aria-pressed={!!reports[item.id]}
+            onClick={() => {
+              const { [item.id]: had, ...rest } = reports;
+              const next = had ? rest : { ...reports, [item.id]: d };
+              setRep(next);
+              setReports(next);
+            }}
+          >
+            ⚑ {reports[item.id] ? '이상해요 표시됨' : '이 카드 이상해요'}
+          </button>
         )}
       </section>
       {shown && weak ? (
