@@ -1,0 +1,51 @@
+// SM-2 변형. 평가: 0 다시 / 1 어려움 / 2 좋음 / 3 쉬움
+import { addDays } from './date';
+import type { Item, Review } from './types';
+
+export const INITIAL_EASE = 2.5;
+export const MIN_EASE = 1.3;
+export const EASE_DELTA = [-0.2, -0.15, 0, 0.15] as const; // 평가별 EF 변화
+export const FIRST_INTERVALS = [0, 1, 1, 3] as const; // 첫 학습 후 간격(일)
+export const SECOND_INTERVALS = [0, 2, 3, 6] as const; // 두 번째 성공 후 간격(일)
+export const HARD_FACTOR = 1.2;
+export const EASY_BONUS = 1.3;
+export const MAX_INTERVAL = 180;
+
+export type Grade = 0 | 1 | 2 | 3;
+export const GRADE_LABELS = ['다시', '어려움', '좋음', '쉬움'] as const;
+
+/** 카드를 평가해 새 Review를 만든다. prev가 없으면 새 카드. */
+export function grade(itemId: string, prev: Review | undefined, g: Grade, today: string): Review {
+  const r = prev ?? { itemId, ease: INITIAL_EASE, intervalDays: 0, due: today, reps: 0, lapses: 0, lastGrade: g };
+  const ease = Math.max(MIN_EASE, r.ease + EASE_DELTA[g]);
+  let interval: number;
+  if (g === 0) interval = 0; // 오늘 다시
+  else if (r.reps === 0) interval = FIRST_INTERVALS[g];
+  else if (r.reps === 1) interval = SECOND_INTERVALS[g];
+  else {
+    const mult = g === 1 ? HARD_FACTOR : g === 2 ? ease : ease * EASY_BONUS;
+    interval = Math.max(r.intervalDays + 1, Math.round(r.intervalDays * mult)); // 성공하면 최소 하루는 늘어남
+  }
+  interval = Math.min(MAX_INTERVAL, interval);
+  return {
+    itemId,
+    ease,
+    intervalDays: interval,
+    due: addDays(today, interval),
+    reps: g === 0 ? 0 : r.reps + 1,
+    lapses: r.lapses + (g === 0 && prev && prev.reps > 0 ? 1 : 0),
+    lastGrade: g,
+  };
+}
+
+/** 오늘 세션 순서: 밀린 복습(오래된 것부터) → 신규(단계·순서대로, newLimit개) */
+export function buildQueue(items: Item[], reviews: Map<string, Review>, today: string, newLimit: number): Item[] {
+  const due = items
+    .filter((i) => reviews.has(i.id) && reviews.get(i.id)!.due <= today)
+    .sort((a, b) => reviews.get(a.id)!.due.localeCompare(reviews.get(b.id)!.due) || a.order - b.order);
+  const fresh = items
+    .filter((i) => !reviews.has(i.id))
+    .sort((a, b) => a.stage - b.stage || a.order - b.order)
+    .slice(0, Math.max(0, newLimit));
+  return [...due, ...fresh];
+}

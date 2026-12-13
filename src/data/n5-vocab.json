@@ -1,0 +1,12 @@
+[
+ {"id":"vocab:私","kind":"vocab","level":"N5","stage":2,"order":0,"front":"私","reading":"わたし","meaningKo":"나, 저","examples":[{"ja":"私は学生です。","ko":"저는 학생입니다."}],"tags":["대명사"]},
+ {"id":"vocab:水","kind":"vocab","level":"N5","stage":2,"order":1,"front":"水","reading":"みず","meaningKo":"물","examples":[{"ja":"水を飲みます。","ko":"물을 마십니다."}],"tags":["명사"]},
+ {"id":"vocab:学校","kind":"vocab","level":"N5","stage":2,"order":2,"front":"学校","reading":"がっこう","meaningKo":"학교","tags":["명사"]},
+ {"id":"vocab:先生","kind":"vocab","level":"N5","stage":2,"order":3,"front":"先生","reading":"せんせい","meaningKo":"선생님","tags":["명사"]},
+ {"id":"vocab:食べる","kind":"vocab","level":"N5","stage":2,"order":4,"front":"食べる","reading":"たべる","meaningKo":"먹다","examples":[{"ja":"パンを食べます。","ko":"빵을 먹습니다."}],"tags":["동사-2그룹"]},
+ {"id":"vocab:飲む","kind":"vocab","level":"N5","stage":2,"order":5,"front":"飲む","reading":"のむ","meaningKo":"마시다","tags":["동사-1그룹"]},
+ {"id":"vocab:見る","kind":"vocab","level":"N5","stage":2,"order":6,"front":"見る","reading":"みる","meaningKo":"보다","tags":["동사-2그룹"]},
+ {"id":"vocab:行く","kind":"vocab","level":"N5","stage":2,"order":7,"front":"行く","reading":"いく","meaningKo":"가다","examples":[{"ja":"学校へ行きます。","ko":"학교에 갑니다."}],"tags":["동사-1그룹"]},
+ {"id":"vocab:来る","kind":"vocab","level":"N5","stage":2,"order":8,"front":"来る","reading":"くる","meaningKo":"오다","tags":["동사-3그룹"]},
+ {"id":"vocab:大きい","kind":"vocab","level":"N5","stage":2,"order":9,"front":"大きい","reading":"おおきい","meaningKo":"크다","tags":["い형용사"]}
+]

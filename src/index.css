@@ -84,3 +84,15 @@ button:disabled { opacity: 0.5; }
 .opt.ja-opt { font-family: 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif; font-size: 1.8rem; }
 .opt.good { background: #e3f3e8; border-color: var(--good); color: var(--good); }
 .opt.bad { background: #f8e3df; border-color: var(--bad); color: var(--bad); }
+.tall { min-height: 60px; font-size: 1.1rem; }
+.flash { text-align: center; min-height: 260px; }
+.flash-front { font-size: 3rem; margin: 24px 0; word-break: keep-all; overflow-wrap: anywhere; }
+.flash-back { border-top: 1px solid var(--line); padding-top: 12px; }
+.reading { font-size: 1.3rem; margin: 4px 0; }
+.meaning { font-size: 1.2rem; font-weight: 700; margin: 4px 0 12px; }
+.example { text-align: left; margin: 8px 0; }
+button.icon { min-height: 40px; min-width: 44px; padding: 0 8px; border: none; background: none; font-size: 1.2rem; }
+.grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.grade { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 4px; min-width: 0; }
+.grade.g0 { color: var(--bad); border-color: var(--bad); }
+.grade.g2 { color: var(--good); border-color: var(--good); }
